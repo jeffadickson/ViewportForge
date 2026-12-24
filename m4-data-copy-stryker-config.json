@@ -1,0 +1,25 @@
+{
+  "stryker-config": {
+    "thresholds": {
+      "break": 0,
+      "high": 90,
+      "low": 70
+    },
+    "concurrency": 1,
+    "configuration": "Release",
+    "reporters": [
+      "json",
+      "html",
+      "progress"
+    ],
+    "test-projects": [
+      "../../tests/ViewportForge.DataTests/ViewportForge.DataTests.csproj"
+    ],
+    "project": "ViewportForge.Data.csproj",
+    "mutate": [
+      "**/Sources.cs{2333..2390}",
+      "**/Sources.cs{4437..4494}",
+      "**/Sources.cs{4495..4561}"
+    ]
+  }
+}

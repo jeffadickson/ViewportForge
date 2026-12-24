@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><GenerateDocumentationFile>true</GenerateDocumentationFile><IsAotCompatible>true</IsAotCompatible></PropertyGroup><ItemGroup><PackageReference Include="ModelContextProtocol.Core" Version="2.4.1"/><ProjectReference Include="../ViewportForge.Interaction/ViewportForge.Interaction.csproj"/></ItemGroup></Project>

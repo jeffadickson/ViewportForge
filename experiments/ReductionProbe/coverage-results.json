@@ -1,0 +1,31 @@
+{
+  "scope": "ReductionProbe assembly, native opt-in xUnit6 tests; Program CLI excluded from execution; linked NativeCompletion included",
+  "aggregateLineRate": "0.7236",
+  "aggregateBranchRate": "0.4708",
+  "linesCovered": "110",
+  "linesValid": "152",
+  "branchesCovered": "97",
+  "branchesValid": "206",
+  "classes": [
+    {
+      "name": "ViewportForge.WebGPU.NativeCompletion",
+      "line-rate": "0.8048000000000001",
+      "branch-rate": "0.3461"
+    },
+    {
+      "name": "ViewportForge.ReductionProbe.ComputeReducer",
+      "line-rate": "0.9655",
+      "branch-rate": "0.6428"
+    },
+    {
+      "name": "ViewportForge.ReductionProbe.CpuReduction",
+      "line-rate": "1",
+      "branch-rate": "1"
+    },
+    {
+      "name": "ViewportForge.ReductionProbe.Program",
+      "line-rate": "0",
+      "branch-rate": "0"
+    }
+  ]
+}

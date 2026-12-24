@@ -1,0 +1,22 @@
+{
+  "stryker-config": {
+    "concurrency": 2,
+    "thresholds": {
+      "break": 0,
+      "low": 70,
+      "high": 90
+    },
+    "test-projects": [
+      "../../tests/ViewportForge.WaveformTests/ViewportForge.WaveformTests.csproj"
+    ],
+    "mutate": [
+      "**/WaveformController.cs{12626..13845}{15868..17360}"
+    ],
+    "reporters": [
+      "json",
+      "html",
+      "progress"
+    ],
+    "project": "ViewportForge.Waveforms.csproj"
+  }
+}

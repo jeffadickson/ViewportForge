@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "viewportforge.core": {
+        "type": "Project"
+      },
+      "viewportforge.rendering": {
+        "type": "Project",
+        "dependencies": {
+          "ViewportForge.Core": "[1.0.0, )"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "path": "experiments/SurfaceProbe/locks/packages.linux-x64.aot.lock.json",
+    "sha256": "EC69E82C50AF40EDE05B448DACCC8289EC7C66E025C0F322E14DB10B9F88661A"
+  },
+  {
+    "path": "experiments/SurfaceProbe/locks/packages.win-x64.aot.lock.json",
+    "sha256": "EF1FB58EC13A2BFE918EC7DF40FC703891A8D0EBE62E901DBA9AB491F62DB909"
+  }
+]

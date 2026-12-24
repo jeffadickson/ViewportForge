@@ -1,0 +1,10 @@
+{
+  "stryker-config": {
+    "project": "TextPerformanceProbe.csproj",
+    "test-projects": ["../../tests/ViewportForge.TextPerformanceTests/ViewportForge.TextPerformanceTests.csproj"],
+    "mutate": ["**/Contracts.cs"],
+    "concurrency": 2,
+    "reporters": ["json", "html", "progress"],
+    "thresholds": {"high": 90, "low": 70, "break": 0}
+  }
+}

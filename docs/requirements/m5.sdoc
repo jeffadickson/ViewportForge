@@ -1,0 +1,42 @@
+[DOCUMENT]
+TITLE: M5 integer-time digital waveform slice
+
+[REQUIREMENT]
+UID: VF-M5-STORAGE-001
+STATUS: Verified
+TITLE: Canonical four-state transitions
+STATEMENT: >>>
+Backend-independent storage shall preserve signed 64-bit ticks and one through 64-bit buses with disjoint one, unknown and high-impedance masks; remaining bits are known zero. Copied input shall resolve equal ticks by last value and compress adjacent equal states. Read-only mapped input shall validate exact 32-byte little-endian canonical records, strict tick order, distinct adjacent states and explicit inclusive extent. Missing values outside the extent shall remain missing. Disposal shall not invalidate a concurrent native read.
+<<<
+
+[REQUIREMENT]
+UID: VF-M5-LOD-001
+STATUS: Verified
+TITLE: Exact interval summaries
+STATEMENT: >>>
+An immutable hierarchy borrowing its source shall preserve the held initial state, exact interior transition count and presence of every 0/1/X/Z state in half-open tick intervals. Int128 shall represent the exclusive end after Int64.MaxValue. Empty intervals shall contain no value. Queries shall use bounded partial leaves and hierarchical summaries, with zero warmed current-thread allocations under a positive-control measurement.
+<<<
+
+[REQUIREMENT]
+UID: VF-M5-VIEW-001
+STATUS: Verified
+TITLE: Integer camera and measurements
+STATEMENT: >>>
+The owner-thread controller shall provide pan, cursor-centered zoom, box zoom, reset, bounded history, selection, exact nearest-transition snapping and signed Int128 B-minus-A measurement. It shall retain integer camera bounds, quantize input to 1/1024 physical pixel and clip relative coordinates before float conversion. Detailed geometry shall represent edges; bounded overview geometry shall preserve activity and unknown/high-impedance presence. Invalid commands shall leave valid state unchanged.
+<<<
+
+[REQUIREMENT]
+UID: VF-M5-DEMO-001
+STATUS: Verified
+TITLE: Native viewer and shared automation
+STATEMENT: >>>
+DigitalTimingViewer shall prepare immutable sources away from the UI thread and present shared geometry through Skia and Windows native-child WebGPU adapters. Thirteen shared typed operations shall be discoverable through the official MCP SDK adapter. JSON engineering ticks and deltas shall be decimal strings. Readiness shall follow loaded geometry and frame progress. Resize shall settle to requested physical viewport dimensions. Shutdown shall observe workers and dispose owned resources. Native AOT compatibility shall be exercised with separate RID lock files.
+<<<
+
+[REQUIREMENT]
+UID: VF-M5-LARGE-001
+STATUS: Verified
+TITLE: Hundred-million transition evidence
+STATEMENT: >>>
+A 100-million-transition mapped fixture shall be checked against an independent sequential oracle, including X/Z values, exact interval partitions and narrow boundary queries. Record payloads, query percentiles, allocation positive controls and runtime identity separately from geometry, GPU completion, display presentation and latency. Performance targets shall remain unqualified without corresponding measurements.
+<<<

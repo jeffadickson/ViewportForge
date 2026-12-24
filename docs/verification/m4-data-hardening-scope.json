@@ -1,0 +1,19 @@
+{
+  "sourceHashes": {
+    "AnalogStream.cs": "B092A4617C2CF5836488D4D000F73B0A9D7400A2B06D5A4BF8005B369AD302FC",
+    "StreamingSnapshot.cs": "5846DB3B3D35AB9889E4DCB984238BF0597C5CD8CA54B361A2BC8464E6D39DA9",
+    "AnalogEnvelopeIndex.cs": "DAC5FDD0187C7680808FADAB48B952C3A2906BF240EF42560719E4E93207E945",
+    "Sources.cs": "613AE308C7755BC19222E54097BBD33F051D33F927D1C96EDD2819A9D8D723B0"
+  },
+  "scope": "Sources plus changed streaming/metadata contracts; ranges are UTF16 character offsets, not lines; require these LF source hashes",
+  "mutate": [
+    "**/Sources.cs",
+    "**/AnalogStream.cs{1931..4513}",
+    "**/AnalogStream.cs{6505..9030}",
+    "**/StreamingSnapshot.cs{1688..2521}",
+    "**/StreamingSnapshot.cs{5806..5917}",
+    "**/StreamingSnapshot.cs{6227..6271}",
+    "**/AnalogEnvelopeIndex.cs{2140..2180}",
+    "**/AnalogEnvelopeIndex.cs{2548..2587}"
+  ]
+}

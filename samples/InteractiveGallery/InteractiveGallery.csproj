@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><OutputType>WinExe</OutputType><ApplicationManifest>app.manifest</ApplicationManifest><GenerateDocumentationFile>true</GenerateDocumentationFile></PropertyGroup>
+ <ItemGroup><ProjectReference Include="../../src/ViewportForge.Automation/ViewportForge.Automation.csproj" /><PackageReference Include="Avalonia.Desktop" Version="11.3.23" /><PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.23" />
+ <ProjectReference Include="../../src/ViewportForge.Avalonia/ViewportForge.Avalonia.csproj" /></ItemGroup>
+</Project>

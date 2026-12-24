@@ -1,0 +1,59 @@
+name: CPU correctness (not GPU qualification)
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - run: dotnet restore ViewportForge.slnx --locked-mode
+      - run: dotnet build ViewportForge.slnx -c Release --no-restore
+      - run: dotnet test tests/ViewportForge.ExperimentTests -c Release --no-build --collect:"XPlat Code Coverage" --results-directory artifacts/coverage
+      - run: dotnet test tests/ViewportForge.EngineeringTests -c Release --no-build --collect:"XPlat Code Coverage" --results-directory artifacts/engineering-coverage
+      - run: dotnet test tests/ViewportForge.RenderingTests -c Release --no-build --collect:"XPlat Code Coverage" --results-directory artifacts/rendering-coverage
+      - run: dotnet test tests/ViewportForge.InteractionTests -c Release --no-build --collect:"XPlat Code Coverage" --results-directory artifacts/interaction-coverage
+      - run: dotnet test tests/ViewportForge.TextTests -c Release --no-build --collect:"XPlat Code Coverage" --results-directory artifacts/text-coverage
+      # Pure benchmark contracts only; native rendering remains an opt-in workstation run.
+      - run: dotnet test tests/ViewportForge.TextPerformanceTests -c Release --no-build --collect:"XPlat Code Coverage" --results-directory artifacts/text-performance-coverage
+      - run: dotnet test tests/ViewportForge.GlyphTests -c Release --no-build --collect:"XPlat Code Coverage" --results-directory artifacts/glyph-coverage
+      - run: dotnet test tests/ViewportForge.AutomationTests -c Release --no-build --collect:"XPlat Code Coverage" --results-directory artifacts/automation-coverage
+      - run: dotnet test tests/ViewportForge.DataTests -c Release --no-build --collect:"XPlat Code Coverage" --results-directory artifacts/data-coverage
+      - run: dotnet test tests/ViewportForge.WaveformTests -c Release --no-build --collect:"XPlat Code Coverage" --results-directory artifacts/waveform-coverage
+      - run: dotnet test tests/ViewportForge.ReductionTests -c Release --no-build --collect:"XPlat Code Coverage" --results-directory artifacts/reduction-coverage
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cpu-coverage-${{ matrix.os }}
+          path: |
+            artifacts/coverage
+            artifacts/engineering-coverage
+            artifacts/rendering-coverage
+            artifacts/interaction-coverage
+            artifacts/text-coverage
+            artifacts/text-performance-coverage
+            artifacts/glyph-coverage
+            artifacts/automation-coverage
+            artifacts/data-coverage
+            artifacts/waveform-coverage
+            artifacts/reduction-coverage
+  requirements:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install --no-compile -r docs/tooling-lock.txt
+      - run: sphinx-build -W -b html docs/sphinx artifacts/sphinx
+      - run: strictdoc export docs/requirements --formats html --output-dir artifacts/requirements

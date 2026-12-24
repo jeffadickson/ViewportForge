@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><GenerateDocumentationFile>true</GenerateDocumentationFile><EnableNETAnalyzers>true</EnableNETAnalyzers></PropertyGroup><ItemGroup><ProjectReference Include="../ViewportForge.Core/ViewportForge.Core.csproj"/></ItemGroup></Project>

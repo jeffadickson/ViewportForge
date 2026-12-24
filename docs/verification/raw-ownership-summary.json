@@ -1,0 +1,47 @@
+{
+  "implementation": "a9ed12b566cfd89d1df0f72e22043ef5b0088fb5",
+  "campaign": "qualification-20261203T195616664",
+  "sourcesUnchanged": true,
+  "processStepsPassed": 18,
+  "cpuTests": {
+    "skipped": 3,
+    "failed": 0,
+    "passed": 26
+  },
+  "nativeTests": {
+    "skipped": 0,
+    "failed": 0,
+    "passed": 29
+  },
+  "coverage": {
+    "physical": {
+      "linesCovered": 217,
+      "branchesCovered": 113,
+      "linesValid": 458,
+      "branchesValid": 360
+    },
+    "cpu": {
+      "linesCovered": 44,
+      "branchesCovered": 20,
+      "linesValid": 458,
+      "branchesValid": 360
+    }
+  },
+  "mutation": {
+    "uncovered": 11,
+    "generated": 806,
+    "errors": 0,
+    "survived": 4,
+    "tested": 50,
+    "scorePercent": 75.41,
+    "killed": 42,
+    "timeouts": 4
+  },
+  "benchmarks": {
+    "scope": "physical D3D12 encode submit completion; BenchmarkDotNet ShortRun",
+    "width1280MeanMicroseconds": 661.326,
+    "notPresentation": true,
+    "managedAllocationReport": "-",
+    "width3840MeanMilliseconds": 2.111
+  }
+}

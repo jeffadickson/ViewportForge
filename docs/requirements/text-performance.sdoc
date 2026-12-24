@@ -1,0 +1,40 @@
+[DOCUMENT]
+TITLE: Local text performance qualification
+
+[REQUIREMENT]
+UID: VF-TEXT-PERF-EQUIV-001
+STATUS: Verified
+TITLE: Equivalent real-font workload
+STATEMENT: >>>
+Local qualification shall reuse pinned Noto Sans shaping, immutable glyph frames and identical white source-over masks, placements, clipping and opaque clear colors across WebGPU, Skia CPU raster and available Skia GPU paths. Report actual shaped/visible glyph counts and physical targets. Untimed readback shall compare pixel output with a documented tolerance and retain representative images. A null Skia GRContext shall be reported unavailable rather than silently called GPU. Record actual adapter/backend identity and font provenance.
+<<<
+
+[REQUIREMENT]
+UID: VF-TEXT-PERF-TIMING-001
+STATUS: Verified
+TITLE: Completed rendering distributions
+STATEMENT: >>>
+Qualification shall measure initialization and first frame separately from warm static, moving and changed-label frames at1280x720/3840x2160 and16/32 physical pixel fonts, including256/4096 shaped placements, with an8K investigation. Three paired rounds shall alternate backend order and retain raw samples. Report p50,p95,p99,worst, warmup/sample counts and current-thread allocations with an escaping allocation control. WebGPU shall wait for queue completion and Skia GPU shall synchronously submit before stopping the completion timer. Exclude readback, image encoding and disk writes from rendering timings. Separate shaping/preparation from rendering. Completion timings shall not be called GPU timestamps, presentation or input latency.
+Primary comparison uses identical cached masks. Secondary native Skia positioned-text
+blobs use the same font and shaped baselines but their own glyph rasterization/cache;
+record their actual pixel deviations rather than requiring identical coverage. Series
+may stop at12..240samples after1second of measured work, with actual counts recorded.
+Warmup similarly uses10..60frames/250ms. Low-count p99 is a finite observed maximum,
+not a population-tail confidence claim. Preserve the interrupted exploratory run.
+<<<
+
+[REQUIREMENT]
+UID: VF-TEXT-PERF-LIFETIME-001
+STATUS: Verified
+TITLE: Persistent resources and bounded preparation
+STATEMENT: >>>
+The qualification tool shall use existing bounded append-only caches and immutable retained publications. GPU resources shall be created, used and destroyed on their owner thread; leased platform contexts remain borrowed. Exercise cache growth, atlas recreation, invalid input, resize and disposal through categorized tests. Record upload volume, requested resource payload, available Skia cache accounting and process memory separately from unmeasured opaque native allocations. Native AOT, font notices and a real visible preview shall be checked on the local Windows target.
+<<<
+
+[REQUIREMENT]
+UID: VF-TEXT-PERF-EVIDENCE-001
+STATUS: Verified
+TITLE: Honest local verdict
+STATEMENT: >>>
+The qualification record shall contain exact source/binary hashes, SDK/runtime/native versions, commands, tested hardware/driver, pass/fail/skip counts, line/branch coverage scope, mutation statuses and reproducible property seeds. Compare local8.33ms rendering objectives per workload using measured percentiles; do not infer all-platform120Hz or zero-allocation application behavior. Preserve inconclusive or failed results and remaining shaping, glyph coverage, native memory, endurance, device-loss and presentation limitations.
+<<<

@@ -1,0 +1,20 @@
+{
+  "NativeCommit": "42d0e90fe3552a2a8e95ca8e506bc19bbda12729",
+  "Release": "dawn-m155-42d0e90",
+  "ReleaseSource": "https://github.com/EmilSV/webgpu-dawn-build/releases/tag/dawn-m155-42d0e90",
+  "MatchedWindowsX64DllSHA256": "694B351A7A71AD1731425C9C36A5A514B8C1BD6D570140651900E4793920E387",
+  "HeaderSHA256": "E7A2F0B17CBA8E8F7916E6A13E56D270F60DAD813E13C718812DF1CC30486D3E",
+  "D3DBackendHeaderSHA256": "A9327FD006B112EEC8A46F21DF20E367CD9C3201CA2105E790ACF041659F6610",
+  "BindingPackage": "WebGPUSharp0.5.8",
+  "Scope": "Windows x64 D3D11 shared NT texture decision trial; no native runtime/header redistributed",
+  "CAbiSizes": {
+    "memory": 24,
+    "toggles": 48,
+    "end": 48,
+    "pointer": 8,
+    "dxgi": 32,
+    "keyedMutexOffset": 24,
+    "beginState": 24,
+    "begin": 48
+  }
+}

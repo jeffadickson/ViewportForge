@@ -1,0 +1,51 @@
+<Solution>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/ViewportForge.Benchmarks/ViewportForge.Benchmarks.csproj" />
+  </Folder>
+  <Folder Name="/experiments/">
+    <Project Path="experiments/CompositionProbe/CompositionProbe.csproj" />
+    <Project Path="experiments/EngineeringModel/EngineeringModel.csproj" />
+    <Project Path="experiments/ReductionProbe/ReductionProbe.csproj" />
+    <Project Path="experiments/SurfaceProbe/SurfaceProbe.csproj" />
+    <Project Path="experiments/TextProbe/TextProbe.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/DigitalTimingViewer/DigitalTimingViewer.csproj" />
+    <Project Path="samples/InteractiveGallery/InteractiveGallery.csproj" />
+    <Project Path="samples/PrimitiveGallery/PrimitiveGallery.csproj" />
+    <Project Path="samples/WaveformViewer/WaveformViewer.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/ViewportForge.Automation/ViewportForge.Automation.csproj" />
+    <Project Path="src/ViewportForge.Avalonia/ViewportForge.Avalonia.csproj" />
+    <Project Path="src/ViewportForge.Core/ViewportForge.Core.csproj" />
+    <Project Path="src/ViewportForge.Data/ViewportForge.Data.csproj" />
+    <Project Path="src/ViewportForge.Interaction/ViewportForge.Interaction.csproj" />
+    <Project Path="src/ViewportForge.Reference/ViewportForge.Reference.csproj" />
+    <Project Path="src/ViewportForge.Rendering/ViewportForge.Rendering.csproj" />
+    <Project Path="src/ViewportForge.Skia/ViewportForge.Skia.csproj" />
+    <Project Path="src/ViewportForge.Text/ViewportForge.Text.csproj" />
+    <Project Path="src/ViewportForge.Waveforms/ViewportForge.Waveforms.csproj" />
+    <Project Path="src/ViewportForge.WebGPU/ViewportForge.WebGPU.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ViewportForge.AutomationTests/ViewportForge.AutomationTests.csproj" />
+    <Project Path="tests/ViewportForge.DataTests/ViewportForge.DataTests.csproj" />
+    <Project Path="tests/ViewportForge.EngineeringTests/ViewportForge.EngineeringTests.csproj" />
+    <Project Path="tests/ViewportForge.ExperimentTests/ViewportForge.ExperimentTests.csproj" />
+    <Project Path="tests/ViewportForge.GlyphTests/ViewportForge.GlyphTests.csproj" />
+    <Project Path="tests/ViewportForge.InteractionTests/ViewportForge.InteractionTests.csproj" />
+    <Project Path="tests/ViewportForge.ReductionTests/ViewportForge.ReductionTests.csproj" />
+    <Project Path="tests/ViewportForge.RenderingTests/ViewportForge.RenderingTests.csproj" />
+    <Project Path="tests/ViewportForge.TextPerformanceTests/ViewportForge.TextPerformanceTests.csproj" />
+    <Project Path="tests/ViewportForge.TextTests/ViewportForge.TextTests.csproj" />
+    <Project Path="tests/ViewportForge.WaveformTests/ViewportForge.WaveformTests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/AnalogDataProbe/AnalogDataProbe.csproj" />
+    <Project Path="tools/DigitalDataProbe/DigitalDataProbe.csproj" />
+    <Project Path="tools/GalleryAutomationProbe/GalleryAutomationProbe.csproj" />
+    <Project Path="tools/QualificationRunner/QualificationRunner.csproj" />
+    <Project Path="tools/TextPerformanceProbe/TextPerformanceProbe.csproj" />
+  </Folder>
+</Solution>

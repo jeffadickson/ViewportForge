@@ -1,0 +1,26 @@
+[DOCUMENT]
+TITLE: Bounded M3 glyph cache and native text adapter
+
+[REQUIREMENT]
+UID: VF-M3-GLYPH-CACHE-001
+STATUS: Verified
+TITLE: Bounded immutable monochrome masks
+STATEMENT: >>>
+The UI-independent glyph cache shall preallocate one to 256 fixed 64-square byte cells, including transparent one-pixel padding. Admission shall validate face, glyph, integer physical size, compact dimensions and baseline bearings before publication. Existing entries shall never be overwritten or evicted. Capacity and malformed failures shall preserve published entries. Foreign or altered entry metadata and insufficient destinations shall reject before any destination write. No internal storage span shall escape. Disposal shall reject further access. CPU cache qualification shall not imply GPU atlas synchronization.
+<<<
+
+[REQUIREMENT]
+UID: VF-M3-GLYPH-FRAME-001
+STATUS: Verified
+TITLE: Retained native glyph frames
+STATEMENT: >>>
+The Avalonia adapter shall reuse pinned public shaping/raster APIs and an exact licensed embedded font. It shall reject malformed UTF16, unavailable glyphs or fallback faces, and oversized rasters explicitly. It shall document integer physical placement. Frame publication shall be atomic; bounded valid cache admissions during a failed label may remain resident. Native mask images shall remain immutable and drawable until every independently retained frame releases them, including after provider disposal. Viewport replacement and compositor operations shall hold separate leases.
+<<<
+
+[REQUIREMENT]
+UID: VF-M3-FONT-PROVENANCE-001
+STATUS: Verified
+TITLE: Reproducible font fixture provenance
+STATEMENT: >>>
+Each redistributed font fixture shall retain its exact upstream copyright and license, source release and member path, source and binary hashes, and modification declaration. Runtime/published outputs shall include the license. Native fixture tests shall verify embedded bytes and engineering glyph availability without relying on installed fallback fonts. Deterministic fixture selection shall not be called independent Unicode conformance or complete script support.
+<<<

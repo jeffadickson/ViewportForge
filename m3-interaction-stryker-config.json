@@ -1,0 +1,10 @@
+{
+  "stryker-config": {
+    "project": "ViewportForge.Interaction.csproj",
+    "test-projects": ["../../tests/ViewportForge.InteractionTests/ViewportForge.InteractionTests.csproj"],
+    "mutate": ["**/ViewportController.cs", "**/ViewportCommandJson.cs"],
+    "concurrency": 2,
+    "reporters": ["json", "html", "progress"],
+    "thresholds": {"high": 90, "low": 70, "break": 0}
+  }
+}

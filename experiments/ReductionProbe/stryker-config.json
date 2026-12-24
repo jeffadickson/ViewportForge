@@ -1,0 +1,1 @@
+{"stryker-config":{"project":"ReductionProbe.csproj","test-projects":["../../tests/ViewportForge.ReductionTests/ViewportForge.ReductionTests.csproj"],"mutate":["**/CpuReduction.cs"],"concurrency":2,"reporters":["json","html","progress"],"thresholds":{"high":90,"low":70,"break":0}}}

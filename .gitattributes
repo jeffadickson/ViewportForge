@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.ttf binary
+# Preserve the upstream OFL notice byte-for-byte, including its original trailing space.
+src/ViewportForge.Avalonia/Assets/Fonts/OFL.txt -whitespace
+*.dll binary
+*.so binary
+*.dylib binary

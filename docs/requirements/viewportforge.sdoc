@@ -1,0 +1,210 @@
+[DOCUMENT]
+TITLE: ViewportForge initial requirements
+
+[REQUIREMENT]
+UID: VF-SCOPE-001
+STATUS: Draft
+TITLE: Feasibility before foundation
+STATEMENT: >>>
+M0 and M1 shall compare equivalent Skia and WebGPU workloads before finalizing the production backend.
+<<<
+
+[REQUIREMENT]
+UID: VF-OWN-001
+STATUS: Draft
+TITLE: Deterministic resource ownership
+STATEMENT: >>>
+Production render resources shall have explicit owners and completion-gated release; finalization alone is insufficient.
+<<<
+
+[REQUIREMENT]
+UID: VF-PREC-001
+STATUS: Draft
+TITLE: Engineering precision
+STATEMENT: >>>
+Production coordinates shall preserve double world coordinates and integer timestamps until checked camera-relative conversion. Absolute float truncation is forbidden.
+<<<
+
+[REQUIREMENT]
+UID: VF-TEST-001
+STATUS: Draft
+TITLE: Honest qualification
+STATEMENT: >>>
+Verification shall distinguish CPU raster, physical GPU, software GPU, presentation, and source inspection. GPU-qualified status requires actual adapter evidence.
+<<<
+
+[REQUIREMENT]
+UID: VF-PERF-001
+STATUS: Draft
+TITLE: Initial performance objectives
+STATEMENT: >>>
+Initial objectives are 120 Hz, 8.33 ms frame budget, under 20 ms input-to-display, zero steady-state managed allocations, 100 million analog samples or digital transitions, one million schematic primitives, and 4K presentation. These are unverified objectives, not capabilities.
+<<<
+
+[REQUIREMENT]
+UID: VF-WORK-001
+STATUS: Draft
+TITLE: Bounded equivalent workload
+STATEMENT: >>>
+Feasibility workloads shall reject dimensions or primitive counts outside 1 through 16384 before native allocation and shall use the same normalized rectangle geometry on CPU and GPU paths.
+<<<
+
+[REQUIREMENT]
+UID: VF-PLAT-001
+STATUS: Draft
+TITLE: Platform integration qualification
+STATEMENT: >>>
+M1 shall qualify standalone WebGPU, Avalonia-Skia and Avalonia-WebGPU for resize, DPI, input, cleanup and native texture composition on Windows and Linux; macOS follows. Unsupported cases shall be reported explicitly.
+<<<
+
+[REQUIREMENT]
+UID: VF-AOT-001
+STATUS: Draft
+TITLE: Native AOT
+STATEMENT: >>>
+Supported executables shall publish and execute under Native AOT with required native assets deployed.
+<<<
+
+[REQUIREMENT]
+UID: VF-DATA-001
+STATUS: Draft
+TITLE: Independent engineering storage
+STATEMENT: >>>
+Analog, digital and schematic storage shall remain independent of rendering backend and Avalonia. Unknown/missing values shall never silently become zero.
+<<<
+
+[REQUIREMENT]
+UID: VF-ANALOG-001
+STATUS: Draft
+TITLE: Extrema-preserving analog LOD
+STATEMENT: >>>
+Analog storage shall support uniform and nonuniform samples, streaming and memory mapping. Hierarchical min/max reduction shall preserve narrow spikes and extrema, with independently verified interval boundaries.
+<<<
+
+[REQUIREMENT]
+UID: VF-DIGITAL-001
+STATUS: Draft
+TITLE: Exact digital time and logic
+STATEMENT: >>>
+Digital waveforms shall preserve integer timestamps, four-state values and buses, distinguish absent data from X/Z, and define inclusive/exclusive interval-query semantics without timestamp overflow.
+<<<
+
+[REQUIREMENT]
+UID: VF-CONCUR-001
+STATUS: Draft
+TITLE: Bounded asynchronous preparation
+STATEMENT: >>>
+Production preparation queues and caches shall be bounded with explicit backpressure, cancellation and shutdown. Coalescing camera notifications shall not discard accepted engineering data. Device loss shall invalidate resource generations.
+<<<
+
+[REQUIREMENT]
+UID: VF-CMD-001
+STATUS: Draft
+TITLE: Shared typed operations
+STATEMENT: >>>
+Production UI, CLI and MCP shall invoke shared typed application commands with stable IDs, validation, structured outcomes and explicit undo semantics. Automation shall never open an input dialog.
+<<<
+
+[REQUIREMENT]
+UID: VF-TEXT-001
+STATUS: Draft
+TITLE: Shaping and bounded glyph caching
+STATEMENT: >>>
+Text shall use an established shaping/rasterization stack with bounded glyph caches, explicit atlas lifetime and documented fallback, DPI, color and clipping conventions.
+<<<
+
+[REQUIREMENT]
+UID: VF-RAW-001
+STATUS: Draft
+TITLE: Explicit offscreen native references
+STATEMENT: >>>
+The M1 raw-handle trial shall own creation references without managed WebGPU wrappers, release recording references lexically, release target resources after normal queue completion, and release all acquired application references on partial initialization failure. Disposal shall be idempotent. Application reference counters do not establish driver memory reclamation.
+<<<
+
+[REQUIREMENT]
+UID: VF-ASYNC-001
+STATUS: Draft
+TITLE: Native callback userdata lifetime
+STATEMENT: >>>
+Callback userdata shall remain valid until both its sequential owner and its one-shot native callback relinquish ownership. Timeout or disposal shall not free userdata still owned by a callback, consume a handle without explicit transfer, or mask the original failure by registering overlapping cleanup work. A never-delivered callback may retain its reference and shall be reported as a limitation.
+<<<
+
+[REQUIREMENT]
+UID: VF-M1-SURFACE-001
+STATUS: Draft
+TITLE: Bounded presentation feasibility
+STATEMENT: >>>
+M1 shall demonstrate equivalent procedural and uploaded rectangle workloads through standalone WebGPU, Avalonia WebGPU native child and Avalonia Skia adapters. Surface configuration shall use advertised capabilities; zero-size suspension shall not acquire a frame. Smoke checks shall assert submitted frames, resize, input command effect, cancelled close, minimize/resume and cleanup. Skipped acquisitions shall not count as submissions. HWND callback faults shall return through a managed boundary.
+<<<
+
+[REQUIREMENT]
+UID: VF-M1-UPLOAD-001
+STATUS: Draft
+TITLE: Persistent irregular instance trial
+STATEMENT: >>>
+The bounded irregular workload shall prepare 16384 normalized relative-coordinate instances once, upload a persistent 262144-byte GPU buffer once, and perform no frame uploads. At 1024 by 512, Skia and raw GPU outputs shall match an independently evaluated integer pixel oracle within documented color tolerances. Count changes and target recreation shall reuse the buffer.
+<<<
+
+[REQUIREMENT]
+UID: VF-M1-INTEROP-001
+STATUS: Draft
+TITLE: Evidence-based compositor decision
+STATEMENT: >>>
+The attached Avalonia compositor shall be queried with a bounded wait for adapter identity, image and semaphore handle types, synchronization and loss state. Capability advertisement shall not imply working imports, adapter matching, zero copies or latency. Unsupported bridges and platform qualification gaps shall remain explicit in the feasibility verdict.
+<<<
+
+[REQUIREMENT]
+UID: VF-COMPOSE-001
+STATUS: Draft
+TITLE: Matched-adapter WebGPU composition decision trial
+STATEMENT: >>>
+The Windows decision trial shall import an owned keyed-mutex NT texture into the exact matched Dawn runtime on the compositor LUID, end producer access before awaiting consumer snapshot completion, and retire the consumer before releasing producer resources and the NT handle. Wrong-key and invalid-LUID checks shall reject unsafe access. GPU snapshot copies and update-completion timing shall not be called zero-copy or presentation latency.
+<<<
+
+[REQUIREMENT]
+UID: VF-ENVELOPE-001
+STATUS: Draft
+TITLE: Exact bounded visible envelope query
+STATEMENT: >>>
+The immutable uniform-waveform trial shall preserve min/max extrema and NaN unknown counts over exact half-open integer partitions, with caller-owned output and allocation-free queries after construction. Data and compact hierarchy memory shall be accounted separately from UI copies. Empty and malformed intervals shall have explicit behavior. No streaming or nonuniform-storage support is inferred.
+<<<
+
+[REQUIREMENT]
+UID: VF-CAMERA-SLICE-001
+STATUS: Draft
+TITLE: Relative double camera decision slice
+STATEMENT: >>>
+The one-dimensional camera shall subtract the nearby double world origin before scaling to screen coordinates, validate finite positive scales, preserve cursor-centered zoom within documented representability tolerances, and reject overflow rather than silently truncate absolute world coordinates to float. Verification shall retain reproducible seeds and distinguish finite property campaigns from general proof.
+<<<
+
+[REQUIREMENT]
+UID: VF-INTERACT-SLICE-001
+STATUS: Draft
+TITLE: Interactive engineering vertical slice
+STATEMENT: >>>
+The decision demo shall display a representative waveform with spikes and unknown samples through Skia and native WebGPU, expose shared typed pan/zoom/cursor operations, bound visible geometry independently of sample count, upload on scene changes and reuse GPU resources on idle frames. Published Skia geometry shall remain immutable while UI commands rebuild the next frame. Smoke checks shall assert interaction, rendering, resize and cleanup. Full M2 and M3 acceptance shall not be inferred from this slice.
+<<<
+
+[REQUIREMENT]
+UID: VF-FRAME-001
+STATUS: Draft
+TITLE: Bounded immutable experimental frame ownership
+STATEMENT: >>>
+The waveform trial shall admit at most three 8192-instance CPU data buffers. Published data shall remain immutable until all compositor borrowers release it. Saturation shall preserve the last complete published camera, data and overlays; a release notification shall allow preparation of the latest accepted input state. Disposal shall retire idle buffers immediately and retained buffers only after the final borrower releases. This does not establish GPU frames-in-flight ownership.
+<<<
+
+[REQUIREMENT]
+UID: VF-CURSOR-001
+STATUS: Draft
+TITLE: Cursor updates independent of waveform reduction
+STATEMENT: >>>
+Cursor and reference-marker input shall change overlays and readouts without querying the waveform hierarchy, replacing its published geometry or uploading its GPU data range. Overlay uploads shall contain at most two 16-byte instances per publication. Idle frames shall upload neither range. Whole-application allocation freedom is a separate acceptance target.
+<<<
+
+[REQUIREMENT]
+UID: VF-COALESCE-001
+STATUS: Draft
+TITLE: Latest-state camera preparation
+STATEMENT: >>>
+The trial shall apply each accepted typed camera input immediately but defer waveform preparation until a frame boundary, preparing only the latest camera state per boundary. Invalid nonfinite input shall fail before state publication. UI notifications shall be coalesced, and frame preparation shall not synchronously invalidate status controls during an Avalonia render pass.
+<<<

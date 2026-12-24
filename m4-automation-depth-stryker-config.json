@@ -1,0 +1,22 @@
+{
+  "stryker-config": {
+    "project": "ViewportForge.Automation.csproj",
+    "mutate": [
+      "**/ViewportMcpHost.cs{7680..7687}"
+    ],
+    "thresholds": {
+      "high": 90,
+      "low": 70,
+      "break": 0
+    },
+    "reporters": [
+      "json",
+      "html",
+      "progress"
+    ],
+    "concurrency": 1,
+    "test-projects": [
+      "../../tests/ViewportForge.AutomationTests/ViewportForge.AutomationTests.csproj"
+    ]
+  }
+}

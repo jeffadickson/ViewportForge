@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><OutputType>Exe</OutputType><GenerateDocumentationFile>true</GenerateDocumentationFile><AllowUnsafeBlocks>true</AllowUnsafeBlocks></PropertyGroup>
+ <ItemGroup>
+  <ProjectReference Include="../../src/ViewportForge.Core/ViewportForge.Core.csproj" />
+  <ProjectReference Include="../../src/ViewportForge.Rendering/ViewportForge.Rendering.csproj" />
+  <ProjectReference Include="../../src/ViewportForge.Reference/ViewportForge.Reference.csproj" />
+  <ProjectReference Include="../../src/ViewportForge.Skia/ViewportForge.Skia.csproj" />
+  <ProjectReference Include="../../src/ViewportForge.WebGPU/ViewportForge.WebGPU.csproj" />
+ </ItemGroup>
+</Project>

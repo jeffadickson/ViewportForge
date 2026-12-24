@@ -1,0 +1,1 @@
+{"stryker-config":{"project":"EngineeringModel.csproj","test-projects":["../../tests/ViewportForge.EngineeringTests/ViewportForge.EngineeringTests.csproj"],"mutate":["**/EngineeringModel.cs"],"concurrency":2,"reporters":["json","html","progress"],"thresholds":{"high":90,"low":70,"break":0}}}

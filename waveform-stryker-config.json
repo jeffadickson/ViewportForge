@@ -1,0 +1,10 @@
+{
+  "stryker-config": {
+    "project": "SurfaceProbe.csproj",
+    "test-projects": ["../../tests/ViewportForge.ExperimentTests/ViewportForge.ExperimentTests.csproj"],
+    "mutate": ["**/WaveformScene.cs", "**/WaveformGeometryPool.cs"],
+    "concurrency": 2,
+    "reporters": ["json", "html", "progress"],
+    "thresholds": {"high": 90, "low": 70, "break": 0}
+  }
+}

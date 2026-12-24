@@ -1,0 +1,14 @@
+{
+  "Font": "NotoSans-Regular.ttf",
+  "Release": "NotoSans-v2.015",
+  "Archive": "https://github.com/notofonts/latin-greek-cyrillic/releases/download/NotoSans-v2.015/NotoSans-v2.015.zip",
+  "ArchiveMember": "NotoSans/hinted/ttf/NotoSans-Regular.ttf",
+  "ArchiveSHA256": "0C34DF072A3FA7EFBB7CBF34950E1F971A4447CFFE365D3A359E2D4089B958F5",
+  "FontSHA256": "478C558EA716033CD60C03438F628DFA75694DCF6B5F6D505A2F05FD2B4F3823",
+  "License": "OFL-1.1",
+  "LicenseSHA256": "CEE9892F9F0CC8FE882C9E9537EE6A89621D86EE7CEAF70B02E2B2B1C25C061A",
+  "Copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+  "Modification": "None; exact archive member bytes",
+  "AnnotatedTagSHA": "0aabc14885f9edaf467f05a2499a1a00c09f0b56",
+  "SourceCommit": "c4a321e123e4d4ff315f57f4e0adf294fe3a95be"
+}

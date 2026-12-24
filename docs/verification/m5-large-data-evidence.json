@@ -1,0 +1,230 @@
+{
+  "RunPath": "E:\\Artifacts\\ViewportForge\\m5-digital-probe-20261206-094825",
+  "BaseRevision": "8a1888dee38fe8502a38b51cfe67141acb1673dc",
+  "SDK": "10.0.404",
+  "ProductionSourceNormalization": "Data agent normalized line endings after binaries built; semantics unchanged; measured binary hashes in each report",
+  "CurrentDataHashes": [
+    {
+      "File": "DigitalEnvelopeIndex.cs",
+      "SHA256": "AA0F996F968B3CA7C40E4D15DB47795BC46AD6081AC62D6AD871CA09152389B7"
+    },
+    {
+      "File": "DigitalMappedSource.cs",
+      "SHA256": "ADAE84F48EE6B8247207871EF07A95FE43A646560E560D3EBAB18DA4A0B8A5E5"
+    },
+    {
+      "File": "DigitalSources.cs",
+      "SHA256": "4F0DFB45614D5F3DD8CA5B2849ED9E6BA96AA58A5044E00935D26176E5AC432A"
+    }
+  ],
+  "Reports": [
+    {
+      "Utc": "2026-12-06T01:50:12.0385144-08:00",
+      "Runtime": ".NET 10.0.15",
+      "OS": "Microsoft Windows 10.0.26300",
+      "Count": 1000000,
+      "Generated": false,
+      "File": "E:\\Artifacts\\ViewportForge\\m5-digital-probe-20261206-094825\\digital-v1-1000000.le32",
+      "FirstTick": "-9223372036854775808",
+      "LastTick": "-9223372036853775809",
+      "GenerateMilliseconds": 0.0759,
+      "OracleMilliseconds": 42.7988,
+      "MapValidationMilliseconds": 41.3272,
+      "IndexBuildMilliseconds": 17.1009,
+      "SourcePayloadBytes": 32000000,
+      "IndexPayloadBytes": 1048576,
+      "ProcessWorkingSetBytes": 46465024,
+      "ProcessPrivateBytes": 7884800,
+      "ManagedHeapBytes": 1593760,
+      "Queries4096Bins": {
+        "Iterations": 240,
+        "P50Milliseconds": 6.3659,
+        "P95Milliseconds": 8.6787,
+        "P99Milliseconds": 11.9161,
+        "WorstMilliseconds": 14.5865,
+        "CurrentThreadAllocatedBytes": 0,
+        "Checksum": 256
+      },
+      "AllocationPositiveControlBytes": 152,
+      "MeasuredBinarySha256": "7765E4F729E304671E31655242643DCC6F2B5C8856B4AE21A2AD0F9FF00602E0",
+      "Limitations": "CPU-only. Query timing is 4096 exact time bins over a panning one-eighth extent; excludes geometry, GPU, queue completion and presentation. Fixture generation and oracle use <=65536-event buffers. Oracle sequentially decodes little-endian records, verifies every record against canonical formula, and independently ORs state presence plus leading value. Payload excludes object headers/native mapping metadata. Process working/private memory includes unrelated runtime allocations and mapped residency; raw native allocation bytes unmeasured. Shared workstation contention uncontrolled. No memory cap or RAM gate imposed."
+    },
+    {
+      "Utc": "2026-12-06T01:50:23.6744017-08:00",
+      "Runtime": ".NET 10.0.15",
+      "OS": "Microsoft Windows 10.0.26300",
+      "Count": 100000000,
+      "Generated": false,
+      "File": "E:\\Artifacts\\ViewportForge\\m5-digital-probe-20261206-094825\\digital-v1-100000000.le32",
+      "FirstTick": "-9223372036854775808",
+      "LastTick": "-9223372036754775809",
+      "GenerateMilliseconds": 0.1099,
+      "OracleMilliseconds": 3096.9812,
+      "MapValidationMilliseconds": 1935.4635,
+      "IndexBuildMilliseconds": 1438.7701,
+      "SourcePayloadBytes": 3200000000,
+      "IndexPayloadBytes": 134217728,
+      "ProcessWorkingSetBytes": 3345006592,
+      "ProcessPrivateBytes": 145989632,
+      "ManagedHeapBytes": 134762912,
+      "Queries4096Bins": {
+        "Iterations": 240,
+        "P50Milliseconds": 14.3195,
+        "P95Milliseconds": 17.8695,
+        "P99Milliseconds": 24.5777,
+        "WorstMilliseconds": 36.663,
+        "CurrentThreadAllocatedBytes": 0,
+        "Checksum": 0
+      },
+      "AllocationPositiveControlBytes": 152,
+      "MeasuredBinarySha256": "7765E4F729E304671E31655242643DCC6F2B5C8856B4AE21A2AD0F9FF00602E0",
+      "Limitations": "CPU-only. Query timing is 4096 exact time bins over a panning one-eighth extent; excludes geometry, GPU, queue completion and presentation. Fixture generation and oracle use <=65536-event buffers. Oracle sequentially decodes little-endian records, verifies every record against canonical formula, and independently ORs state presence plus leading value. Payload excludes object headers/native mapping metadata. Process working/private memory includes unrelated runtime allocations and mapped residency; raw native allocation bytes unmeasured. Shared workstation contention uncontrolled. No memory cap or RAM gate imposed."
+    },
+    {
+      "Utc": "2026-12-06T01:48:40.4519051-08:00",
+      "Runtime": ".NET 10.0.15",
+      "OS": "Microsoft Windows 10.0.26300",
+      "Count": 1000000,
+      "Generated": true,
+      "File": "E:\\Artifacts\\ViewportForge\\m5-digital-probe-20261206-094825\\digital-v1-1000000.le32",
+      "FirstTick": "-9223372036854775808",
+      "LastTick": "-9223372036853775809",
+      "GenerateMilliseconds": 389.7828,
+      "OracleMilliseconds": 110.5905,
+      "MapValidationMilliseconds": 27.7835,
+      "IndexBuildMilliseconds": 16.3458,
+      "SourcePayloadBytes": 32000000,
+      "IndexPayloadBytes": 1048576,
+      "ProcessWorkingSetBytes": 69476352,
+      "ProcessPrivateBytes": 19046400,
+      "ManagedHeapBytes": 1822208,
+      "Queries4096Bins": {
+        "Iterations": 240,
+        "P50Milliseconds": 4.6924,
+        "P95Milliseconds": 6.7377,
+        "P99Milliseconds": 10.4413,
+        "WorstMilliseconds": 12.8353,
+        "CurrentThreadAllocatedBytes": 0,
+        "Checksum": 256
+      },
+      "AllocationPositiveControlBytes": 152,
+      "MeasuredBinarySha256": "C9B3E5FDD2AE79025ECEE42E70B9C9F34A5513DD1DB8BDCC162EE7C1C72B21CF",
+      "Limitations": "CPU-only. Query timing is 4096 exact time bins over a panning one-eighth extent; excludes geometry, GPU, queue completion and presentation. Fixture generation and oracle use <=65536-event buffers. Oracle sequentially decodes little-endian records, verifies every record against canonical formula, and independently ORs state presence plus leading value. Payload excludes object headers/native mapping metadata. Process working/private memory includes unrelated runtime allocations and mapped residency; raw native allocation bytes unmeasured. Shared workstation contention uncontrolled. No memory cap or RAM gate imposed."
+    },
+    {
+      "Utc": "2026-12-06T01:49:43.4716144-08:00",
+      "Runtime": ".NET 10.0.15",
+      "OS": "Microsoft Windows 10.0.26300",
+      "Count": 100000000,
+      "Generated": true,
+      "File": "E:\\Artifacts\\ViewportForge\\m5-digital-probe-20261206-094825\\digital-v1-100000000.le32",
+      "FirstTick": "-9223372036854775808",
+      "LastTick": "-9223372036754775809",
+      "GenerateMilliseconds": 16231.8406,
+      "OracleMilliseconds": 15077.2549,
+      "MapValidationMilliseconds": 18209.4123,
+      "IndexBuildMilliseconds": 841.0733,
+      "SourcePayloadBytes": 3200000000,
+      "IndexPayloadBytes": 134217728,
+      "ProcessWorkingSetBytes": 3368857600,
+      "ProcessPrivateBytes": 158179328,
+      "ManagedHeapBytes": 134991360,
+      "Queries4096Bins": {
+        "Iterations": 240,
+        "P50Milliseconds": 9.9093,
+        "P95Milliseconds": 11.9016,
+        "P99Milliseconds": 13.147,
+        "WorstMilliseconds": 13.8853,
+        "CurrentThreadAllocatedBytes": 0,
+        "Checksum": 0
+      },
+      "AllocationPositiveControlBytes": 152,
+      "MeasuredBinarySha256": "C9B3E5FDD2AE79025ECEE42E70B9C9F34A5513DD1DB8BDCC162EE7C1C72B21CF",
+      "Limitations": "CPU-only. Query timing is 4096 exact time bins over a panning one-eighth extent; excludes geometry, GPU, queue completion and presentation. Fixture generation and oracle use <=65536-event buffers. Oracle sequentially decodes little-endian records, verifies every record against canonical formula, and independently ORs state presence plus leading value. Payload excludes object headers/native mapping metadata. Process working/private memory includes unrelated runtime allocations and mapped residency; raw native allocation bytes unmeasured. Shared workstation contention uncontrolled. No memory cap or RAM gate imposed."
+    },
+    {
+      "Utc": "2026-12-06T01:49:26.325357-08:00",
+      "Runtime": ".NET 10.0.15",
+      "OS": "Microsoft Windows 10.0.26300",
+      "Count": 65536,
+      "Generated": true,
+      "File": "E:\\Artifacts\\ViewportForge\\m5-digital-probe-20261206-094825\\digital-v1-65536.le32",
+      "FirstTick": "-9223372036854775808",
+      "LastTick": "-9223372036854710273",
+      "GenerateMilliseconds": 1318.1922,
+      "OracleMilliseconds": 240.4707,
+      "MapValidationMilliseconds": 13.7926,
+      "IndexBuildMilliseconds": 9.5311,
+      "SourcePayloadBytes": 2097152,
+      "IndexPayloadBytes": 65536,
+      "ProcessWorkingSetBytes": 38715392,
+      "ProcessPrivateBytes": 18075648,
+      "ManagedHeapBytes": 841280,
+      "Queries4096Bins": {
+        "Iterations": 1,
+        "P50Milliseconds": 1.1116,
+        "P95Milliseconds": 1.1116,
+        "P99Milliseconds": 1.1116,
+        "WorstMilliseconds": 1.1116,
+        "CurrentThreadAllocatedBytes": 0,
+        "Checksum": 15
+      },
+      "AllocationPositiveControlBytes": 152,
+      "MeasuredBinarySha256": "C9B3E5FDD2AE79025ECEE42E70B9C9F34A5513DD1DB8BDCC162EE7C1C72B21CF",
+      "Limitations": "CPU-only. Query timing is 4096 exact time bins over a panning one-eighth extent; excludes geometry, GPU, queue completion and presentation. Fixture generation and oracle use <=65536-event buffers. Oracle sequentially decodes little-endian records, verifies every record against canonical formula, and independently ORs state presence plus leading value. Payload excludes object headers/native mapping metadata. Process working/private memory includes unrelated runtime allocations and mapped residency; raw native allocation bytes unmeasured. Shared workstation contention uncontrolled. No memory cap or RAM gate imposed."
+    }
+  ],
+  "NegativeCLI": [
+    {
+      "Arguments": "",
+      "Exit": 1,
+      "Output": "Digital qualification failed: ArgumentException: Usage: DigitalDataProbe <existing-output-directory> [count=1000000] [iterations=240] [--reuse]"
+    },
+    {
+      "Arguments": "E:\\Artifacts\\ViewportForge\\m5-digital-probe-20261206-094825 65535 1",
+      "Exit": 1,
+      "Output": "Digital qualification failed: ArgumentOutOfRangeException: Specified argument was out of the range of valid values. (Parameter 'args')"
+    },
+    {
+      "Arguments": "E:\\Artifacts\\ViewportForge\\m5-digital-probe-20261206-094825 1000000 0",
+      "Exit": 1,
+      "Output": "Digital qualification failed: ArgumentOutOfRangeException: Specified argument was out of the range of valid values. (Parameter 'args')"
+    },
+    {
+      "Arguments": "E:\\Artifacts\\ViewportForge\\m5-digital-probe-20261206-094825 1000000 1 --wrong",
+      "Exit": 1,
+      "Output": "Digital qualification failed: ArgumentException: Usage: DigitalDataProbe <existing-output-directory> [count=1000000] [iterations=240] [--reuse]"
+    },
+    {
+      "Arguments": "E:\\Artifacts\\ViewportForge\\m5-digital-probe-20261206-094825\\absent 1000000 1",
+      "Exit": 1,
+      "Output": "Digital qualification failed: DirectoryNotFoundException: E:\\Artifacts\\ViewportForge\\m5-digital-probe-20261206-094825\\absent"
+    }
+  ],
+  "OraclePositiveControl": {
+    "Case": "Canonical formula corruption oracle positive control",
+    "Exit": 1,
+    "Output": "Digital qualification failed: InvalidDataException: Noncanonical fixture at event 100."
+  },
+  "WrongLength": {
+    "Case": "Wrong file length",
+    "Exit": 1,
+    "Output": "Digital qualification failed: InvalidDataException: Reuse fixture length differs."
+  },
+  "CurrentProbeAndBenchmarkSourceHashes": [
+    {
+      "File": "tools/DigitalDataProbe/Program.cs",
+      "SHA256": "8BC51508940F2EB76E30DE272A2BAC3B53F1A26DB11189DC3106BA827FBFC8CB"
+    },
+    {
+      "File": "tools/DigitalDataProbe/DigitalDataProbe.csproj",
+      "SHA256": "530FA32606EDAD61B0B0D2381D90F3CEB4005FBC049AF7A38645103492BC6A20"
+    },
+    {
+      "File": "benchmarks/ViewportForge.Benchmarks/DigitalDataBenchmarks.cs",
+      "SHA256": "C9BCF2D299BE761D7448FA0A2B5F3FAF1FCD926CDD82D5C7098D25A6D5963B41"
+    }
+  ],
+  "BenchmarkDotNetReport": "```\r\n\r\nBenchmarkDotNet v0.15.8, Windows 11 (10.0.26300.10075)\r\nIntel Core i5-10505 CPU 3.20GHz (Max: 3.19GHz), 1 CPU, 12 logical and 6 physical cores\r\n.NET SDK 10.0.404\r\n  [Host]   : .NET 10.0.15 (10.0.15, 10.0.1526.53008), X64 RyuJIT x86-64-v3\r\n  ShortRun : .NET 10.0.15 (10.0.15, 10.0.1526.53008), X64 RyuJIT x86-64-v3\r\n\r\n\r\n```\r\n| Method          | Job        | Toolchain              | IterationCount | LaunchCount | WarmupCount | Transitions | Mean     | Error     | StdDev    | Allocated |\r\n|---------------- |----------- |----------------------- |--------------- |------------ |------------ |------------ |---------:|----------:|----------:|----------:|\r\n| **Visible4096Bins** | **Job-JWQWGO** | **InProcessEmitToolchain** | **Default**        | **Default**     | **Default**     | **1000000**     | **1.591 ms** | **0.0310 ms** | **0.0403 ms** |         **-** |\r\n| Visible4096Bins | ShortRun   | Default                | 3              | 1           | 3           | 1000000     | 1.641 ms | 0.4883 ms | 0.0268 ms |         - |\r\n| **Visible4096Bins** | **Job-JWQWGO** | **InProcessEmitToolchain** | **Default**        | **Default**     | **Default**     | **10000000**    | **4.157 ms** | **0.0932 ms** | **0.2629 ms** |      **34 B** |\r\n| Visible4096Bins | ShortRun   | Default                | 3              | 1           | 3           | 10000000    | 4.446 ms | 4.4225 ms | 0.2424 ms |         - |\r\n",
+  "BenchmarkDotNetCommand": "dotnet $run/build-benchmark/bin/ViewportForge.Benchmarks/release/ViewportForge.Benchmarks.dll --filter *DigitalDataBenchmarks* --inProcess --artifacts $run/bdn"
+}

@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><OutputType>Exe</OutputType><IsAotCompatible>true</IsAotCompatible><EnableNETAnalyzers>true</EnableNETAnalyzers></PropertyGroup>
+ <ItemGroup><ProjectReference Include="../../src/ViewportForge.Data/ViewportForge.Data.csproj" /></ItemGroup>
+</Project>

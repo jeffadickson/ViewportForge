@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><GenerateDocumentationFile>true</GenerateDocumentationFile><EnableNETAnalyzers>true</EnableNETAnalyzers></PropertyGroup></Project>

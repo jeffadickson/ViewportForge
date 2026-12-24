@@ -1,0 +1,249 @@
+{
+  "timestampUtc": "2026-12-05T12:23:57.4559185-08:00",
+  "sourceBaseCommit": "40e1328c32ab4d34f1fcd8a1e0201d8395c0187d",
+  "requirementIds": [
+    "VF-M4-VIEW-001",
+    "VF-M4-DEMO-001",
+    "VF-M4-COMPUTE-001"
+  ],
+  "reviewRole": "Simulated waveform numerical review; reviewer subsequently implemented accepted fixes. GPU self-review by experiment author; no external expert.",
+  "tools": {
+    "runtime": ".NET 10.0.15",
+    "xunit": "2.9.3",
+    "sdk": "10.0.404",
+    "cscheck": "5.0.1",
+    "coverletCollector": "6.0.4",
+    "stryker": "5.2.0"
+  },
+  "sourceFiles": [
+    {
+      "path": "src/ViewportForge.Waveforms/WaveformController.cs",
+      "sha256": "6151F95384384E02874C20A8E02EE614C9C88C2C9488C9603BE45252B360C12E"
+    },
+    {
+      "path": "src/ViewportForge.Waveforms/WaveformCommandJson.cs",
+      "sha256": "5D1D6F4060DA7F1525D4DD0D7929D93C280F6517D32214DD1BBC899D28B8DD23"
+    },
+    {
+      "path": "src/ViewportForge.Waveforms/ViewportForge.Waveforms.csproj",
+      "sha256": "17A0339F73E61228346EE8435990E895C5CDADF205387ADC9B145D0159C2220D"
+    },
+    {
+      "path": "src/ViewportForge.Waveforms/packages.lock.json",
+      "sha256": "79FA86D15BAA9F1C21717D6C2DEEDC32F4C598D935F01D1F6F1FF59E505FFA87"
+    },
+    {
+      "path": "src/ViewportForge.Waveforms/locks/packages.win-x64.aot.lock.json",
+      "sha256": "007DE76E17FBB025E9B731A3B300CB8C277104D9BEDBDB07A6FE134A25A77663"
+    },
+    {
+      "path": "tests/ViewportForge.WaveformTests/WaveformCommandJsonTests.cs",
+      "sha256": "6D8A6D669049BA3C77DD893241ACA0BA8D36010E962B27D90A9F2631152D7E3A"
+    },
+    {
+      "path": "tests/ViewportForge.WaveformTests/ViewportForge.WaveformTests.csproj",
+      "sha256": "C8BBF4DAEDE21DDBB0EA9E82AEB3C7D4BF192BAD3F459E01F9DB9CB58E117EFE"
+    },
+    {
+      "path": "tests/ViewportForge.WaveformTests/PropertyTests.cs",
+      "sha256": "96DD06AD1145D4651AFB7E1010EC89A00126A4F310B3F8B45D97B2CBBCD1A882"
+    },
+    {
+      "path": "tests/ViewportForge.WaveformTests/packages.lock.json",
+      "sha256": "0A4128ED1030CB1526C05A2AC1939E72F11574AD5EB13E51C1A39E07FFDD4028"
+    },
+    {
+      "path": "tests/ViewportForge.WaveformTests/ControllerTests.cs",
+      "sha256": "92DB49B4E3B6FCC153F42E510FDC1D61D12AD550253FF22942901A74424E99F0"
+    },
+    {
+      "path": "Directory.Build.props",
+      "sha256": "83EF4EE1D7DDD580198DB96C1036CBDAA7658F27EBEDBA8F35A6120A2B0BD7EC"
+    },
+    {
+      "path": "global.json",
+      "sha256": "2934469682534729B55021C7AAE29CE1CBA4563E62B37D99E544393928384018"
+    },
+    {
+      "path": "m4-waveforms-nearest-stryker-config.json",
+      "sha256": "8B3E4167193BB73292F2D072E9F5FE583FE6E31A5F7F8035A0556CEF59A94BDF"
+    }
+  ],
+  "sourceUnchangedDuringFinalCampaign": true,
+  "controllerSha256": "6151F95384384E02874C20A8E02EE614C9C88C2C9488C9603BE45252B360C12E",
+  "reportEmbeddedControllerSha256": "6151F95384384E02874C20A8E02EE614C9C88C2C9488C9603BE45252B360C12E",
+  "testResults": {
+    "failed": 0,
+    "configuration": "Release",
+    "currentThreadAllocation": "strict zero after 256 raw/dense preparation warmups; escaping allocation control positive",
+    "passed": 45,
+    "skipped": 0
+  },
+  "seeds": {
+    "nearestMidpointAndAdjacentUlp": "564612051301",
+    "nearestFiniteTriples": "564612051300",
+    "commandCampaign": "564612051210"
+  },
+  "coverage": {
+    "branchesValid": 316,
+    "linesValid": 167,
+    "linesCovered": 166,
+    "limitations": "Managed unit coverage includes generated record members; excludes other assemblies, WGSL, driver allocations, and actual native failures.",
+    "classes": [
+      {
+        "name": "ViewportForge.Waveforms.WaveformCommandJson",
+        "line-rate": "1",
+        "branch-rate": "1"
+      },
+      {
+        "name": "ViewportForge.Waveforms.SampleInspection",
+        "line-rate": "1",
+        "branch-rate": "1"
+      },
+      {
+        "name": "ViewportForge.Waveforms.WaveformController",
+        "line-rate": "0.9915",
+        "branch-rate": "0.9337000000000001"
+      },
+      {
+        "name": "ViewportForge.Waveforms.WaveformController/State",
+        "line-rate": "1",
+        "branch-rate": "1"
+      }
+    ],
+    "branchesCovered": 296,
+    "assembly": "ViewportForge.Waveforms"
+  },
+  "finalTargetedMutation": {
+    "characterSpans": [
+      [
+        12626,
+        13845
+      ],
+      [
+        15868,
+        17360
+      ]
+    ],
+    "generatedWholeProject": 720,
+    "survivors": [
+      {
+        "id": 501,
+        "line": 166,
+        "mutator": "Equality mutation",
+        "replacement": "Math.Abs(a)>Math.Abs(b)"
+      },
+      {
+        "id": 658,
+        "line": 190,
+        "mutator": "Conditional (true) mutation",
+        "replacement": "(true?(last-start)/(source.Count-1):1)"
+      },
+      {
+        "id": 661,
+        "line": 190,
+        "mutator": "Equality mutation",
+        "replacement": "source.Count>=1"
+      },
+      {
+        "id": 675,
+        "line": 196,
+        "mutator": "Conditional (false) mutation",
+        "replacement": "(false?extrema.Minimum:NearestMidpoint(extrema.Minimum,extrema.Maximum).Midpoint)"
+      },
+      {
+        "id": 690,
+        "line": 205,
+        "mutator": "Arithmetic mutation",
+        "replacement": "actualRange/1.1"
+      },
+      {
+        "id": 694,
+        "line": 207,
+        "mutator": "Conditional (false) mutation",
+        "replacement": "(false?2:Math.Max(Math.Abs(center)*.1,2*double.Epsilon))"
+      },
+      {
+        "id": 697,
+        "line": 207,
+        "mutator": "Arithmetic mutation",
+        "replacement": "Math.Abs(center)/.1"
+      },
+      {
+        "id": 701,
+        "line": 211,
+        "mutator": "String mutation",
+        "replacement": "\"\""
+      }
+    ],
+    "survived": 8,
+    "globalCompileErrorsBeforeFilter": 34,
+    "sourceReport": "E:\\Artifacts\\ViewportForge\\windows-x64\\m4-20261205-113157\\waveform-boundary-mutation\\reports\\mutation-report.json",
+    "ignored": 617,
+    "runtimeErrors": 0,
+    "tested": 69,
+    "timeouts": [
+      {
+        "id": 489,
+        "line": 152,
+        "replacement": "sum*2",
+        "replay": "Copied compiled mutant failed the independent dyadic private-contract test as expected; original tool timeout status retained.",
+        "log": "E:\\Artifacts\\ViewportForge\\windows-x64\\m4-20261205-113157\\waveform-timeout-replay\\489\\replay.log",
+        "copiedSourceSha256": "BFE7479AE04603120E32A77AA4489F37B2BF64EAAD4CE23D2D9C505768B9C757"
+      },
+      {
+        "id": 490,
+        "line": 153,
+        "replacement": "((sum-midpoint)-midpoint)-error",
+        "replay": "Copied compiled mutant failed the independent dyadic private-contract test as expected; original tool timeout status retained.",
+        "log": "E:\\Artifacts\\ViewportForge\\windows-x64\\m4-20261205-113157\\waveform-timeout-replay\\490\\replay.log",
+        "copiedSourceSha256": "A0286F7F441F2CD744E9C3600E6B29F46EDFFC25214AF65FD8845B55B9BA5943"
+      }
+    ],
+    "killed": 59,
+    "toolScore": 88.41,
+    "noCoverage": 0,
+    "timeout": 2,
+    "scope": "IsLeftNearest, NearestMidpoint, SumResidual and Fit only"
+  },
+  "historicalBroadMutation": {
+    "supersededNearestAndFit": true,
+    "generated": 704,
+    "noCoverage": 30,
+    "killed": 432,
+    "survived": 169,
+    "controllerSha256": "E23893F7E0C490C59658ACDB10CC6CD8BCC8F1C845C158F7B3CBF0961E7177AC",
+    "toolScore": 68.51,
+    "timeout": 1,
+    "runtimeErrors": 0,
+    "ignored": 38,
+    "compileErrors": 34
+  },
+  "limitations": [
+    "Finite scenario/property tests are not formal proof.",
+    "Remaining broad semantic/equivalence candidates are documented, not claimed closed.",
+    "The two original Stryker timeout causes were not diagnosed; narrow copied-source replays failed assertions.",
+    "CPU remains default based on separately scoped binary32 GPU measurements."
+  ],
+  "bulkRun": "<artifact-root>/ViewportForge/windows-x64/m4-20261205-113157",
+  "PostCampaignFormatting": [
+    {
+      "Path": "src/ViewportForge.Waveforms/packages.lock.json",
+      "CurrentHash": "D4769770483AD77F33B3F79CD32B6BD9D3C5666CD860774F87372EB0670C71BB",
+      "TestedHash": "79FA86D15BAA9F1C21717D6C2DEEDC32F4C598D935F01D1F6F1FF59E505FFA87",
+      "Reason": "Post-campaign JSON LF normalization; scope values/source unchanged"
+    },
+    {
+      "Path": "src/ViewportForge.Waveforms/locks/packages.win-x64.aot.lock.json",
+      "CurrentHash": "07926439A03A0875EA761DB6694E6CFA183BF3C1B1903CFD43CFF61C44D0B563",
+      "TestedHash": "007DE76E17FBB025E9B731A3B300CB8C277104D9BEDBDB07A6FE134A25A77663",
+      "Reason": "Post-campaign JSON LF normalization; scope values/source unchanged"
+    },
+    {
+      "Path": "tests/ViewportForge.WaveformTests/packages.lock.json",
+      "CurrentHash": "97DABBF83D74BEB5B0E77848E6AEFAFE68A4B9A7A1F28DAF67F26B5932AAFB1C",
+      "TestedHash": "0A4128ED1030CB1526C05A2AC1939E72F11574AD5EB13E51C1A39E07FFDD4028",
+      "Reason": "Post-campaign JSON LF normalization; scope values/source unchanged"
+    }
+  ]
+}

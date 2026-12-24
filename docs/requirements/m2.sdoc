@@ -1,0 +1,50 @@
+[DOCUMENT]
+TITLE: M2 rendering foundation acceptance
+
+[REQUIREMENT]
+UID: VF-M2-CONTRACT-001
+STATUS: Verified
+TITLE: Backend-independent rendering contract
+STATEMENT: >>>
+Core shall reference no UI or backend package. Rendering shall define typed frame tickets, render outcomes and resource/submission statistics shared by independent WebGPU, Skia and reference implementations. Frame-boundary interface dispatch is permitted; primitive traversal shall use contiguous unmanaged spans. Invalid submissions shall not change the last accepted frame. Empty frames clear; zero-size targets suspend; dimensions and capacities shall be bounded.
+<<<
+
+[REQUIREMENT]
+UID: VF-M2-PRECISION-001
+STATUS: Verified
+TITLE: Precise two-dimensional projection
+STATEMENT: >>>
+The camera shall rebase double world coordinates before scaling to physical pixels, invert that transform and support finite pan and cursor-anchored zoom with documented representability tolerances. Int64 clock origins shall be subtracted using wider integer arithmetic before conversion to double. Nonfinite or overflowed transformations shall fail explicitly. No absolute world-to-float truncation is allowed.
+<<<
+
+[REQUIREMENT]
+UID: VF-M2-BATCH-001
+STATUS: Verified
+TITLE: Batched foundational primitives
+STATEMENT: >>>
+The foundation shall render bounded batches of rectangles, circles and thick line segments using instanced triangle expansion, including coincident-endpoint disk semantics. It shall preserve insertion/compositing order, per-instance half-open clipping and premultiplied source-over output. WebGPU shall draw a nonempty batch with one instanced draw and use persistent bounded buffers. Point and polyline cases may compose these primitives; text, symbols and advanced CAD geometry remain later milestone work.
+<<<
+
+[REQUIREMENT]
+UID: VF-M2-OWNERSHIP-001
+STATUS: Verified
+TITLE: Explicit completion-gated resource ownership
+STATEMENT: >>>
+The render-thread owner shall bound frame reservations and in-flight GPU regions. Reservations, submissions, cancellation and completion shall validate generation and serial identity. A region shall not be reused before queue completion. Busy resize shall preserve existing resources; loss shall invalidate old tickets and return an explicit terminal outcome, with a fresh backend restoring service without destroying caller engineering data. Independent backend instances shall not share callback error state. Disposal shall be idempotent and release creation references safely, including pending callbacks.
+<<<
+
+[REQUIREMENT]
+UID: VF-M2-REFERENCE-001
+STATUS: Verified
+TITLE: Deterministic reference rendering
+STATEMENT: >>>
+The reference renderer shall define deterministic pixel-center analytic coverage, RGBA channel conventions and compositing rounding. Independent analytical tests shall verify pixels, order, clipping and degenerate shapes. CPU-versus-GPU comparisons shall use explicit color/edge tolerances. Skia shall provide a separately identified baseline with documented rasterizer differences. Normal WebGPU rendering shall not read pixels to the CPU; qualification export may request readback explicitly.
+<<<
+
+[REQUIREMENT]
+UID: VF-M2-VERIFY-001
+STATUS: Verified
+TITLE: Reproducible foundation verification and benchmarks
+STATEMENT: >>>
+The public libraries shall be exercised by an executable primitive workload, xUnit, seeded property and malformed-input campaigns, lifetime tests, allocation regression checks, Stryker mutation, Coverlet line/branch coverage and BenchmarkDotNet. Physical GPU tests shall be explicitly opt-in. Evidence shall distinguish Windows hardware, Linux software Vulkan, native AOT, unexecuted platforms, CPU submission/completion timings and presentation. Performance objectives such as 120 Hz and under-20-ms input latency shall not be accepted from offscreen frame timings.
+<<<

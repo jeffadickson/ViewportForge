@@ -1,0 +1,1 @@
+{"stryker-config":{"project":"ViewportForge.Data.csproj","test-projects":["../../tests/ViewportForge.DataTests/ViewportForge.DataTests.csproj"],"mutate":["**/AnalogReduction.cs","**/AnalogEnvelopeIndex.cs","**/AnalogStream.cs","**/StreamingSnapshot.cs","**/Sources.cs"],"concurrency":2,"reporters":["json","html","progress"],"thresholds":{"high":90,"low":70,"break":0}}}

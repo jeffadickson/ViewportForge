@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "WebGPUSharp": {
+        "type": "Direct",
+        "requested": "[0.5.8, )",
+        "resolved": "0.5.8",
+        "contentHash": "bU8RcRsACgW/4NtWFShn+YoBzzCwWYe2sb8uPWLGb0B5a2oCyS7D7CDVKmG8lm98xXFN40iY8cmf/3hyQKl3Qg=="
+      }
+    }
+  }
+}

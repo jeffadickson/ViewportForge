@@ -1,0 +1,65 @@
+{
+  "baseCommit": "da6ea647c99329243b22fed933277dc2240997d7",
+  "timestamp": "2026-12-05T11:42:45.1418186-08:00",
+  "dotnetSdk": "10.0.404",
+  "runtime": ".NET 10.0.15",
+  "webGpuSharp": "0.5.8",
+  "stryker": "5.2.0",
+  "files": [
+    {
+      "path": "tests/ViewportForge.ReductionTests/ViewportForge.ReductionTests.csproj",
+      "sha256": "EE147494237414DBD3CDABCD6341AA12608175E46CF48A159FC2E8DE1D7AA8F8"
+    },
+    {
+      "path": "tests/ViewportForge.ReductionTests/ReductionTests.cs",
+      "sha256": "6C4E6CA09D4D6B23C5D14ABC99AEDD9B4473E95E685E5472A9DC5263F7BF6988"
+    },
+    {
+      "path": "tests/ViewportForge.ReductionTests/packages.lock.json",
+      "sha256": "D0785DA8F96CB0455120EF94FADBCF063F31287543FEECE27E416366CE815144"
+    },
+    {
+      "path": "experiments/ReductionProbe/stryker-config.json",
+      "sha256": "562AF233955E7AD4D962EA945E43BD15FCF7396DB68322D63186ADF58DCC437D"
+    },
+    {
+      "path": "experiments/ReductionProbe/ReductionProbe.csproj",
+      "sha256": "90F123CCE71DB19DA76149B0FB8A289778DEADD45ABB3DEBC867A29D045BDE72"
+    },
+    {
+      "path": "experiments/ReductionProbe/reduce.wgsl",
+      "sha256": "116AEA629F4E8E347C13EDB62C633717ADCE4FD5404DF2E2FF375C83F753E77D"
+    },
+    {
+      "path": "experiments/ReductionProbe/README.md",
+      "sha256": "67728FE9DEC5D4136CEA6577A16500431894A3BE60ADE5116905A1775E233E2A"
+    },
+    {
+      "path": "experiments/ReductionProbe/Program.cs",
+      "sha256": "6E358AE803C53CC758A6F120E2F2AFDC7751E5CA933710B6ECB1F320D2E80DB3"
+    },
+    {
+      "path": "experiments/ReductionProbe/packages.lock.json",
+      "sha256": "A00522C65D85E40BFFB215ADDC4DBC71811390F2E395C19F900018C49975EE05"
+    },
+    {
+      "path": "experiments/ReductionProbe/CpuReduction.cs",
+      "sha256": "3B49CAB80CFD74AD9B8EBCB669E7B7ECB2BD8A8B3E95010BE52FB4E6458BF8DE"
+    },
+    {
+      "path": "experiments/ReductionProbe/ComputeReducer.cs",
+      "sha256": "562449BB0C7B8BCBFCA0F803C11FFB32929020A97D91F068A8517754ABEAF578"
+    },
+    {
+      "path": "src/ViewportForge.WebGPU/NativeCompletion.cs",
+      "sha256": "8DBAB3B545929F4C48FD8A5B0DB9E2E3C6241C9BE47FA98BCE04407485FC7047"
+    }
+  ],
+  "mutationSources": {
+    "path": "experiments/ReductionProbe/CpuReduction.cs",
+    "reportEmbeddedSourceSha256": "75F23F9AF06BE10AD7FA783D0FD721B127721C068E389D40ED39C357178EC88B"
+  },
+  "mutationScope": "CpuReduction only; boundary visibility narrowed to internal/comment after mutation, runtime behavior unchanged; EOF whitespace normalized before final root six-case physical rerun",
+  "bulkRun": "<artifact-root>/ViewportForge/m4-compute-20261205-113638",
+  "postQualificationChanges": "Test-only explicit software-adapter opt-in and LF normalization after frozen compute benchmark; runtime/shader benchmark code unchanged, final Windows/Linux six-case checks passed."
+}

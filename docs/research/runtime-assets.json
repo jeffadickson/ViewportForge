@@ -1,0 +1,39 @@
+{
+  "package": "WebGPUSharp",
+  "version": "0.5.8",
+  "assets": [
+    {
+      "asset": "runtimes/linux-arm64/native/webgpu_dawn.so",
+      "bytes": 15363992,
+      "sha256": "8BB1869B4E35430D1B7AC66F1A94CAB223A7C92D2846C5D826F02FE6B63275F9"
+    },
+    {
+      "asset": "runtimes/linux-x64/native/webgpu_dawn.so",
+      "bytes": 16599856,
+      "sha256": "5BBE1C132980081B39BD7D2553FB5AA52592646821A78C606A39BBE8FCAB60EE"
+    },
+    {
+      "asset": "runtimes/osx-arm64/native/webgpu_dawn.dylib",
+      "bytes": 9893208,
+      "sha256": "74204D20CBA12EB8CEAA0A64F7F3E2C3F0C91BAF9315300D3633776AF9E53D02"
+    },
+    {
+      "asset": "runtimes/osx-x64/native/webgpu_dawn.dylib",
+      "bytes": 11147096,
+      "sha256": "44A2ACF04AD1758AAA73C17C19E95DBCC02B2602EBC0A1BEBE4D5301946466AD"
+    },
+    {
+      "asset": "runtimes/win-arm64/native/webgpu_dawn.dll",
+      "bytes": 11953664,
+      "sha256": "A3CBCAF8F23F12FE374AFE50D7FA97841F86730BDC64ACBE59DCA7676C072A5F"
+    },
+    {
+      "asset": "runtimes/win-x64/native/webgpu_dawn.dll",
+      "bytes": 11218944,
+      "sha256": "694B351A7A71AD1731425C9C36A5A514B8C1BD6D570140651900E4793920E387"
+    }
+  ],
+  "qualification": "Only Windows x64 physical GPU and Linux x64 software Vulkan executed; other bundled RIDs unqualified",
+  "repositoryUrl": "https://github.com/EmilSV/WebGPUSharp",
+  "repositoryCommit": "92efeb053e7d6e73bb65bfc81e4c75acfdab6766"
+}

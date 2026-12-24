@@ -1,0 +1,10 @@
+{
+  "stryker-config": {
+    "project": "ViewportForge.Text.csproj",
+    "test-projects": ["../../tests/ViewportForge.GlyphTests/ViewportForge.GlyphTests.csproj"],
+    "mutate": ["**/GlyphAtlas.cs"],
+    "concurrency": 2,
+    "reporters": ["json", "html", "progress"],
+    "thresholds": {"high": 90, "low": 70, "break": 0}
+  }
+}

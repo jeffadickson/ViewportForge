@@ -1,0 +1,51 @@
+{
+  "runId": "qualification-20261203T094618023",
+  "sourceCommit": "94c4af56079a94f41350249e3464616b300cdfec",
+  "unchangedInputs": true,
+  "scope": "Exploratory offscreen wall time; not presentation latency or GPU timestamps",
+  "cases": [
+    {
+      "case": "skia-720p",
+      "frames": 120,
+      "p50ms": 5.7105,
+      "p95ms": 7.1108,
+      "p99ms": 7.5586,
+      "worstMs": 7.751,
+      "callingThreadBytesPerFrame": 0.4
+    },
+    {
+      "case": "skia-4k",
+      "frames": 120,
+      "p50ms": 13.2316,
+      "p95ms": 18.9122,
+      "p99ms": 25.4702,
+      "worstMs": 27.8825,
+      "callingThreadBytesPerFrame": 0.4
+    },
+    {
+      "case": "gpu-720p",
+      "frames": 120,
+      "p50ms": 0.6748,
+      "p95ms": 0.7849,
+      "p99ms": 0.826,
+      "worstMs": 0.8558,
+      "callingThreadBytesPerFrame": 136.0
+    },
+    {
+      "case": "gpu-4k",
+      "frames": 120,
+      "p50ms": 2.1497,
+      "p95ms": 9.2014,
+      "p99ms": 9.5344,
+      "worstMs": 10.1216,
+      "callingThreadBytesPerFrame": 136.0
+    }
+  ],
+  "coverage": {
+    "assembly": "SurfaceProbe",
+    "linesCovered": 7,
+    "linesValid": 213,
+    "branchesCovered": 2,
+    "branchesValid": 164
+  }
+}

@@ -1,0 +1,1 @@
+{"stryker-config":{"project":"ViewportForge.Waveforms.csproj","test-projects":["../../tests/ViewportForge.WaveformTests/ViewportForge.WaveformTests.csproj"],"mutate":["**/DigitalWaveformController.cs","**/DigitalCommandJson.cs"],"concurrency":2,"reporters":["json","html","progress"],"thresholds":{"high":90,"low":70,"break":0},"configuration":"Release"}}

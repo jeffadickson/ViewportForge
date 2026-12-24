@@ -1,0 +1,19 @@
+{
+  "scope": "Copied/mapped read, copy, offset and lower-bound contracts; UTF16 character spans in LF source",
+  "sha256": "613AE308C7755BC19222E54097BBD33F051D33F927D1C96EDD2819A9D8D723B0",
+  "mutate": [
+    "**/Sources.cs{2631..2859}",
+    "**/Sources.cs{4738..4969}",
+    "**/Sources.cs{8095..8386}",
+    "**/Sources.cs{2486..2604}",
+    "**/Sources.cs{4590..4711}",
+    "**/Sources.cs{7887..8068}",
+    "**/Sources.cs{2122..2233}",
+    "**/Sources.cs{4226..4337}",
+    "**/Sources.cs{7299..7500}",
+    "**/Sources.cs{2260..2459}",
+    "**/Sources.cs{4364..4563}",
+    "**/Sources.cs{7527..7860}"
+  ],
+  "source": "src/ViewportForge.Data/Sources.cs"
+}

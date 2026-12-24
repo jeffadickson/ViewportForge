@@ -1,0 +1,34 @@
+{
+  "stryker-config": {
+    "test-projects": [
+      "../../tests/ViewportForge.DataTests/ViewportForge.DataTests.csproj"
+    ],
+    "concurrency": 2,
+    "reporters": [
+      "json",
+      "html",
+      "progress"
+    ],
+    "project": "ViewportForge.Data.csproj",
+    "thresholds": {
+      "low": 70,
+      "break": 0,
+      "high": 90
+    },
+    "mutate": [
+      "**/Sources.cs{2631..2859}",
+      "**/Sources.cs{4738..4969}",
+      "**/Sources.cs{8095..8386}",
+      "**/Sources.cs{2486..2604}",
+      "**/Sources.cs{4590..4711}",
+      "**/Sources.cs{7887..8068}",
+      "**/Sources.cs{2122..2233}",
+      "**/Sources.cs{4226..4337}",
+      "**/Sources.cs{7299..7500}",
+      "**/Sources.cs{2260..2459}",
+      "**/Sources.cs{4364..4563}",
+      "**/Sources.cs{7527..7860}"
+    ],
+    "configuration": "Release"
+  }
+}

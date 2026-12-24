@@ -1,0 +1,91 @@
+[DOCUMENT]
+TITLE: M3 bounded interactive viewport
+
+[REQUIREMENT]
+UID: VF-M3-COMMAND-001
+STATUS: Verified
+TITLE: Bounded deterministic viewport commands
+STATEMENT: >>>
+The reusable UI-independent controller shall dispatch typed pan, cursor-centered and box zoom, single/toggle/box selection, crosshair movement/snapping, reset, undo, redo and physical resize commands through one handler with stable metadata. It shall copy at most 4096 double-world rectangles, retain at most 32 history entries, reject malformed commands atomically and enforce the creating thread for mutable operations. A no-op shall not consume history. The same registry shall expose closed numeric schemas and structured results through MCP, with bounded pending requests and UI-owner dispatch.
+<<<
+
+[REQUIREMENT]
+UID: VF-M3-GEOMETRY-001
+STATUS: Verified
+TITLE: Relative visibility and truthful selection edges
+STATEMENT: >>>
+The controller shall prepare a complete bounded primitive frame into caller-owned storage. Insufficient capacity shall return count zero without changing the destination. Rectangle visibility and clipping shall use doubles before float conversion. Half-open hit testing shall respect reverse paint order. Grid and axes generation shall remain bounded, and selection shall display original rectangle edges rather than artificial boundaries introduced by viewport clipping.
+<<<
+
+[REQUIREMENT]
+UID: VF-M3-PUBLICATION-001
+STATUS: Verified
+TITLE: Immutable three-slot desktop frame publication
+STATEMENT: >>>
+The Skia compositor viewport shall admit exactly three fixed 32768-primitive CPU arrays over its lifetime, including detach and reattach. Readers shall retain immutable geometry and scaling. Publication shall be keyed by controller identity, local revision and scaling. Saturation shall preserve the last complete frame. Detach shall release producer publication without invalidating borrowers or creating another pool; explicit disposal shall retire producer ownership and preserve live borrowers until release.
+<<<
+
+[REQUIREMENT]
+UID: VF-M3-HOST-001
+STATUS: Verified
+TITLE: Native Avalonia Skia baseline adapter
+STATEMENT: >>>
+The desktop adapter shall translate DIP input to physical typed commands, coalesce status notifications outside rendering, and draw immutable published primitives into a leased Skia canvas with an explicit local clip. The public gallery shall exercise large-origin pan, zoom, selection/history, resize and shutdown. Windows and Linux smoke, startup scaling, native AOT and visual inspection evidence shall distinguish tested behavior from unqualified live input, DPI transitions, WebGPU composition and presentation latency.
+<<<
+
+[REQUIREMENT]
+UID: VF-M3-GPU-TEXT-001
+STATUS: Verified
+TITLE: Completion-safe ordered glyph instancing
+STATEMENT: >>>
+The WebGPU backend shall accept immutable append-only atlas snapshots with at most 256 padded cells and caller-owned validated glyph instances. It shall preserve explicit primitive/text draw order, upload newly admitted cells once, reject malformed ranges before queue writes, keep at most three in-flight frame reservations with paired primitive/glyph buffer regions, reject atlas replacement while work remains pending, and reupload after backend recreation. CPU/GPU differential masks and independent alpha blending shall be tested. Capacity exhaustion is explicit; eviction and unsupported color/fallback text are not required for this bounded version.
+<<<
+
+[REQUIREMENT]
+UID: VF-M3-LABELS-001
+STATUS: Verified
+TITLE: Numeric engineering labels
+STATEMENT: >>>
+The gallery shall display double-precision world origins, explicitly relative numeric axis offsets and cursor world coordinates using the pinned shaped glyph cache. Label publication shall validate at most 32 labels, 4096 UTF16 units and 4096 glyph placements, with each label at most 1024 units. Offscreen glyphs shall be clipped without corrupting texture coordinates or rejecting unrelated visible glyphs. Cache exhaustion and unsupported glyphs shall return explicit statuses.
+<<<
+
+[REQUIREMENT]
+UID: VF-M3-AUTOMATION-001
+STATUS: Verified
+TITLE: Bounded shared command automation
+STATEMENT: >>>
+An optional UI-independent automation library shall use the maintained official MCP SDK for protocol handling and discover the same typed viewport command registry. The application shall marshal commands onto the controller owner thread, return structured outcomes and never open dialogs for missing parameters. Stdio framing shall bound incoming and outgoing messages, nesting and outstanding requests through response flush; malformed, duplicate or oversized input shall not execute commands. Cancellation and EOF shall retire the server without blocking the UI thread.
+<<<
+
+[REQUIREMENT]
+UID: VF-M3-PRESENT-001
+STATUS: Verified
+TITLE: Executable GPU desktop gallery
+STATEMENT: >>>
+The Windows Avalonia gallery shall render the reusable viewport and shaped labels through a native-child WebGPU surface with advertised format negotiation and GPU-only target-to-surface composition. It shall handle resize, zero-size suspension, reattachment and cleanup with explicit callback ownership. Other platforms shall retain the executable Skia adapter. Smoke checks shall distinguish queue completion from actual display presentation and shall not claim zero-copy or input latency from frame counts. Cross-platform physical hardware qualification remains M7.
+<<<
+
+[REQUIREMENT]
+UID: VF-M3-GLYPH-BATCH-001
+TITLE: Multi-lane positioned text
+STATEMENT: The opt-in batch path shall accept up to 1024 positioned labels within 4096 UTF16 units and placements while preserving the 32-label gallery contract.
+
+[REQUIREMENT]
+UID: VF-TIMING-LANES-01
+TITLE: Shared timing camera
+STATEMENT: One exact camera shall accept bounded time restoration and render borrowed lanes with matching extents into caller-sized bands without changing its primary index or stale primary output.
+
+[REQUIREMENT]
+UID: VF-NAV-01
+TITLE: Bounded navigation delivery
+STATEMENT: On opt-in pan and zoom, coalesce posted UI work per attachment, retire GPU work without blocking, defer when two surface slots are occupied, and distinguish newly submitted content from repaint. Cancel waiting consumers on teardown. Trace WebGpuViewportHost and WebGpuViewportHost.Navigation to docs/verification/navigation.md. The 60 updates per second goal needs physical GPU evidence.
+
+[REQUIREMENT]
+UID: VF-NAV-02
+TITLE: Responsive presentation and bounded retirement
+STATEMENT: Prefer advertised Mailbox for responsive attachments, retain FIFO compatibility, and never busy-spin on a full queue. Trace WebGpuBackend.SurfacePolicy, WebGpuViewportHost and SurfacePresentationTests to docs/verification/navigation.md.
+
+[REQUIREMENT]
+UID: VF-CI-01
+TITLE: Standalone public verification
+STATEMENT: Push and pull request CI shall restore the locked solution, build Release and run CPU tests with coverage on Windows and Linux. Build Sphinx and export StrictDoc on Linux. Physical GPU qualification remains a manual main-branch workflow. Trace .github/workflows/cpu-verification.yml and gpu-qualification.yml to the repository Actions runs.

@@ -1,0 +1,33 @@
+name: Physical GPU differential check (manual workstation only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gpu:
+    # Never run an arbitrary branch on a workstation.
+    if: github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, Windows, X64, viewportforge-gpu]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - run: dotnet restore ViewportForge.slnx --locked-mode
+      - run: dotnet test tests/ViewportForge.ExperimentTests -c Release --collect:"XPlat Code Coverage" --results-directory artifacts/physical-coverage
+        env:
+          VIEWPORTFORGE_NATIVE_GPU_TESTS: '1'
+          VIEWPORTFORGE_ALLOW_SOFTWARE_GPU: '0'
+      - run: dotnet run --project experiments/SurfaceProbe -c Release -- raw-check
+      - run: dotnet test tests/ViewportForge.RenderingTests -c Release --collect:"XPlat Code Coverage" --results-directory artifacts/m2-physical-coverage
+        env:
+          VIEWPORTFORGE_NATIVE_GPU_TESTS: '1'
+          VIEWPORTFORGE_ALLOW_SOFTWARE_GPU: '0'
+      - run: dotnet test tests/ViewportForge.InteractionTests -c Release --collect:"XPlat Code Coverage" --results-directory artifacts/m3-physical-interaction-coverage
+        env:
+          VIEWPORTFORGE_NATIVE_GPU_TESTS: '1'
+          VIEWPORTFORGE_ALLOW_SOFTWARE_GPU: '0'
+      - run: dotnet test tests/ViewportForge.ReductionTests -c Release --collect:"XPlat Code Coverage" --results-directory artifacts/m4-physical-reduction-coverage
+        env:
+          VIEWPORTFORGE_NATIVE_GPU_TESTS: '1'
+          VIEWPORTFORGE_ALLOW_SOFTWARE_GPU: '0'

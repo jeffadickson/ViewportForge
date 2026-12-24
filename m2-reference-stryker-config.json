@@ -1,0 +1,10 @@
+{
+  "stryker-config": {
+    "project": "ViewportForge.Reference.csproj",
+    "test-projects": ["../../tests/ViewportForge.RenderingTests/ViewportForge.RenderingTests.csproj"],
+    "mutate": ["**/ReferenceBackend.cs"],
+    "concurrency": 2,
+    "reporters": ["json", "html", "progress"],
+    "thresholds": {"high": 90, "low": 70, "break": 0}
+  }
+}

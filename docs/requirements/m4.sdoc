@@ -1,0 +1,58 @@
+[DOCUMENT]
+TITLE: M4 bounded analog waveform viewer
+
+[REQUIREMENT]
+UID: VF-M4-STORAGE-001
+STATUS: Verified
+TITLE: Immutable engineering samples
+STATEMENT: >>>
+The backend-independent Data library shall support copied uniform and nonuniform double samples and read-only exact-length little-endian float64 memory-mapped uniform samples, with up to one billion samples. Time origin and relative offsets shall remain separate doubles. Nonuniform offsets shall be finite and nondecreasing, retaining duplicates in source order. NaN means unknown; infinity is invalid. Native reads and disposal shall not overlap an invalid mapping. Caller-held immutable sources shall outlive borrowed indexes.
+<<<
+
+[REQUIREMENT]
+UID: VF-M4-ENVELOPE-001
+STATUS: Verified
+TITLE: Exact multiresolution extrema
+STATEMENT: >>>
+An immutable reduction hierarchy shall answer arbitrary half-open sample ranges with exact known minimum, maximum and unknown count, preserving isolated extrema. Empty/all-unknown extrema shall remain NaN and zero extrema shall be positive zero. Equal-index envelope partitions shall use exact integer boundaries. Interior queries shall use hierarchical summaries with at most two partial 64-sample leaves; warmed queries shall allocate zero current-thread managed bytes. Scalar and SIMD construction shall agree with independent scans.
+<<<
+
+[REQUIREMENT]
+UID: VF-M4-STREAM-001
+STATUS: Verified
+TITLE: Bounded acknowledged streaming
+STATEMENT: >>>
+A bounded uniform stream shall reserve capacity before copying input, expose explicit Busy, InvalidInput, CapacityExceeded, Cancelled and Disposed outcomes, and acknowledge Success only after complete immutable publication. Total samples, retained blocks, block size and admitted requests shall have explicit limits. Cancellation before commit shall preserve previous state; cancellation after commit shall not revoke accepted data. Only new raw blocks shall be reduced. Snapshots shall remain usable independently of producer and other-reader disposal; shutdown shall observe pending work.
+<<<
+
+[REQUIREMENT]
+UID: VF-M4-VIEW-001
+STATUS: Verified
+TITLE: Responsive bounded analog viewport
+STATEMENT: >>>
+A UI-independent waveform controller shall expose the shared typed command contract for pan, cursor-centered horizontal zoom, two-axis box zoom, interval selection, cursor inspection/snapping, history, reset and physical resize. Detailed rendering shall break known segments at unknown samples. Overview rendering shall query exact per-time-pixel envelopes and mark unknown presence without connecting extrema across bins. Geometry shall be bounded, clipped in double coordinates before float conversion, cached per revision and atomically copied to caller storage. Invalid or unrepresentable commands shall preserve state. Snapshot replacement shall follow while enabled; pan/zoom suspend follow and reset resumes it.
+<<<
+
+[REQUIREMENT]
+UID: VF-M4-DEMO-001
+STATUS: Verified
+TITLE: Executable native waveform integration
+STATEMENT: >>>
+The WaveformViewer sample shall use reusable source/controller/host libraries for synthetic, mapped and streaming data. Acquisition/indexing shall run away from UI ownership, and snapshot handoff shall be bounded and acknowledged. The Skia adapter and Windows native-child WebGPU adapter shall render the same controller geometry with numeric time-origin/relative-offset/voltage labels. The official-SDK stdio MCP adapter shall discover the same thirteen typed operations, preserve unknown inspection as null, expose selected interval and reject malformed commands atomically. Readiness shall follow loaded geometry/frame progress, not an earlier empty frame. Windows Native AOT and real desktop smoke shall be exercised with limitations recorded.
+<<<
+
+[REQUIREMENT]
+UID: VF-M4-COMPUTE-001
+STATUS: Verified
+TITLE: Bounded GPU compute comparison
+STATEMENT: >>>
+An independent opt-in WebGPU float32 reduction experiment shall compare exact finite extrema and unknown counts with independent CPU results, including subnormals, signed zero, all-unknown and uneven partitions. It shall report CPU scalar/SIMD, resident compute/readback and full input-upload/compute/readback timings separately, including p50, p95, p99 and worst, with explicit completion semantics and adapter identity. Float32 results shall not be presented as double-source qualification. The measured evidence shall determine whether GPU compute becomes a default.
+<<<
+
+[REQUIREMENT]
+UID: VF-M4-LARGE-001
+STATUS: Verified
+TITLE: Hundred-million sample qualification
+STATEMENT: >>>
+The mapped uniform path shall be exercised with 100 million double samples containing known isolated extrema and unknowns. Scalar/SIMD-built indexes and 4096-bin outputs shall match an independent sequential file oracle. Record raw and summary payload sizes, validation/build/query times and percentiles, managed allocation counters with a positive control, process memory and their measurement limitations. The real viewer shall open the mapped dataset. Distinguish data preparation, GPU queue completion and actual display presentation; 120 Hz and input-to-display latency remain separate qualification objectives.
+<<<

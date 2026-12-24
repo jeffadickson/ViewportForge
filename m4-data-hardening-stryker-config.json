@@ -1,0 +1,30 @@
+{
+  "stryker-config": {
+    "reporters": [
+      "json",
+      "html",
+      "progress"
+    ],
+    "concurrency": 2,
+    "project": "ViewportForge.Data.csproj",
+    "mutate": [
+      "**/Sources.cs",
+      "**/AnalogStream.cs{1931..4513}",
+      "**/AnalogStream.cs{6505..9030}",
+      "**/StreamingSnapshot.cs{1688..2521}",
+      "**/StreamingSnapshot.cs{5806..5917}",
+      "**/StreamingSnapshot.cs{6227..6271}",
+      "**/AnalogEnvelopeIndex.cs{2140..2180}",
+      "**/AnalogEnvelopeIndex.cs{2548..2587}"
+    ],
+    "configuration": "Release",
+    "thresholds": {
+      "low": 70,
+      "high": 90,
+      "break": 0
+    },
+    "test-projects": [
+      "../../tests/ViewportForge.DataTests/ViewportForge.DataTests.csproj"
+    ]
+  }
+}

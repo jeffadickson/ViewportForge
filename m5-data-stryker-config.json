@@ -1,0 +1,11 @@
+{
+  "stryker-config": {
+    "project": "ViewportForge.Data.csproj",
+    "test-projects": ["../../tests/ViewportForge.DataTests/ViewportForge.DataTests.csproj"],
+    "mutate": ["**/DigitalSources.cs", "**/DigitalMappedSource.cs", "**/DigitalEnvelopeIndex.cs"],
+    "concurrency": 2,
+    "additional-timeout": 5000,
+    "reporters": ["json", "html", "progress"],
+    "thresholds": {"high": 90, "low": 70, "break": 0}
+  }
+}

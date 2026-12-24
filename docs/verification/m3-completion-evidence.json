@@ -1,0 +1,1029 @@
+{
+  "Utc": "2026-12-05T18:27:23.7474578Z",
+  "Runtime": "10.0.15",
+  "Mode": "M3",
+  "PhysicalGpuRequested": true,
+  "SoftwareGpuAllowed": false,
+  "DesktopRequested": true,
+  "Results": [
+    {
+      "Name": "build",
+      "Arguments": [
+        "build",
+        "ViewportForge.slnx",
+        "-c",
+        "Release",
+        "--artifacts-path",
+        "$QUALIFICATION\\build",
+        "-p:RestoreLockedMode=true"
+      ],
+      "ExpectedExit": 0,
+      "ActualExit": 0,
+      "Passed": true,
+      "TimedOut": false,
+      "ElapsedMs": 250365.0351,
+      "NativeGpuTests": "1",
+      "AllowSoftwareGpu": "0",
+      "DesktopTests": "1"
+    },
+    {
+      "Name": "m3-full-coverage",
+      "Arguments": [
+        "test",
+        "ViewportForge.slnx",
+        "-c",
+        "Release",
+        "--no-build",
+        "--artifacts-path",
+        "$QUALIFICATION\\build",
+        "--collect:XPlat Code Coverage",
+        "--results-directory",
+        "$QUALIFICATION\\coverage"
+      ],
+      "ExpectedExit": 0,
+      "ActualExit": 0,
+      "Passed": true,
+      "TimedOut": false,
+      "ElapsedMs": 168796.6381,
+      "NativeGpuTests": "1",
+      "AllowSoftwareGpu": "0",
+      "DesktopTests": "1"
+    },
+    {
+      "Name": "m3-cpu-interaction",
+      "Arguments": [
+        "$QUALIFICATION\\build\\bin\\ViewportForge.Benchmarks\\release\\ViewportForge.Benchmarks.dll",
+        "--interaction-probe"
+      ],
+      "ExpectedExit": 0,
+      "ActualExit": 0,
+      "Passed": true,
+      "TimedOut": false,
+      "ElapsedMs": 6254.5671,
+      "NativeGpuTests": "1",
+      "AllowSoftwareGpu": "0",
+      "DesktopTests": "1"
+    },
+    {
+      "Name": "m3-skia-desktop",
+      "Arguments": [
+        "$QUALIFICATION\\build\\bin\\InteractiveGallery\\release\\InteractiveGallery.dll",
+        "--smoke"
+      ],
+      "ExpectedExit": 0,
+      "ActualExit": 0,
+      "Passed": true,
+      "TimedOut": false,
+      "ElapsedMs": 37137.9653,
+      "NativeGpuTests": "1",
+      "AllowSoftwareGpu": "0",
+      "DesktopTests": "1"
+    },
+    {
+      "Name": "m3-skia-mcp-process",
+      "Arguments": [
+        "$QUALIFICATION\\build\\bin\\GalleryAutomationProbe\\release\\GalleryAutomationProbe.dll",
+        "$QUALIFICATION\\build\\bin\\InteractiveGallery\\release\\InteractiveGallery.dll"
+      ],
+      "ExpectedExit": 0,
+      "ActualExit": 0,
+      "Passed": true,
+      "TimedOut": false,
+      "ElapsedMs": 15514.177,
+      "NativeGpuTests": "1",
+      "AllowSoftwareGpu": "0",
+      "DesktopTests": "1"
+    },
+    {
+      "Name": "m3-gpu-desktop",
+      "Arguments": [
+        "$QUALIFICATION\\build\\bin\\InteractiveGallery\\release\\InteractiveGallery.dll",
+        "--gpu",
+        "--smoke"
+      ],
+      "ExpectedExit": 0,
+      "ActualExit": 0,
+      "Passed": true,
+      "TimedOut": false,
+      "ElapsedMs": 9747.8158,
+      "NativeGpuTests": "1",
+      "AllowSoftwareGpu": "0",
+      "DesktopTests": "1"
+    },
+    {
+      "Name": "m3-gpu-mcp-process",
+      "Arguments": [
+        "$QUALIFICATION\\build\\bin\\GalleryAutomationProbe\\release\\GalleryAutomationProbe.dll",
+        "$QUALIFICATION\\build\\bin\\InteractiveGallery\\release\\InteractiveGallery.dll",
+        "--gpu"
+      ],
+      "ExpectedExit": 0,
+      "ActualExit": 0,
+      "Passed": true,
+      "TimedOut": false,
+      "ElapsedMs": 6375.8112,
+      "NativeGpuTests": "1",
+      "AllowSoftwareGpu": "0",
+      "DesktopTests": "1"
+    },
+    {
+      "Name": "m3-gpu-text-timing",
+      "Arguments": [
+        "$QUALIFICATION\\build\\bin\\ViewportForge.Benchmarks\\release\\ViewportForge.Benchmarks.dll",
+        "--gpu-text-probe"
+      ],
+      "ExpectedExit": 0,
+      "ActualExit": 0,
+      "Passed": true,
+      "TimedOut": false,
+      "ElapsedMs": 15397.2719,
+      "NativeGpuTests": "1",
+      "AllowSoftwareGpu": "0",
+      "DesktopTests": "1"
+    }
+  ],
+  "SourcesUnchanged": true,
+  "CapturedInputSha256": {
+    ".config/dotnet-tools.json": "D651D315A286F21EB223C2AD75C2162B7514C3403EBD0EEB84C80B293FC218E8",
+    ".github/workflows/cpu-verification.yml": "ACF6EA53D7AE62E4A7E1140735E808BF968D6BABB9094F9FB6B2A9A3A2159F5E",
+    ".github/workflows/gpu-qualification.yml": "CB4C89D60BE8618CBB9794855127DE5FC81662D9DD4DA95F22626334588A0C0E",
+    "Directory.Build.props": "83EF4EE1D7DDD580198DB96C1036CBDAA7658F27EBEDBA8F35A6120A2B0BD7EC",
+    "ViewportForge.slnx": "FB4BBDA288A6C4D7C65CDC260EFA9439283F717DB89D6F59043F9A72DE10AC22",
+    "benchmarks/ViewportForge.Benchmarks/EngineeringBenchmarks.cs": "B4F29D53195E5EF57370B6DAB1092226BE1972288C0F5491B71E176B2BB2DE49",
+    "benchmarks/ViewportForge.Benchmarks/FoundationBenchmarks.cs": "A64C35BE9A8DA6158FCD23F82D620F448F74A655D76B55DCE4DDDDEC6291B407",
+    "benchmarks/ViewportForge.Benchmarks/GlyphCacheBenchmarks.cs": "6FFDCF38C65254FD90116964EAB3A5D35C176D83A0A56FE9299E1AA2AD8D6369",
+    "benchmarks/ViewportForge.Benchmarks/GpuTextTimingProbe.cs": "5E13A6435642315394521A79F9E3199EEDD7BC3E3AACF7B0F6C5C240066C5728",
+    "benchmarks/ViewportForge.Benchmarks/Program.cs": "6142DAB1019A6A5919579772B7F20EE12866797C822863280CBB9A43936C1760",
+    "benchmarks/ViewportForge.Benchmarks/RawGpuBenchmarks.cs": "E426BB7D99318A512F3048D13B0E9AC01653C3C7A4973E7346C3AC277C6EBD36",
+    "benchmarks/ViewportForge.Benchmarks/ViewportForge.Benchmarks.csproj": "3429802E37484FBCFB4289E7DEA5D262F5163532B53C4F717EBBBC487F47BC70",
+    "benchmarks/ViewportForge.Benchmarks/ViewportInteractionBenchmarks.cs": "C99F60C729944371988F48DA2FFAFA7215BE191724D77020BD1A0792D80FE4B9",
+    "benchmarks/ViewportForge.Benchmarks/WaveformInteractionBenchmarks.cs": "C44EB11EAD58D3A1ADCD3789998B7FD3BA0E53EC669D9DC7B7069C22188C4406",
+    "benchmarks/ViewportForge.Benchmarks/packages.lock.json": "FFBB51676C3ECFBB1E4DFAD9D44608355E6F7C2B3A0F3FB84E5B7B292BCC23E6",
+    "docs/requirements/m2.sdoc": "8E2878F65B9B6E158DF7612429F7071EA8C3032673031AACFA13DA64D6493163",
+    "docs/requirements/m3-glyphs.sdoc": "7878416C39A43C73A316AA6EEC893BCDC156A20329E5CF9E3E8C54FE3317FF58",
+    "docs/requirements/m3.sdoc": "8169542B0605968DD103F7A2E7863C8070BED831531D66E3CF60977CDEEBBCD8",
+    "docs/requirements/tooling.txt": "7840811031154246AF7FFD71F1861C7DDA336FFEB849B4AD725734E61391DD20",
+    "docs/requirements/viewportforge.sdoc": "C86505BFC8953890C09BA6F568BF02353CF8D724030670731DD0C92E9B65E43F",
+    "docs/research/dawn-shared-bridge.json": "71C4DE6351D32DAA429D141FE824F17414293B0B6F1182FE973DEE3EF6759FD9",
+    "docs/research/repository-status.json": "E65CBC0AF63BDD164C56E8BEE2BE28626528021C157162BD25A4D044A58DEBE4",
+    "docs/research/runtime-assets.json": "51AA7892D7A1ADC3FF4DB67668F159F948B72C5D2FD86E8D42CD47C4F50D7EDD",
+    "docs/research/source-manifest.json": "0135C1F74AA48B7024D15D8FDFF4DD399260FE2D9808A83679919870EFC3EFB0",
+    "docs/sphinx/tooling.txt": "A4C8A0B648332573D8C34BC94461C275167F9CDEBA27E039DF9646BC3E98A960",
+    "docs/tooling-lock.txt": "A041AA4ECE70C60C280563C5B7A339D357906DC631D794DF9422319E1E9E96C9",
+    "docs/verification/aot-lock-hashes.json": "78B1B88FAD56628AD6EC36501F0FCD70664FEFF478D9C64097C365779F304F68",
+    "docs/verification/frame-preparation-evidence.json": "E88533AC3B86E7C15994A0D378D33059AEF60B1E741F6435D79AA2ED057BF689",
+    "docs/verification/images/decision-waveform-linux-150.png": "1AE012877FB0BDB86A9B13DD0841D14BC2A553DB563452F22251BE53AEEDCF9E",
+    "docs/verification/images/frame-preparation-skia-linux-150.png": "08764A622B817C9AB43413023BB5152A3786F371240F88710612AF0EBDBEDC5A",
+    "docs/verification/images/m1-linux-150.png": "289AAA9A05DA246C8D9E25AD9CE8B6624D4775EB8A99BA1F9CFA1408ABC67EF5",
+    "docs/verification/images/m2-gallery.png": "CBA06D78311F5590431AB5E479328774F94AC0D34BD19BB4C026B74F430A8301",
+    "docs/verification/images/m3-completion-linux-150.png": "E525D6E7D79F7F79896E6D4F0AC9CF1E46EE287793A4F0AC9177FED618672112",
+    "docs/verification/images/m3-completion-windows-gpu.png": "D569EC8F9A6D46D4DBA4759C315822EA5D8E93AE71DC49346DAD9E3E1E36C05E",
+    "docs/verification/images/m3-glyph-linux-150.png": "993682818A375A6DF8A163BFC90F9A01F07222C13DC38CB46B36870E1B1AD163",
+    "docs/verification/images/m3-slice-linux-150.png": "328519A183C846AC6494B273B306F4D6E3FB43D1DD1A2E257190B5E44F222284",
+    "docs/verification/m2-evidence.json": "513B7D8ED00DDAAE58770F05379EA766541E05CFC66D5D545A109037928A0232",
+    "docs/verification/m3-glyph-evidence.json": "D4F4964D451D4F1F183A9DB2FCAEA900082B87CD27BBEC60A2E39E69FDFF7529",
+    "docs/verification/m3-slice-evidence.json": "B461BDD93A1FC1C4472B1A99B0022EC5994E1920FCBB4D1A24185085890BE57B",
+    "docs/verification/metrics.json": "B1FBDCCA64C593967E19E7E055027A95E306BBC655AD07B7640D4D32560E825D",
+    "docs/verification/raw-ownership-source-hashes.json": "019311A4B09F894F484F7DAE2E6C0DFC3B609B22E52351FBA99F00AD41C8434A",
+    "docs/verification/raw-ownership-summary.json": "A77B1FA461409CB5BC9A05BBB02FF993CD27FAA9A03D54CB5AC37FAE18F01EA1",
+    "docs/verification/source-hashes.json": "E653F7A228D8A44598CDD9EAB33E9074D1FA9616BED17C404BFB3865638A8DE9",
+    "engineering-stryker-config.json": "859A2E018F2C40D94B1E23AA2C2013D1F9F5E37CC206FE689F231738755F81CF",
+    "experiments/CompositionProbe/CompositionProbe.csproj": "30297C80243C786A820B30ECBB3AC5964ECFA3BD178D439695E9F79FE2B6D917",
+    "experiments/CompositionProbe/Program.cs": "E3E0C26096B784F4AB0001858258E10EAEF9BF022AA18F73F6338C05FFF2D806",
+    "experiments/CompositionProbe/locks/packages.win-x64.aot.lock.json": "D0CF1626BE01A57DE53F512CFC7E627EDE552DE2C84BD2A867B404F99E13F742",
+    "experiments/CompositionProbe/packages.lock.json": "6AAE727A38A428F8B7579322B64CEA900A5E4CBAD6A33F2CFC274BB15A4796F3",
+    "experiments/EngineeringModel/.editorconfig": "40343E01B9492BF8F2181DC8CE19EAA9E7D8D9B04C7067645D2CFC1A392D6F90",
+    "experiments/EngineeringModel/EngineeringModel.cs": "6931D6DAF111540546CB712645F852EE71C03CFB7F3121A1AC91589BA40228A9",
+    "experiments/EngineeringModel/EngineeringModel.csproj": "AD72F04B1356EFFB5B86F801B46D9AA25FBB16F787CB749B10DAED455B2297AE",
+    "experiments/EngineeringModel/locks/packages.linux-x64.aot.lock.json": "1B81E4047769276616448FD3A751AAB95D06D8C1AFA76971105E94CB76A3DC36",
+    "experiments/EngineeringModel/locks/packages.win-x64.aot.lock.json": "E9235A1A54BAFD3CCEF9AEF8585CF524A7FB35D7D2BB6DE5EF773C10FC27069C",
+    "experiments/EngineeringModel/packages.lock.json": "A4364D81A6DE2707D66FBCED18FBBC926C882AB96E1D1AEBBB17E871285B9D75",
+    "experiments/SurfaceProbe/AssemblyInfo.cs": "1A3A4F376F6786E806795B66B1400B83A90275B0DB55BC26A62DF45941E89923",
+    "experiments/SurfaceProbe/CompositionCapabilities.cs": "596C9D5446487B1D8BCE2BE8EE700FFC828A31F477716B343DBD4327A53F777F",
+    "experiments/SurfaceProbe/DawnSharedApi.cs": "5B2338A7340F70BE1EBA74F92C46D28AD6D99CB35BD0407A2834D240D8847617",
+    "experiments/SurfaceProbe/FrameMeasurements.cs": "391816F96F2CBBE2340360FCE57CE892E66AAFB82E5868531E1D702F163CAD6C",
+    "experiments/SurfaceProbe/GpuProbe.cs": "30F65B69E9B9D6D3878746BC0A342A4829261417EDDDF224980229786B96A30D",
+    "experiments/SurfaceProbe/IrregularWorkload.cs": "DF3E7BE13B6252D68EAC575B5CDECB872E9683BB654B09AC08E8BC9DABD492A4",
+    "experiments/SurfaceProbe/NativeCompletion.cs": "2D70021093C72F59EBD497F755E240A638709ECEA0BE12E08FDD7D61DCA8BAAF",
+    "experiments/SurfaceProbe/NativeWindow.cs": "F3FA49617B17609BAC3B7C1DF3EEB5EEBF136C4A019956A59D49BCA8DEF6BF55",
+    "experiments/SurfaceProbe/ProbeApp.cs": "196F5CE41A91397723D4245B3CB53CEEF440C4AE632322FF48615FC9EBFC03B9",
+    "experiments/SurfaceProbe/ProbeInteraction.cs": "7B2A1EE67DE46ED9756038AB3A5BE896CCA43E952884DDEC2E83A4DADA367CF2",
+    "experiments/SurfaceProbe/Program.cs": "C7A95222783FFE008018DA0282E77F6C69CAA1A08603AA6911874B91A4CA2C26",
+    "experiments/SurfaceProbe/RawGpuProbe.cs": "8F879EB06CA677D4A71B7EEB5AD1367D4A9C5F20593D0CC71008A3A7B2B06071",
+    "experiments/SurfaceProbe/RawGpuValidationException.cs": "5537D826081C1C23F20DD4C6D2CB24F843F16614A682B427A79530285075F282",
+    "experiments/SurfaceProbe/SkiaWorkload.cs": "5A4C2CC5641585063476B866C67A4800E58A6ADEAEAF35EBBF0D1A0DA175CB50",
+    "experiments/SurfaceProbe/SurfaceProbe.csproj": "ECC1555545BD1733A80E05BE25196DBB78C1912228DEA04B474EB6971F3F92A0",
+    "experiments/SurfaceProbe/WaveformDemo.cs": "BBAC7796469140DB717DB84B6A1D3CF34A62E1589BAD7C18685368516E4E26EE",
+    "experiments/SurfaceProbe/WaveformGeometryPool.cs": "32185604E503523E709A10C2D3CE74BC0657E317F312CE83D1CC211213F4C91C",
+    "experiments/SurfaceProbe/WaveformScene.cs": "9920B9365660F586D7733238BA1806B20B3905BF99E0C144AA281EB896AA1AFD",
+    "experiments/SurfaceProbe/Workload.cs": "9EAA92084B7FB4E0525C765EF9A6F6DE06CB6F63B065FA476F86D3641816B37C",
+    "experiments/SurfaceProbe/X11Window.cs": "4097CA4EFE3F302DA85F0C452E3D6DBC7C05DDC655C34727185D1957E37FC869",
+    "experiments/SurfaceProbe/app.manifest": "C1D45FB043CF68035832E00CC4A38AD76145170A338EDA844F67F4DB7CD89252",
+    "experiments/SurfaceProbe/locks/packages.linux-x64.aot.lock.json": "D106D91C51615A82645F20ED9D96EE0F62EB832D7692EB5CDD5857061DB03E7E",
+    "experiments/SurfaceProbe/locks/packages.win-x64.aot.lock.json": "D930FD56FFACECF54CD9E6655460390D9DFC9C0F23E2873596FDA82B979189FF",
+    "experiments/SurfaceProbe/packages.lock.json": "241007036DC8ED11B066DB4BB1D5796F0D9FDD596385A7657168D42B0A67CBAE",
+    "experiments/TextProbe/Program.cs": "5B49D569A3978FA76BBFF7D8A1B19186B64855F930DCA0DB88BF79914E56481C",
+    "experiments/TextProbe/RasterProof.cs": "D82C32801B2711B2C4E8664A8E25E22536C7DBA13A3DD83E648EF1A1A7D5E609",
+    "experiments/TextProbe/TextInput.cs": "4AFD03BEA6B2D89A9276652EF86D661D60DE6C1186815728A68939340A2A3826",
+    "experiments/TextProbe/TextProbe.csproj": "07994F4FC047A6474C548DFA3FA79275EFBCC463D529BD2EE3893C79E41EFA47",
+    "experiments/TextProbe/locks/packages.linux-x64.aot.lock.json": "58A62B150DF6BBF83E971523D36ABB11F37D4BF058F3324CBBD83DD49EC14DFE",
+    "experiments/TextProbe/locks/packages.win-x64.aot.lock.json": "3FB3A77C61E7874E5E51D77E6E4708A361034337988926CA3D259AAF9C2E0B05",
+    "experiments/TextProbe/packages.lock.json": "26A4269206EEA1B5B6DED3F00C0D0DB0B90FA731B0871CC4EDA0B2E8CFB4C80A",
+    "global.json": "2934469682534729B55021C7AAE29CE1CBA4563E62B37D99E544393928384018",
+    "m2-core-stryker-config.json": "9A14F7CF2682BB305676804D7D51F8BF99B9B37C8623C02B70CE3BCB58805F76",
+    "m2-reference-stryker-config.json": "BD859ACCD24DFE1B060CD3218BEF255C680E0F8287CFBEA1569FD92AA8B41207",
+    "m2-rendering-stryker-config.json": "E169C155EE610F023D9A96CB89CF79A618B196620D51FA53A9C0CCE9EE269FC7",
+    "m3-automation-stryker-config.json": "6BAD2DF459FF11DD94945BEA94B25D734419D5764C6210F5359682C595315C49",
+    "m3-glyph-quad-stryker-config.json": "A8B1E57D7236AC7621F0A533D5B8C1E452C2311C8847F77F1D0FA2B046C316E7",
+    "m3-glyph-stryker-config.json": "5CD6B1366A0F1721FD91B5B0C7892CDFEB04113713BDB917A82DB5A9543D2B3C",
+    "m3-interaction-stryker-config.json": "625DD7F516AB12E743A43F77D579DA67B35A0BA2B527D2C439F6C402DE499099",
+    "m3-publication-stryker-config.json": "3110B235B270FFE0E69A54FF4762CCEFEB304815D26F373CAF04627A4CE696FD",
+    "m3-snapshot-stryker-config.json": "17B50AE17DE0529DD4622A02F03324C2A6B85EB2858BCF21E20288788A4E05F4",
+    "m3-text-stryker-config.json": "CC2974EB7E9FBEEF095F18F4A3666EB2B79091650F8DA5A2583E3A5F606A8683",
+    "samples/InteractiveGallery/InteractiveGallery.csproj": "0CCC34008D8F846A6F07A27F7BEC2C91F94FF5C846CB056B45E81955CCE88318",
+    "samples/InteractiveGallery/Program.cs": "9F552F33B672989213C4A65E9115ABCC140FA8E8461276CEC70CA98FA51185B9",
+    "samples/InteractiveGallery/app.manifest": "97BD75CF7A0FAB35C80E2C9F29B28F385C8FED62F43457F47F406BAA6501618D",
+    "samples/InteractiveGallery/locks/packages.linux-x64.aot.lock.json": "45CB60405E94D07BD1C0CBD7717D466E4AE155B776BEBD131B62D9249757FAEA",
+    "samples/InteractiveGallery/locks/packages.win-x64.aot.lock.json": "6DFDF9777F31BBF274D5FFA8EB984F2C78CB639162766883DB62C64338EF80F4",
+    "samples/InteractiveGallery/packages.lock.json": "A5FF2739C933F2EB29515E9590D6C3090D912269DD175E62B811AD7807F6C70C",
+    "samples/PrimitiveGallery/GalleryRunner.cs": "B53D67A8543AA948D972C8585AB63D84B2FDAFDC35629C2F4B3BF8EDF212257E",
+    "samples/PrimitiveGallery/PrimitiveGallery.csproj": "5890DB034755DC51C8046537559CB0A798DCA4DBD4022025EB2787D1FF83DF86",
+    "samples/PrimitiveGallery/Program.cs": "7ED1274CD7282545B3C528EC4D7CA746709293276113910F183D7EE396129C65",
+    "samples/PrimitiveGallery/locks/packages.linux-x64.aot.lock.json": "7B555F3B25E96EE3FADE0B46A39B9C9A6ACAE5D1C89A8AA10873AABAC2D9F770",
+    "samples/PrimitiveGallery/locks/packages.win-x64.aot.lock.json": "197860CDE55F6A902C50D49607B27FEEEDD573B180D2B4557E31F667DCDF969E",
+    "samples/PrimitiveGallery/packages.lock.json": "0731AE5339140967C27150204101290946330F466E8246BF1AB380C02A4E468E",
+    "src/ViewportForge.Automation/BoundedStreamTransport.cs": "A32219742BBF3982A1A13AD0B4761AB211F9B9C28A1E7F07CDAB0E0FD35C1B87",
+    "src/ViewportForge.Automation/ViewportForge.Automation.csproj": "24ACA4CDB877FE34F5E9CA054A30E53663A768B8AA003706D4A42333C2CEE513",
+    "src/ViewportForge.Automation/ViewportMcpHost.cs": "D422C9A4AE1D5FB99C47F31CE0B3C1CD827596BFFCB4829C82B89676DB752BA4",
+    "src/ViewportForge.Automation/locks/packages.linux-x64.aot.lock.json": "F53479D6AE7ED2EED21323393212417D475DD8EFF9014F9552FEB6CAA4022F91",
+    "src/ViewportForge.Automation/locks/packages.win-x64.aot.lock.json": "BE752EEBB2BB1999BEFF2272A18B60BC1BCDD72D05E6A81EAAF149F66D812365",
+    "src/ViewportForge.Automation/packages.lock.json": "D31F6AAE5E0881667FD947DC66032516A886E9CA59E91840F2A7522198821905",
+    "src/ViewportForge.Avalonia/Assets/Fonts/NotoSans-Regular.ttf": "478C558EA716033CD60C03438F628DFA75694DCF6B5F6D505A2F05FD2B4F3823",
+    "src/ViewportForge.Avalonia/Assets/Fonts/OFL.txt": "CEE9892F9F0CC8FE882C9E9537EE6A89621D86EE7CEAF70B02E2B2B1C25C061A",
+    "src/ViewportForge.Avalonia/Assets/Fonts/provenance.json": "86096A04B0C732281FD4618D1E9E2EA91293ADF81463B0CDB01F7DB0E7F82D3D",
+    "src/ViewportForge.Avalonia/AvaloniaGlyphCache.cs": "6973FDA9A77C3DE4C4EC15CA73E1C4BF9F660BEBCF54FC370F35C513B909CB64",
+    "src/ViewportForge.Avalonia/EngineeringViewport.cs": "EAE60742ACA9FC5424C51D4893F96996F86B56DFA41CCE2A67AE2DB1B369DCC0",
+    "src/ViewportForge.Avalonia/SkiaTextFrame.cs": "A636FA99D37DFEA6BCF4DCEC649FA0A33D91973AEAE473D0B0340461FE37DEF4",
+    "src/ViewportForge.Avalonia/ViewportForge.Avalonia.csproj": "CD46B92315DD5C1D157B34FBA6ED0C0231CDDE789B28D4B7EAEF66E4D8BBE18C",
+    "src/ViewportForge.Avalonia/ViewportFramePool.cs": "6600F7723BA5A019ADDDC7D7ED143FD7C986C1F0E46040ED54F6BAED093599BD",
+    "src/ViewportForge.Avalonia/WebGpuViewportHost.cs": "71EB005FBA856E87E132B45D093F3CA44A0C7183BD9B39F4C856B6217BA8C1AA",
+    "src/ViewportForge.Avalonia/locks/packages.linux-x64.aot.lock.json": "200FDEB3786322E9926A368EDEF03B9B921F3911765E51E69E612B63B6650C0D",
+    "src/ViewportForge.Avalonia/locks/packages.win-x64.aot.lock.json": "9E8AF84D6F2C1600F69062F7697188B470E2AC0AF533BFAFF3B7A3511E74E76E",
+    "src/ViewportForge.Avalonia/packages.lock.json": "0347C7ACEDD233DD433956A9E18CA8BCAA19ED015B7C01066EDB3097441A0502",
+    "src/ViewportForge.Core/Camera2D.cs": "0EE37C29689B9FCEEB94117B4F726DF63478161EEA3EAF2969D2B35E2B5715EF",
+    "src/ViewportForge.Core/Primitive.cs": "8C64B9CFCE0FDD6BA6558835616BDDF9261502B51695C6AD030B28D78AC2E1BD",
+    "src/ViewportForge.Core/ViewportForge.Core.csproj": "95C4FC690A8BEC0AA607531A16E793D05957550013DBE8CE0F95842FC0AA45CD",
+    "src/ViewportForge.Core/locks/packages.linux-x64.aot.lock.json": "F1193E64BC6A8D6E8B63C58BEDB2F825EEE5C18D6AFD4EEED868D4B584F42706",
+    "src/ViewportForge.Core/locks/packages.win-x64.aot.lock.json": "13A85740EB63FC60E9011E2C6768DA3C858154B724004B44B37514D069072D1B",
+    "src/ViewportForge.Core/packages.lock.json": "98540F8C8005E000CC83CFFB4598281F61900A13426B470F1D1114C62B54A63D",
+    "src/ViewportForge.Interaction/ViewportCommandJson.cs": "CE82AB3E41E3D4CA3DF386F9688A0CD62A20961987B1F8FAB9C8FA0F58ED2038",
+    "src/ViewportForge.Interaction/ViewportController.cs": "B7B7A418F44308C751D602E4CE0CBCA3427AC2DCEE2C5D4B573103DAD8B5A8AD",
+    "src/ViewportForge.Interaction/ViewportForge.Interaction.csproj": "040C95E1B7C52950B6B272A6D6B627FBDBB42FFA6078B367E7CB0FCDD2315BCD",
+    "src/ViewportForge.Interaction/locks/packages.linux-x64.aot.lock.json": "292E86F731EE067ECFDC9844F5F640E2E1C7F9EB52B39B6C6F99B3A8DDCA60AB",
+    "src/ViewportForge.Interaction/locks/packages.win-x64.aot.lock.json": "DDB55D8E27874570A39E66975F872A5AA19813D4C65E948C7C05F6DF502515F0",
+    "src/ViewportForge.Interaction/packages.lock.json": "3CA70A2EE4F48A7A98C461A5CDFE0BF9F995DD614F19735518DD9421D9713101",
+    "src/ViewportForge.Reference/ReferenceBackend.cs": "0CBAE4AEBC5D2637731E0293101A0D18353904774C4567373E75014E05EA93DA",
+    "src/ViewportForge.Reference/ViewportForge.Reference.csproj": "EFDAE69FC77FA6B965C011636D1BA8EDB2FEE475068C07202AF66FFB723A3C0F",
+    "src/ViewportForge.Reference/locks/packages.linux-x64.aot.lock.json": "0B3D882FD983574C482C8704297AF3F860AFA8F71352D4A79EAF545DF23A4918",
+    "src/ViewportForge.Reference/locks/packages.win-x64.aot.lock.json": "AECB987D787A5200CED5D671AAA8EB5A7FEA57A4738EB4F699C89F67792650D8",
+    "src/ViewportForge.Reference/packages.lock.json": "334389A7DB4487F9F446803D7FBEEC27600A5371ECA1C20983B618B8224C8E2F",
+    "src/ViewportForge.Rendering/Contracts.cs": "E93F4ABD1CA76DAF213E985029E7E0DDA065B364692D9B218CBDAFC2C8FCDA1F",
+    "src/ViewportForge.Rendering/DrawRange.cs": "699D2AC8EFE9069FA76EE9A867A723E9E4AC6225E8C1E846A041957AE0B52D08",
+    "src/ViewportForge.Rendering/FrameScheduler.cs": "696ABD68B9B50F699391B06988F5628EFB99512CB94AC8156A6DC520BA75623E",
+    "src/ViewportForge.Rendering/ViewportForge.Rendering.csproj": "69648C5342B519D5ED56E46E55C345186F83304A1210B84585AE2DDD3ABE48B8",
+    "src/ViewportForge.Rendering/locks/packages.linux-x64.aot.lock.json": "60A57CA3B099DB6855609B363E89A560A1ADCB1D6C430FB38C0DF6456E37634B",
+    "src/ViewportForge.Rendering/locks/packages.win-x64.aot.lock.json": "6112B1B025A0CA70BC4FEE4922B04F67D8C9205491D26722CEC2E3675CF7B4A5",
+    "src/ViewportForge.Rendering/packages.lock.json": "8742F460E36D767F50F21DCEE12C688D620F134919D09EA8788334C0286CCCDC",
+    "src/ViewportForge.Skia/SkiaBackend.cs": "6CDE346D8955AD616289BDAE6702AC951B0BC0EE120BFD3AE9AB598F081E6A9F",
+    "src/ViewportForge.Skia/SkiaCanvasPainter.cs": "1B27042A75DABFEF0DD261DB7E276D2513C27D6310F2E5AA374864263EC937A4",
+    "src/ViewportForge.Skia/ViewportForge.Skia.csproj": "8A4C3A5B39F464906F4B10299703864E055F5465A8635F0D0F3DCE480430C056",
+    "src/ViewportForge.Skia/locks/packages.linux-x64.aot.lock.json": "3204167D9B2C6127706C55CD8013C8B657D982921460E890EBB026B57513BE82",
+    "src/ViewportForge.Skia/locks/packages.win-x64.aot.lock.json": "1DBEA0BFBAEFFEA986D606D1C4059D92AE6D10B98ABC67ED4FB58EE1270FAF89",
+    "src/ViewportForge.Skia/packages.lock.json": "92E6771B9E771308F913AA5C31219B07D7B519CAEEDB4147568FB1883141954F",
+    "src/ViewportForge.Text/GlyphAtlas.cs": "D3CE417FDC8C3620E4DFF4487D4B767EF7D1BE27253A00B3D2ECA1F2B08D8B34",
+    "src/ViewportForge.Text/GlyphAtlasSnapshot.cs": "9DB1E7567F1C8333EC4B16CA757323D975E5EEA8437E0C8FB7707E091F84DC08",
+    "src/ViewportForge.Text/GlyphQuad.cs": "54602DADB87EA3B77B1CAAA8A77F4D0F3B7D44690C7782108017799C1978B7EE",
+    "src/ViewportForge.Text/ViewportForge.Text.csproj": "542B2A914A17BB0E63579729E55E432523941E6A2B204AFAAFCB241A1369ADE4",
+    "src/ViewportForge.Text/locks/packages.linux-x64.aot.lock.json": "7EE59FFF4AAAC85176E0B22D4BD250E3E3C5ED302C2BE8C3DD4552C2539918D5",
+    "src/ViewportForge.Text/locks/packages.win-x64.aot.lock.json": "8E32A68BE4D188A86F807C74038B4D17E31A8FF5A9942944AA272F70EB6AFF4D",
+    "src/ViewportForge.Text/packages.lock.json": "FAB6C0A0ECE05697459B0A47025EF529DB16B3C087ECEB1973CE6D5186FE7ADB",
+    "src/ViewportForge.WebGPU/NativeCompletion.cs": "8DBAB3B545929F4C48FD8A5B0DB9E2E3C6241C9BE47FA98BCE04407485FC7047",
+    "src/ViewportForge.WebGPU/ViewportForge.WebGPU.csproj": "C476213DF08BFA1967B72584C669EE7CDCD5BE596FB83E2FC44E751B95866A91",
+    "src/ViewportForge.WebGPU/WebGpuBackend.Glyphs.cs": "CA020A7A6E2C8D4E2B0E132E9EEA0D75427299CF713E55FDDDF2A9C25CCFA76C",
+    "src/ViewportForge.WebGPU/WebGpuBackend.Surface.cs": "1A1773BAE41F8890B8A82458ACFEEA80DAD0B18B0DC25E1CAC414740F8B8432A",
+    "src/ViewportForge.WebGPU/WebGpuBackend.cs": "7EAF7B823B4FB1DAF6641AF3EE9C68206DBAD88FD503FD68FBB85B603BB069C3",
+    "src/ViewportForge.WebGPU/locks/packages.linux-x64.aot.lock.json": "A4C07F03646D14CEAC879DD0C3DD8A4BC7401841DEF82C9F2F67491A33442A6D",
+    "src/ViewportForge.WebGPU/locks/packages.win-x64.aot.lock.json": "B9CFB9AF3952219241B7540838CC714E8DDFEBDFCD1777CD5ED10503006B8201",
+    "src/ViewportForge.WebGPU/packages.lock.json": "D01ED1FB997EE6B02E14558DB2E959883A33D2EFA1D7AB30F4D55BD38664ED88",
+    "stryker-config.json": "98B4D7BBD4CCBA1483ADF687C67098D5F9C92CA9150DC2860CD1DF20A7F0D582",
+    "tests/ViewportForge.AutomationTests/FramingPropertyTests.cs": "5171536622A8B2DE9DF503EAF16208779EB80E9675A2A697DFB542C4FC4320B0",
+    "tests/ViewportForge.AutomationTests/HostTests.cs": "3CA20FC0724E934B707992D51E4960D60F9DA6D91AB03ED97CB4BB03F92FB35B",
+    "tests/ViewportForge.AutomationTests/LargeStateTests.cs": "EC7C57D7465F6B2A47B3AFD3E439E0C29DE56596748F2597252336EEB2018F55",
+    "tests/ViewportForge.AutomationTests/ViewportForge.AutomationTests.csproj": "6A52D0818CE6F5F2AF81B62F18DD4C6DBC231F692A6E1697777D4AF3B841F9DF",
+    "tests/ViewportForge.AutomationTests/packages.lock.json": "DD1E5350CB9F165A88C8B382B2E30E9604EEA31B61738704385CC23B7426518B",
+    "tests/ViewportForge.EngineeringTests/.editorconfig": "40343E01B9492BF8F2181DC8CE19EAA9E7D8D9B04C7067645D2CFC1A392D6F90",
+    "tests/ViewportForge.EngineeringTests/ModelTests.cs": "2DC78512C6DEAD3C8449E29BAB69831883894806EE0997BAC4460218EC862D03",
+    "tests/ViewportForge.EngineeringTests/ViewportForge.EngineeringTests.csproj": "06A4B366260AB8E183AD1BF64401E16E7EF455841B4575838DEEC716DCEB815D",
+    "tests/ViewportForge.EngineeringTests/packages.lock.json": "4A9503C8139BF4DDBD10A792CF588FC27D3E714FBC69F24A8C2365505CF3A8D1",
+    "tests/ViewportForge.ExperimentTests/CompositionCapabilitiesTests.cs": "8EAD83BC90C840916EDB921027C8D5AC1606C5F3CC00E7A1BFCAA31833F36015",
+    "tests/ViewportForge.ExperimentTests/DawnAbiTests.cs": "62C639F5F0857C88260B07F477D69E1E75DC1F4F1D782730A64F585041C6BAB6",
+    "tests/ViewportForge.ExperimentTests/FrameMeasurementsTests.cs": "008D6277663CFF346F86848F7A5E9C8A34459E38604A8F3B178B33F74C7E218B",
+    "tests/ViewportForge.ExperimentTests/IrregularWorkloadTests.cs": "B148593AB1EAEE065612C586341D8A2F5B0147DC678D42A430C209710F3EE188",
+    "tests/ViewportForge.ExperimentTests/NativeCompletionTests.cs": "66BC410577E8E5D065DE16275D4B0343C39E0E3C52231FD02100B63DD72EBAE4",
+    "tests/ViewportForge.ExperimentTests/NativeGpuTests.cs": "3A7D8C30C6B0B5D33547DADAD9C7089A2C68A5480E4CC044F43CC6EF971245B5",
+    "tests/ViewportForge.ExperimentTests/NativeWindowTests.cs": "D6A73205A9B079E78AF8556A63F39D061597FE274D10572C277AB0B9F88FC3C0",
+    "tests/ViewportForge.ExperimentTests/ProbeInteractionTests.cs": "9138A763F960D547D4ACD679EEC34F691AC895390418314672CB5301457E97A6",
+    "tests/ViewportForge.ExperimentTests/RasterTests.cs": "9EC97F85028FC216F5F98CA90F9CE6EE1BA1B70611570148E75750172E2708E6",
+    "tests/ViewportForge.ExperimentTests/ViewportForge.ExperimentTests.csproj": "B8F554C6B8B664CE07E2425E86122FB94D75DD23A9C0BACB1A2FF1625BABB608",
+    "tests/ViewportForge.ExperimentTests/WaveformPreparationTests.cs": "3368CDB69310BDEE6477ED800AEFF386FA6AC58A341FB26188643FB215A2F396",
+    "tests/ViewportForge.ExperimentTests/WaveformSceneTests.cs": "3F2D6A9D810C054067A20831CF929BA6AC698F70CD78B598C5D3E3A6B53F08F4",
+    "tests/ViewportForge.ExperimentTests/WorkloadTests.cs": "504D14CB4E407048CEBBEFE0AFF0A6B69AA47A7837B7626690E153391E2DBFD7",
+    "tests/ViewportForge.ExperimentTests/packages.lock.json": "36E3F7B96573E2F5BC21615985E113EE19F09DEADBEF7288B73B755A667A0264",
+    "tests/ViewportForge.GlyphTests/GlyphAtlasTests.cs": "CDD1BFE8F71B8BBEA2AF20A0AC129373C8DC5020CF86EA3C2884815DC8AFF3B2",
+    "tests/ViewportForge.GlyphTests/SnapshotTests.cs": "4C9BC47FA762CFB30B6551621349817554E5B0AE7FF5E247D8D0F4EC4D8ECB87",
+    "tests/ViewportForge.GlyphTests/ViewportForge.GlyphTests.csproj": "E75C8F50705C2C29E619DDEB0175211E7706DCEA6FD0F0A083D1D0A697D482B5",
+    "tests/ViewportForge.GlyphTests/packages.lock.json": "144D1B41873AFDA7B6D2B98B32C7E660787E8F7F7C35C376D8B43A8766FC698D",
+    "tests/ViewportForge.InteractionTests/CommandAdapterTests.cs": "5571C74011BDED85EBED9D7990FAAA8DADC6D840FD25FF41E92D2AA95E78F65E",
+    "tests/ViewportForge.InteractionTests/CompletionInteractionTests.cs": "426D1F4E871939A0E3DEF5D692501EBE3D81E02A6C902D921DF58D1055101861",
+    "tests/ViewportForge.InteractionTests/ControllerTests.cs": "37A71CD56820D0B9342F1C053553132E80EE0D34113C057DC971A16F72CFD7F0",
+    "tests/ViewportForge.InteractionTests/FrameTests.cs": "A327BEDBA1566A859B132DBA66E74A11412E64D25A3ABC2F9D53C5F128C201A3",
+    "tests/ViewportForge.InteractionTests/FullSelectionFrameTests.cs": "F6D62AD370040B2979544365469C9CE8220D36C3E622A4A2041A198C335D00E5",
+    "tests/ViewportForge.InteractionTests/GeometryOracleTests.cs": "E605021836B2BD47FD7E14B42E437FDE55400E4CE1AC8EA289973B49E13AB8F9",
+    "tests/ViewportForge.InteractionTests/PropertyTests.cs": "94362BD28CA889B97D59ADC2D3BFD2A90F907ED64229C7F9B69DC8D7D15CCE1E",
+    "tests/ViewportForge.InteractionTests/ViewportForge.InteractionTests.csproj": "B26C99E4D9E333B221A1848E98D6FD890E6D2C01818580888F4A5D1D696B01BD",
+    "tests/ViewportForge.InteractionTests/packages.lock.json": "238A8BDED7E2247EE6CD133EAD25261E7DA79E72AF8BF6F982B9F56BE7C1D71B",
+    "tests/ViewportForge.RenderingTests/AnalyticalCoverageTests.cs": "B18AC26832A80D6CC121E9B1C3A7AC4D244C4BB5FE855FDBA83DB2B5FFB29D4B",
+    "tests/ViewportForge.RenderingTests/ArchitectureTests.cs": "FE3AD227F19AA74E5D8E8F85F1025D0DB3E28FE58B866C379D33FDB057BFD441",
+    "tests/ViewportForge.RenderingTests/CameraContractTests.cs": "DB686DBAFE6B0688832454F90725C8DDB57FCC9A90156A2D8BBBB1CDEC469436",
+    "tests/ViewportForge.RenderingTests/CoreTests.cs": "1747B373C44070A996172457FF288E39A5238346AA23037B29917C53A4A63BF4",
+    "tests/ViewportForge.RenderingTests/FrameSchedulerTests.cs": "BFECE2C8D2B7EA7B890C214F362909DA26D1EE7685A0EFE8953EFAC8064E74F5",
+    "tests/ViewportForge.RenderingTests/GalleryTests.cs": "D435EAA7517AAFE4A90A80B913BC53012F76D0EE4053B52477C45E9D764EA0B7",
+    "tests/ViewportForge.RenderingTests/GlyphGpuTests.cs": "ED72BF92DD40B7386BD6C4243019DC0125E255E7CF936B347EB9A1DB5B6863D7",
+    "tests/ViewportForge.RenderingTests/ReferenceTests.cs": "15C3AD0B2756999B7D9BFFEC6A03F3D4D91AD76F01510E72CA2BF656E3FD4AC0",
+    "tests/ViewportForge.RenderingTests/ReviewRegressionTests.cs": "9217EFB0B6942E4275057C1590207F00A28B43532BBBB265F17EF6F2F7FB5477",
+    "tests/ViewportForge.RenderingTests/SkiaTests.cs": "C4CFE4116408D5E405E1E665C93413DE589ADF4159FE549A233286B441107E0B",
+    "tests/ViewportForge.RenderingTests/SurfacePresentationTests.cs": "33A503B26C316B2F409E4247020F63890B946807171611EEFAD8F8E4BCDEEF5C",
+    "tests/ViewportForge.RenderingTests/ValidationTests.cs": "EA303632D679ACD1A30C972E304412064C8AD8E910C0B6DE188552D3DC683BC6",
+    "tests/ViewportForge.RenderingTests/ViewportForge.RenderingTests.csproj": "0E3C41647436AA7456E746F42E50BE98C7B7CC5B3367DEC3F2F8C3C2D11A4A76",
+    "tests/ViewportForge.RenderingTests/WebGpuTests.cs": "0BD10CED805E8E73704C3ACE4391978DDB1FC5563D6F346EE690825D95681EB4",
+    "tests/ViewportForge.RenderingTests/packages.lock.json": "1AF9277F405728DFEB9106C86883A23BAE2373B679A1DC5F251BB2E9785FB61A",
+    "tests/ViewportForge.TextTests/GlyphAdapterTests.cs": "48A4E7A29F18637CB1C95E3DB26EA813346806F62460CF5A56C42EB0D704531E",
+    "tests/ViewportForge.TextTests/MultiLabelTests.cs": "EF65D494A0CC8A29BD86ADFC827E48C02C9F6211137FF2ED94681A067F3C3E99",
+    "tests/ViewportForge.TextTests/TextProbeTests.cs": "9682040F6E345E6C48B50B7C0A51DCE04F2C8D4994A2B6A4AAE853924FE0B038",
+    "tests/ViewportForge.TextTests/ViewportForge.TextTests.csproj": "82960D2D97D1FA625C48D89FE7CCE6B9C810AA1EEEC2A34E8A927011C9C643F0",
+    "tests/ViewportForge.TextTests/packages.lock.json": "6ED157EA74E787409080519FFBC5BDE626C6BDC31BF2443F1F9B6895886F843C",
+    "tools/GalleryAutomationProbe/GalleryAutomationProbe.csproj": "CEB93F6F8EC8E9960D319A78CA89CE6F9B61A16AE9C3F004E04B1D91E37D67BF",
+    "tools/GalleryAutomationProbe/Program.cs": "81286F72D4292A88C3BBD4C82EB23E3F042E45A9D142CC59E80C6B4E33C508A9",
+    "tools/GalleryAutomationProbe/packages.lock.json": "88FDAAC0B35B3A62C0E8251B3452B1EC2C84AB62D4FD1D4128B4403022EEE198",
+    "tools/QualificationRunner/Program.cs": "5AD9DBD9846A85B9AE2675221B0266DE1AEE80BD80CC4D7A7F8622A0F334EBCA",
+    "tools/QualificationRunner/QualificationRunner.csproj": "BFF93BB14A4E60D5D78C1178ECE698F6804188CAB14D8521C3BD24835D4E21EB",
+    "tools/QualificationRunner/packages.lock.json": "A4364D81A6DE2707D66FBCED18FBBC926C882AB96E1D1AEBBB17E871285B9D75",
+    "waveform-stryker-config.json": "FFED589D2B3026D92158A7C0BA58D63C613D9B7C92A2F72A53FF4FEBC6EAF343"
+  },
+  "CapturedInputCount": 235,
+  "Run": "m3-completion-20261205-091014",
+  "ArtifactLocator": "CODEX_ARTIFACT_ROOT or E:/Artifacts, ViewportForge/windows-x64/<Run>",
+  "BaseCommit": "5b352924bfbfe63ad0c3afbb14bc1353ff6845a7",
+  "AcceptedScope": "Eleven bounded M3 requirements; no M4-M7/release/display-latency acceptance",
+  "WindowsFinalTests": {
+    "Skipped": 0,
+    "Failed": 0,
+    "Passed": 269,
+    "Total": 269
+  },
+  "LinuxFinalTests": {
+    "Skipped": 3,
+    "Failed": 0,
+    "Passed": 266,
+    "Total": 269,
+    "Adapter": "Mesa llvmpipe software Vulkan; not physical Linux qualification"
+  },
+  "CiStatus": "Definitions updated; no remote dispatch or push",
+  "NativeAot": {
+    "WindowsExeSha256": "52FD20825F87A6B7FA2A24289B5146BE3106B9CCD72430B947C9D4E62BA71FD1",
+    "SdkProcessProbe": "Both platforms passed; probe itself JIT, not AOT",
+    "WindowsAdapter": "hardware=True; D3D12 IntegratedGPU Intel UHD630 driver31.0.101.2141",
+    "FontOflSha256": "CEE9892F9F0CC8FE882C9E9537EE6A89621D86EE7CEAF70B02E2B2B1C25C061A",
+    "LinuxExeSha256": "12ec7d6b5341a9073ff3e5a44282305d137f51828f857e5525aab392d75be9f0"
+  },
+  "Versions": {
+    "BenchmarkDotNet": "0.15.8",
+    "McpSdk": "2.4.1",
+    "CsCheck": "5.0.1",
+    "Avalonia": "11.3.23",
+    "StrictDoc": "0.33.0",
+    "WebGpuSharp": "0.5.8",
+    "Coverlet": "6.0.4",
+    "SkiaSharp": "2.88.9",
+    "Sdk": "10.0.404",
+    "Sphinx": "9.2.0",
+    "Runtime": "10.0.15",
+    "Stryker": "5.2.0"
+  },
+  "Mutation": {
+    "Automation": {
+      "CompileError": 17,
+      "Score": 58.77,
+      "Ignored": 21,
+      "Killed": 58,
+      "Limit": "Remaining cleanup/fault oracles incomplete",
+      "Survived": 41,
+      "NoCoverage": 6,
+      "Generated": 152,
+      "Timeout": 9
+    },
+    "ControllerJsonTargeted": {
+      "Score": 100,
+      "Tested": 48,
+      "Timeout": 0,
+      "Scope": "Separate limited schema/toggle/cursor/boundary scope; not combined with full score",
+      "Killed": 48,
+      "Survived": 0
+    },
+    "Snapshot": {
+      "Survived": 0,
+      "Timeout": 0,
+      "Score": 100,
+      "Killed": 36
+    },
+    "ControllerJsonFull": {
+      "Killed": 551,
+      "Timeout": 1,
+      "NoCoverage": 4,
+      "CompileError": 16,
+      "Survived": 163,
+      "Score": 76.77,
+      "Generated": 771,
+      "Ignored": 36
+    },
+    "GlyphQuad": {
+      "Survived": 0,
+      "Timeout": 0,
+      "Score": 100,
+      "Killed": 28
+    }
+  },
+  "Seeds": [
+    "56461206",
+    "5646120505001",
+    "5646120508001",
+    "5646120504101",
+    "5646120504102",
+    "5646120504103",
+    "5646120403101"
+  ],
+  "PostVerificationChanges": "StrictDoc acceptance status, clarified CPU versus GPU buffer-region statements, refreshed Linux AOT lock for existing PrimitiveGallery, and EOF-blank-line cleanup in eight code/project files. No executable-code changes; final normal locked build follows. Raw captured input hashes remain the original tested bytes.",
+  "Limitations": [
+    "120Hz/<20ms display latency and whole-app zero allocation unqualified",
+    "Physical Linux/discrete/macOS/Wayland/live DPI/native driver memory/endurance unqualified",
+    "Generic MCP per-request cancellation can wait behind full admission; remaining mutation fault/cleanup gaps",
+    "Additional Linux software-mode wrapper did not start: WSL/Service/WSAETIMEDOUT; completed Linux manual suites/AOT are separate evidence"
+  ],
+  "CoverageScopes": [
+    {
+      "Scope": "Windows frozen Release",
+      "Report": "qualification-root/ViewportForge/win-x64/qualification-20261205T181853642/coverage/9de790cf-5eb5-4c38-bf51-9281d64038c7/coverage.cobertura.xml",
+      "Sha256": "5F280CD2763FA2B2FD51E1358CBB00D0DC6D838E2F9E2A615879D82B663E78FF",
+      "Modules": [
+        {
+          "Name": "ViewportForge.Automation",
+          "LinePercent": 97.18,
+          "BranchPercent": 82.81
+        },
+        {
+          "Name": "ViewportForge.Core",
+          "LinePercent": 0.0,
+          "BranchPercent": 0.0
+        },
+        {
+          "Name": "ViewportForge.Interaction",
+          "LinePercent": 16.15,
+          "BranchPercent": 5.72
+        },
+        {
+          "Name": "ViewportForge.Rendering",
+          "LinePercent": 0.0,
+          "BranchPercent": 0.0
+        }
+      ]
+    },
+    {
+      "Scope": "Windows frozen Release",
+      "Report": "qualification-root/ViewportForge/win-x64/qualification-20261205T181853642/coverage/0abc38a5-1b79-4d5e-bce6-c38b0bf5dad5/coverage.cobertura.xml",
+      "Sha256": "D79EF41B0645D50BD531D97BD3B143C75FEF68CE3C5BD9E2F91D82D6D4E5DF8B",
+      "Modules": []
+    },
+    {
+      "Scope": "Windows frozen Release",
+      "Report": "qualification-root/ViewportForge/win-x64/qualification-20261205T181853642/coverage/6e8a16c6-9700-486d-b098-0d573dd2e260/coverage.cobertura.xml",
+      "Sha256": "976EB5487579C6FCE3C243A6F16015380B1F08FAF445080E288DE7A86B45EF4D",
+      "Modules": [
+        {
+          "Name": "ViewportForge.Core",
+          "LinePercent": 34.37,
+          "BranchPercent": 52.85
+        },
+        {
+          "Name": "ViewportForge.Text",
+          "LinePercent": 100.0,
+          "BranchPercent": 98.95
+        }
+      ]
+    },
+    {
+      "Scope": "Windows frozen Release",
+      "Report": "qualification-root/ViewportForge/win-x64/qualification-20261205T181853642/coverage/09a88b8e-fb1d-465f-959f-dd983154f81d/coverage.cobertura.xml",
+      "Sha256": "D7FAF75E88B72282EFD99A559C8E92358AE5CCBD7BD5812DDE23AFF52BD50D06",
+      "Modules": []
+    },
+    {
+      "Scope": "Windows frozen Release",
+      "Report": "qualification-root/ViewportForge/win-x64/qualification-20261205T181853642/coverage/df0c37e2-b19c-4a81-b41b-a017ac502bef/coverage.cobertura.xml",
+      "Sha256": "284E290911F1D93BB8CCD07CD933DB69B39849AD65017C305C5E99D8454E43BD",
+      "Modules": [
+        {
+          "Name": "ViewportForge.Core",
+          "LinePercent": 75.0,
+          "BranchPercent": 48.57
+        },
+        {
+          "Name": "ViewportForge.Interaction",
+          "LinePercent": 99.12,
+          "BranchPercent": 97.27
+        },
+        {
+          "Name": "ViewportForge.Avalonia",
+          "LinePercent": 10.75,
+          "BranchPercent": 6.38
+        },
+        {
+          "Name": "ViewportForge.Rendering",
+          "LinePercent": 76.0,
+          "BranchPercent": 54.0
+        },
+        {
+          "Name": "ViewportForge.Skia",
+          "LinePercent": 30.43,
+          "BranchPercent": 19.31
+        },
+        {
+          "Name": "ViewportForge.Text",
+          "LinePercent": 0.0,
+          "BranchPercent": 0.0
+        },
+        {
+          "Name": "ViewportForge.WebGPU",
+          "LinePercent": 50.46,
+          "BranchPercent": 26.99
+        }
+      ]
+    },
+    {
+      "Scope": "Windows frozen Release",
+      "Report": "qualification-root/ViewportForge/win-x64/qualification-20261205T181853642/coverage/37b13c8f-2252-423d-b3a3-47d5ecaa097f/coverage.cobertura.xml",
+      "Sha256": "99C074515E39F5FA9DD59447CB5B8CC0D948DCA2C2DB790E014E220DDB40BB0C",
+      "Modules": [
+        {
+          "Name": "ViewportForge.Core",
+          "LinePercent": 93.75,
+          "BranchPercent": 98.57
+        },
+        {
+          "Name": "ViewportForge.Reference",
+          "LinePercent": 95.91,
+          "BranchPercent": 92.22
+        },
+        {
+          "Name": "ViewportForge.Rendering",
+          "LinePercent": 96.0,
+          "BranchPercent": 96.0
+        },
+        {
+          "Name": "ViewportForge.Skia",
+          "LinePercent": 93.47,
+          "BranchPercent": 76.13
+        },
+        {
+          "Name": "ViewportForge.Text",
+          "LinePercent": 67.9,
+          "BranchPercent": 45.83
+        },
+        {
+          "Name": "ViewportForge.WebGPU",
+          "LinePercent": 96.3,
+          "BranchPercent": 77.43
+        }
+      ]
+    },
+    {
+      "Scope": "Windows frozen Release",
+      "Report": "qualification-root/ViewportForge/win-x64/qualification-20261205T181853642/coverage/fb7d446b-d92b-40dd-9b85-23ec190fc800/coverage.cobertura.xml",
+      "Sha256": "9D9830397C9B2D1B8873A0F3B15F073C9B5FB6AF6A53A9BAC7CEC6507F98FB77",
+      "Modules": [
+        {
+          "Name": "ViewportForge.Avalonia",
+          "LinePercent": 69.62,
+          "BranchPercent": 39.18
+        },
+        {
+          "Name": "ViewportForge.Core",
+          "LinePercent": 56.25,
+          "BranchPercent": 60.0
+        },
+        {
+          "Name": "ViewportForge.Skia",
+          "LinePercent": 36.95,
+          "BranchPercent": 22.72
+        },
+        {
+          "Name": "ViewportForge.Interaction",
+          "LinePercent": 24.01,
+          "BranchPercent": 21.52
+        },
+        {
+          "Name": "ViewportForge.Rendering",
+          "LinePercent": 0.0,
+          "BranchPercent": 0.0
+        },
+        {
+          "Name": "ViewportForge.Text",
+          "LinePercent": 71.6,
+          "BranchPercent": 43.75
+        },
+        {
+          "Name": "ViewportForge.WebGPU",
+          "LinePercent": 0.0,
+          "BranchPercent": 0.0
+        }
+      ]
+    },
+    {
+      "Scope": "Linux final Release",
+      "Report": "linux-final-coverage/3b0a16cf-9ac9-4958-a9d9-9be12bb44df4/coverage.cobertura.xml",
+      "Sha256": "1A300F7C943697BC70CB6963C722AE62CEB36D25EF3456E5F8904E6647B75360",
+      "Modules": [
+        {
+          "Name": "ViewportForge.Core",
+          "LinePercent": 34.37,
+          "BranchPercent": 52.85
+        },
+        {
+          "Name": "ViewportForge.Text",
+          "LinePercent": 100.0,
+          "BranchPercent": 98.95
+        }
+      ]
+    },
+    {
+      "Scope": "Linux final Release",
+      "Report": "linux-final-coverage/1713dfe8-c0dd-45da-9c72-cb401242a05a/coverage.cobertura.xml",
+      "Sha256": "CB5C6E048D72C6E7C1390FCFF22D01C39B366FDD5CD4C3AEF1D29871889A1C3E",
+      "Modules": []
+    },
+    {
+      "Scope": "Linux final Release",
+      "Report": "linux-final-coverage/3e1a0dde-6377-441e-b00e-3bca16418ac2/coverage.cobertura.xml",
+      "Sha256": "B6D58D25D54A531F01EF9636B4AF3547060098A0FED913E1F1365E8DBABF81B2",
+      "Modules": [
+        {
+          "Name": "ViewportForge.Skia",
+          "LinePercent": 36.95,
+          "BranchPercent": 22.72
+        },
+        {
+          "Name": "ViewportForge.Avalonia",
+          "LinePercent": 69.62,
+          "BranchPercent": 39.0
+        },
+        {
+          "Name": "ViewportForge.WebGPU",
+          "LinePercent": 0.0,
+          "BranchPercent": 0.0
+        },
+        {
+          "Name": "ViewportForge.Rendering",
+          "LinePercent": 0.0,
+          "BranchPercent": 0.0
+        },
+        {
+          "Name": "ViewportForge.Interaction",
+          "LinePercent": 24.01,
+          "BranchPercent": 21.52
+        },
+        {
+          "Name": "ViewportForge.Core",
+          "LinePercent": 56.25,
+          "BranchPercent": 60.0
+        },
+        {
+          "Name": "ViewportForge.Text",
+          "LinePercent": 71.6,
+          "BranchPercent": 43.75
+        }
+      ]
+    },
+    {
+      "Scope": "Linux final Release",
+      "Report": "linux-final-coverage/ddc8134e-31ba-40bb-a186-e397e2b0b397/coverage.cobertura.xml",
+      "Sha256": "816D26BD658E5FB79344138CBFCA013D826A80661AF9837FBD36EFB0DA943601",
+      "Modules": []
+    },
+    {
+      "Scope": "Linux final Release",
+      "Report": "linux-final-coverage/c5832d85-021e-446c-a54b-783b2d77b7f5/coverage.cobertura.xml",
+      "Sha256": "80BE6D641DBC0111E6FBE49C18FD79DF75E96F3C7130DF22A0BE71FCB688F976",
+      "Modules": [
+        {
+          "Name": "ViewportForge.Skia",
+          "LinePercent": 30.43,
+          "BranchPercent": 19.31
+        },
+        {
+          "Name": "ViewportForge.Avalonia",
+          "LinePercent": 10.75,
+          "BranchPercent": 6.38
+        },
+        {
+          "Name": "ViewportForge.WebGPU",
+          "LinePercent": 49.53,
+          "BranchPercent": 26.32
+        },
+        {
+          "Name": "ViewportForge.Rendering",
+          "LinePercent": 76.0,
+          "BranchPercent": 54.0
+        },
+        {
+          "Name": "ViewportForge.Interaction",
+          "LinePercent": 99.12,
+          "BranchPercent": 97.27
+        },
+        {
+          "Name": "ViewportForge.Core",
+          "LinePercent": 75.0,
+          "BranchPercent": 48.57
+        },
+        {
+          "Name": "ViewportForge.Text",
+          "LinePercent": 0.0,
+          "BranchPercent": 0.0
+        }
+      ]
+    },
+    {
+      "Scope": "Linux final Release",
+      "Report": "linux-final-coverage/56defd92-8312-4cd6-a5e6-c3b1f322450f/coverage.cobertura.xml",
+      "Sha256": "748CDC5D133E5C4912886684AD0EB07101DF66CDF1BBD4BBB892526C0FA59C76",
+      "Modules": [
+        {
+          "Name": "ViewportForge.Automation",
+          "LinePercent": 98.59,
+          "BranchPercent": 82.81
+        },
+        {
+          "Name": "ViewportForge.Rendering",
+          "LinePercent": 0.0,
+          "BranchPercent": 0.0
+        },
+        {
+          "Name": "ViewportForge.Interaction",
+          "LinePercent": 16.15,
+          "BranchPercent": 5.72
+        },
+        {
+          "Name": "ViewportForge.Core",
+          "LinePercent": 0.0,
+          "BranchPercent": 0.0
+        }
+      ]
+    },
+    {
+      "Scope": "Linux final Release",
+      "Report": "linux-final-coverage/694c887e-7430-4b5b-8913-6c674e4495cc/coverage.cobertura.xml",
+      "Sha256": "3C8389B3ABD89DDD0785F83A85DB1ED2275351724B955CBAF554F805AA88E3EB",
+      "Modules": [
+        {
+          "Name": "ViewportForge.Skia",
+          "LinePercent": 93.47,
+          "BranchPercent": 76.13
+        },
+        {
+          "Name": "ViewportForge.Reference",
+          "LinePercent": 95.91,
+          "BranchPercent": 92.22
+        },
+        {
+          "Name": "ViewportForge.WebGPU",
+          "LinePercent": 84.0,
+          "BranchPercent": 61.28
+        },
+        {
+          "Name": "ViewportForge.Rendering",
+          "LinePercent": 96.0,
+          "BranchPercent": 96.0
+        },
+        {
+          "Name": "ViewportForge.Core",
+          "LinePercent": 93.75,
+          "BranchPercent": 98.57
+        },
+        {
+          "Name": "ViewportForge.Text",
+          "LinePercent": 67.9,
+          "BranchPercent": 45.83
+        }
+      ]
+    }
+  ],
+  "CodeSha256LfNormalized": {
+    ".github/workflows/cpu-verification.yml": "6550FED67532F3865C27F85A25348AF54F63F3155F27B85CC782D90909756274",
+    ".github/workflows/gpu-qualification.yml": "156332E41D4C78327E485845198EB51F5CBF15115FC8728740B90BE628D8F1A7",
+    "Directory.Build.props": "83EF4EE1D7DDD580198DB96C1036CBDAA7658F27EBEDBA8F35A6120A2B0BD7EC",
+    "ViewportForge.slnx": "C1F5E44C38399382175C4210F3B7DD8290D9638E8CD0CCC29C0918C651C9BB53",
+    "benchmarks/ViewportForge.Benchmarks/EngineeringBenchmarks.cs": "B4F29D53195E5EF57370B6DAB1092226BE1972288C0F5491B71E176B2BB2DE49",
+    "benchmarks/ViewportForge.Benchmarks/FoundationBenchmarks.cs": "A64C35BE9A8DA6158FCD23F82D620F448F74A655D76B55DCE4DDDDEC6291B407",
+    "benchmarks/ViewportForge.Benchmarks/GlyphCacheBenchmarks.cs": "6FFDCF38C65254FD90116964EAB3A5D35C176D83A0A56FE9299E1AA2AD8D6369",
+    "benchmarks/ViewportForge.Benchmarks/GpuTextTimingProbe.cs": "5E13A6435642315394521A79F9E3199EEDD7BC3E3AACF7B0F6C5C240066C5728",
+    "benchmarks/ViewportForge.Benchmarks/Program.cs": "657845FC2CECC68DF86DB45C52F131632DF8416B52896172FDB83ACBB9C46B7B",
+    "benchmarks/ViewportForge.Benchmarks/RawGpuBenchmarks.cs": "E7E540E14135285036E16AA8D3CBBC64D37CEE7CE46BD4427D13F9B121DEC81B",
+    "benchmarks/ViewportForge.Benchmarks/ViewportForge.Benchmarks.csproj": "E71FF4F067D9CBF429A1A120A8CF5894EB0D4A657A221DD9E0C1BA19FA0262F6",
+    "benchmarks/ViewportForge.Benchmarks/ViewportInteractionBenchmarks.cs": "63B2C58C498279F6C84DD466A7AE03BECA210F2B8DA138B5AF9FA088A3089C6D",
+    "benchmarks/ViewportForge.Benchmarks/WaveformInteractionBenchmarks.cs": "C44EB11EAD58D3A1ADCD3789998B7FD3BA0E53EC669D9DC7B7069C22188C4406",
+    "experiments/CompositionProbe/CompositionProbe.csproj": "30297C80243C786A820B30ECBB3AC5964ECFA3BD178D439695E9F79FE2B6D917",
+    "experiments/CompositionProbe/Program.cs": "84D6862095B57442C333CBF9B6AFB0491DDAA844428D7E76F5CD785659E970B1",
+    "experiments/EngineeringModel/EngineeringModel.cs": "921EB32184CA43BAF5718D9D1CF26F76A183FE0765CF14204A8ED936F9144408",
+    "experiments/EngineeringModel/EngineeringModel.csproj": "7DA780C089590D0297FF8ED82352CEE4039881010F89C92957A243C02D58981C",
+    "experiments/SurfaceProbe/AssemblyInfo.cs": "062A1479D49869142453A8BF8D06A4306B3446C657733111CDF67FD64BEA61FE",
+    "experiments/SurfaceProbe/CompositionCapabilities.cs": "596C9D5446487B1D8BCE2BE8EE700FFC828A31F477716B343DBD4327A53F777F",
+    "experiments/SurfaceProbe/DawnSharedApi.cs": "5B2338A7340F70BE1EBA74F92C46D28AD6D99CB35BD0407A2834D240D8847617",
+    "experiments/SurfaceProbe/FrameMeasurements.cs": "391816F96F2CBBE2340360FCE57CE892E66AAFB82E5868531E1D702F163CAD6C",
+    "experiments/SurfaceProbe/GpuProbe.cs": "895739A8425B9419F5CC928E5394965D7DC38E8DAE4FCCF394544FDAAE80D0F3",
+    "experiments/SurfaceProbe/IrregularWorkload.cs": "A22E9C00D281861E895DB67541043AAEE301ECE909E0781C29EB19590DAEB5B9",
+    "experiments/SurfaceProbe/NativeCompletion.cs": "2D70021093C72F59EBD497F755E240A638709ECEA0BE12E08FDD7D61DCA8BAAF",
+    "experiments/SurfaceProbe/NativeWindow.cs": "F3FA49617B17609BAC3B7C1DF3EEB5EEBF136C4A019956A59D49BCA8DEF6BF55",
+    "experiments/SurfaceProbe/ProbeApp.cs": "2921129C2B03AB00C75528F8F07B43B2BA4B245C558F23D60877DF1D4634CEEE",
+    "experiments/SurfaceProbe/ProbeInteraction.cs": "51F3B4B2BB8AAB2918BCE16DFD1801BDD1B44F3E4E9A0A17A2A0B53394BB61D0",
+    "experiments/SurfaceProbe/Program.cs": "C7A95222783FFE008018DA0282E77F6C69CAA1A08603AA6911874B91A4CA2C26",
+    "experiments/SurfaceProbe/RawGpuProbe.cs": "8F879EB06CA677D4A71B7EEB5AD1367D4A9C5F20593D0CC71008A3A7B2B06071",
+    "experiments/SurfaceProbe/RawGpuValidationException.cs": "A766EEBA080AAB00CF0EDCDBF5E452879D4BCBF8BDF95D9656A3D5A17396E75F",
+    "experiments/SurfaceProbe/SkiaWorkload.cs": "5A4C2CC5641585063476B866C67A4800E58A6ADEAEAF35EBBF0D1A0DA175CB50",
+    "experiments/SurfaceProbe/SurfaceProbe.csproj": "E0C858FCF22AB26217C691FF3DA80993C3909C7B075D1CEBF3C3B74992813F01",
+    "experiments/SurfaceProbe/WaveformDemo.cs": "BBAC7796469140DB717DB84B6A1D3CF34A62E1589BAD7C18685368516E4E26EE",
+    "experiments/SurfaceProbe/WaveformGeometryPool.cs": "32185604E503523E709A10C2D3CE74BC0657E317F312CE83D1CC211213F4C91C",
+    "experiments/SurfaceProbe/WaveformScene.cs": "9920B9365660F586D7733238BA1806B20B3905BF99E0C144AA281EB896AA1AFD",
+    "experiments/SurfaceProbe/Workload.cs": "9EAA92084B7FB4E0525C765EF9A6F6DE06CB6F63B065FA476F86D3641816B37C",
+    "experiments/SurfaceProbe/X11Window.cs": "4097CA4EFE3F302DA85F0C452E3D6DBC7C05DDC655C34727185D1957E37FC869",
+    "experiments/SurfaceProbe/app.manifest": "09A837B91E2A7F27C0584FBB41710D79540156CD29C7A00C7A3E661AC97604C3",
+    "experiments/TextProbe/Program.cs": "AC45E804E4B7160A81C8BCDFA28301A67BFA7B01B09DCBCDA4DC1B16C4C38763",
+    "experiments/TextProbe/RasterProof.cs": "72144E17E5CFE8D330422083ABAA8436917562DCB4A4A970A39F90E1C5197D86",
+    "experiments/TextProbe/TextInput.cs": "11BFBC5A86E3C7CE0441768D796A80415D89560A6893CFD93D19E7716A961A03",
+    "experiments/TextProbe/TextProbe.csproj": "ACCEDA6C0A0D73EE7A90EF96F3AFCA2878B7A880E56FBEB9F3F9ED2451178F99",
+    "samples/InteractiveGallery/InteractiveGallery.csproj": "4529913B22D04E42BCC398445221E1895227207B7A770D565A541610A6D31BD6",
+    "samples/InteractiveGallery/Program.cs": "41D0D6251E1EDD2E6A13BF4163870CB6585E93F4385FE2BDAC97A59B0E572E5F",
+    "samples/InteractiveGallery/app.manifest": "18A457911BEA49B0D7DB3CC343077768E3341B236BE7E9CBBCFCA9A87EC0D1EF",
+    "samples/PrimitiveGallery/GalleryRunner.cs": "B53D67A8543AA948D972C8585AB63D84B2FDAFDC35629C2F4B3BF8EDF212257E",
+    "samples/PrimitiveGallery/PrimitiveGallery.csproj": "5890DB034755DC51C8046537559CB0A798DCA4DBD4022025EB2787D1FF83DF86",
+    "samples/PrimitiveGallery/Program.cs": "7ED1274CD7282545B3C528EC4D7CA746709293276113910F183D7EE396129C65",
+    "src/ViewportForge.Automation/BoundedStreamTransport.cs": "A66151E57A6D3D1413BC02D266F6A63B9F8BA922583F300008C93CBA073E35DA",
+    "src/ViewportForge.Automation/ViewportForge.Automation.csproj": "1CC74F7E024993BE19436B592329F0BC54629129F28A2D4B1BE91F588EAACE2E",
+    "src/ViewportForge.Automation/ViewportMcpHost.cs": "DBE024034B69ED12F2EE38FAB2E7A406C14F57C8F3AFAA076A75160CAE8A7113",
+    "src/ViewportForge.Avalonia/AvaloniaGlyphCache.cs": "B7DFC648811DD542353F526C840B4843C731CED579F29582D4414368BD5FFFBA",
+    "src/ViewportForge.Avalonia/EngineeringViewport.cs": "58556A85251337672D78CFA4F488F17D75570B53C0415D09E03BA6BC9F4E614F",
+    "src/ViewportForge.Avalonia/SkiaTextFrame.cs": "4D3F0767EEB0AC2FDC415A22DE78557F683284786D1971F124BAF49F522293FA",
+    "src/ViewportForge.Avalonia/ViewportForge.Avalonia.csproj": "D4D9420B4DAEF292EFAB00E6D161F6B808A5A09A02A9C34627CD73D1E841A649",
+    "src/ViewportForge.Avalonia/ViewportFramePool.cs": "25C9F2AA311DCAD2E5A86A89964D8AE583CD2292B911C46FD01C0AA979712C12",
+    "src/ViewportForge.Avalonia/WebGpuViewportHost.cs": "131879BFE6E8B31BA16C557798388984904DDCA5C1D34745FCBDF7F57CB41DFD",
+    "src/ViewportForge.Core/Camera2D.cs": "0EE37C29689B9FCEEB94117B4F726DF63478161EEA3EAF2969D2B35E2B5715EF",
+    "src/ViewportForge.Core/Primitive.cs": "8C64B9CFCE0FDD6BA6558835616BDDF9261502B51695C6AD030B28D78AC2E1BD",
+    "src/ViewportForge.Core/ViewportForge.Core.csproj": "95C4FC690A8BEC0AA607531A16E793D05957550013DBE8CE0F95842FC0AA45CD",
+    "src/ViewportForge.Interaction/ViewportCommandJson.cs": "D9ECE82ABCE96C35158CDAD6709849B975D4FDFCBB3225DAB34AC1C9DC4D1E2C",
+    "src/ViewportForge.Interaction/ViewportController.cs": "D150102D47B4085E67561A4BFE535C59038EB3B431DBCF243D0E3A7155C713A0",
+    "src/ViewportForge.Interaction/ViewportForge.Interaction.csproj": "01384D08DE670C019E47FF1269BFFD884AD4F1F3FE519F4CBBE14501FB00D500",
+    "src/ViewportForge.Reference/ReferenceBackend.cs": "0CBAE4AEBC5D2637731E0293101A0D18353904774C4567373E75014E05EA93DA",
+    "src/ViewportForge.Reference/ViewportForge.Reference.csproj": "EFDAE69FC77FA6B965C011636D1BA8EDB2FEE475068C07202AF66FFB723A3C0F",
+    "src/ViewportForge.Rendering/Contracts.cs": "E93F4ABD1CA76DAF213E985029E7E0DDA065B364692D9B218CBDAFC2C8FCDA1F",
+    "src/ViewportForge.Rendering/DrawRange.cs": "699D2AC8EFE9069FA76EE9A867A723E9E4AC6225E8C1E846A041957AE0B52D08",
+    "src/ViewportForge.Rendering/FrameScheduler.cs": "696ABD68B9B50F699391B06988F5628EFB99512CB94AC8156A6DC520BA75623E",
+    "src/ViewportForge.Rendering/ViewportForge.Rendering.csproj": "69648C5342B519D5ED56E46E55C345186F83304A1210B84585AE2DDD3ABE48B8",
+    "src/ViewportForge.Skia/SkiaBackend.cs": "CEBF476B34F4FCEFF6DD20D0BCC622170964AAE42C1170DBAC0F85D18095508F",
+    "src/ViewportForge.Skia/SkiaCanvasPainter.cs": "0C6A8879A757B4070E45D2E5BE67ECC0BF3A6900F0F5974DCEA25F7E9BF1537F",
+    "src/ViewportForge.Skia/ViewportForge.Skia.csproj": "8A4C3A5B39F464906F4B10299703864E055F5465A8635F0D0F3DCE480430C056",
+    "src/ViewportForge.Text/GlyphAtlas.cs": "D3CE417FDC8C3620E4DFF4487D4B767EF7D1BE27253A00B3D2ECA1F2B08D8B34",
+    "src/ViewportForge.Text/GlyphAtlasSnapshot.cs": "9DB1E7567F1C8333EC4B16CA757323D975E5EEA8437E0C8FB7707E091F84DC08",
+    "src/ViewportForge.Text/GlyphQuad.cs": "54602DADB87EA3B77B1CAAA8A77F4D0F3B7D44690C7782108017799C1978B7EE",
+    "src/ViewportForge.Text/ViewportForge.Text.csproj": "542B2A914A17BB0E63579729E55E432523941E6A2B204AFAAFCB241A1369ADE4",
+    "src/ViewportForge.WebGPU/NativeCompletion.cs": "8DBAB3B545929F4C48FD8A5B0DB9E2E3C6241C9BE47FA98BCE04407485FC7047",
+    "src/ViewportForge.WebGPU/ViewportForge.WebGPU.csproj": "C476213DF08BFA1967B72584C669EE7CDCD5BE596FB83E2FC44E751B95866A91",
+    "src/ViewportForge.WebGPU/WebGpuBackend.Glyphs.cs": "960363FC286C8D95BC3985BF8DC4AC109BEA3C9D5B23D8135EED64FF9D1B47DD",
+    "src/ViewportForge.WebGPU/WebGpuBackend.Surface.cs": "0FE64D5B23ED359EC5EF188B54EBDA1773751C689D7F6F1F116AB5C6431B66A3",
+    "src/ViewportForge.WebGPU/WebGpuBackend.cs": "7EAF7B823B4FB1DAF6641AF3EE9C68206DBAD88FD503FD68FBB85B603BB069C3",
+    "tests/ViewportForge.AutomationTests/FramingPropertyTests.cs": "804F10E3A1060B08830E3E86073AF93E0A6BC0DC9F39D7157826EF2054DE4AC8",
+    "tests/ViewportForge.AutomationTests/HostTests.cs": "D04C0E06F3D0EA2D37B024BB801E804A1F1731A3D8E571BC46D35AD59199BCBB",
+    "tests/ViewportForge.AutomationTests/LargeStateTests.cs": "22B3E673D461A602429DD8F9BD1FE3F59C40FC71D127D5F822AC8A3FD6F7E766",
+    "tests/ViewportForge.AutomationTests/ViewportForge.AutomationTests.csproj": "183B60DC63FE469BC73445587AF8D5B6525DB23AECB1EE9E79D7991C965E6E9E",
+    "tests/ViewportForge.EngineeringTests/ModelTests.cs": "B2BF22A055CAEEF21171C22DACBE31C58558CE82274151159C66968DABA2083B",
+    "tests/ViewportForge.EngineeringTests/ViewportForge.EngineeringTests.csproj": "06A4B366260AB8E183AD1BF64401E16E7EF455841B4575838DEEC716DCEB815D",
+    "tests/ViewportForge.ExperimentTests/CompositionCapabilitiesTests.cs": "8EAD83BC90C840916EDB921027C8D5AC1606C5F3CC00E7A1BFCAA31833F36015",
+    "tests/ViewportForge.ExperimentTests/DawnAbiTests.cs": "62C639F5F0857C88260B07F477D69E1E75DC1F4F1D782730A64F585041C6BAB6",
+    "tests/ViewportForge.ExperimentTests/FrameMeasurementsTests.cs": "008D6277663CFF346F86848F7A5E9C8A34459E38604A8F3B178B33F74C7E218B",
+    "tests/ViewportForge.ExperimentTests/IrregularWorkloadTests.cs": "5D60C1ABB11CD47E4C6B5F87B7CA3D1C5E9BA324EE8BB568E7594DD4E8B0A35A",
+    "tests/ViewportForge.ExperimentTests/NativeCompletionTests.cs": "3851B811EAA2766540DCFA5C77909D2E434BEDDB306916C8C832A8F8B02493F0",
+    "tests/ViewportForge.ExperimentTests/NativeGpuTests.cs": "3A7D8C30C6B0B5D33547DADAD9C7089A2C68A5480E4CC044F43CC6EF971245B5",
+    "tests/ViewportForge.ExperimentTests/NativeWindowTests.cs": "D6A73205A9B079E78AF8556A63F39D061597FE274D10572C277AB0B9F88FC3C0",
+    "tests/ViewportForge.ExperimentTests/ProbeInteractionTests.cs": "5F3B3784EAB98D5BB93AF621989874E350D91BA8AB3DCA873CFF2157ABC330CF",
+    "tests/ViewportForge.ExperimentTests/RasterTests.cs": "18CC8B00D28FFC4832D147E43AC9B15BB19953E19EBBCD2AC2E25FCE5FB8D7FA",
+    "tests/ViewportForge.ExperimentTests/ViewportForge.ExperimentTests.csproj": "B8F554C6B8B664CE07E2425E86122FB94D75DD23A9C0BACB1A2FF1625BABB608",
+    "tests/ViewportForge.ExperimentTests/WaveformPreparationTests.cs": "3368CDB69310BDEE6477ED800AEFF386FA6AC58A341FB26188643FB215A2F396",
+    "tests/ViewportForge.ExperimentTests/WaveformSceneTests.cs": "3F2D6A9D810C054067A20831CF929BA6AC698F70CD78B598C5D3E3A6B53F08F4",
+    "tests/ViewportForge.ExperimentTests/WorkloadTests.cs": "1C84068FCBF128EC3C10F8C35F78B94BDD96B7E4D2DBCC06F3FABEB45B81EF19",
+    "tests/ViewportForge.GlyphTests/GlyphAtlasTests.cs": "CDD1BFE8F71B8BBEA2AF20A0AC129373C8DC5020CF86EA3C2884815DC8AFF3B2",
+    "tests/ViewportForge.GlyphTests/SnapshotTests.cs": "FEF74BC5C2F3C5C1E2BBF0CDE42CD2253A157686A77CC0293EE4C6498F7C34E6",
+    "tests/ViewportForge.GlyphTests/ViewportForge.GlyphTests.csproj": "E75C8F50705C2C29E619DDEB0175211E7706DCEA6FD0F0A083D1D0A697D482B5",
+    "tests/ViewportForge.InteractionTests/CommandAdapterTests.cs": "5571C74011BDED85EBED9D7990FAAA8DADC6D840FD25FF41E92D2AA95E78F65E",
+    "tests/ViewportForge.InteractionTests/CompletionInteractionTests.cs": "426D1F4E871939A0E3DEF5D692501EBE3D81E02A6C902D921DF58D1055101861",
+    "tests/ViewportForge.InteractionTests/ControllerTests.cs": "014E65E3DB516E438C00197AAB20AC5D59AA5A70594D2CE86A248989691BF656",
+    "tests/ViewportForge.InteractionTests/FrameTests.cs": "C6BDA2578353462BE085F7F465E56C3F18DEBB22B8E332AC44494CF6BFA7E58B",
+    "tests/ViewportForge.InteractionTests/FullSelectionFrameTests.cs": "01FD432496A7755BD0051B8033246D99896021BBCA8F5C6044EE437BD58389D0",
+    "tests/ViewportForge.InteractionTests/GeometryOracleTests.cs": "E605021836B2BD47FD7E14B42E437FDE55400E4CE1AC8EA289973B49E13AB8F9",
+    "tests/ViewportForge.InteractionTests/PropertyTests.cs": "AD4BA2ECBDE5C03FE562E3099B8886909DCC66A35D58CD2755A716CE187DE085",
+    "tests/ViewportForge.InteractionTests/ViewportForge.InteractionTests.csproj": "29A1E4489105950385B9BEEAC4992541EAB4E1666BD13D5AC1B9D8660EFB3F1A",
+    "tests/ViewportForge.RenderingTests/AnalyticalCoverageTests.cs": "B18AC26832A80D6CC121E9B1C3A7AC4D244C4BB5FE855FDBA83DB2B5FFB29D4B",
+    "tests/ViewportForge.RenderingTests/ArchitectureTests.cs": "FE3AD227F19AA74E5D8E8F85F1025D0DB3E28FE58B866C379D33FDB057BFD441",
+    "tests/ViewportForge.RenderingTests/CameraContractTests.cs": "DB686DBAFE6B0688832454F90725C8DDB57FCC9A90156A2D8BBBB1CDEC469436",
+    "tests/ViewportForge.RenderingTests/CoreTests.cs": "1747B373C44070A996172457FF288E39A5238346AA23037B29917C53A4A63BF4",
+    "tests/ViewportForge.RenderingTests/FrameSchedulerTests.cs": "BFECE2C8D2B7EA7B890C214F362909DA26D1EE7685A0EFE8953EFAC8064E74F5",
+    "tests/ViewportForge.RenderingTests/GalleryTests.cs": "D435EAA7517AAFE4A90A80B913BC53012F76D0EE4053B52477C45E9D764EA0B7",
+    "tests/ViewportForge.RenderingTests/GlyphGpuTests.cs": "BC997FA3F508DAAEC20AFA1D24FA93279429F6134C3FA8986BED48D1FCAE45CE",
+    "tests/ViewportForge.RenderingTests/ReferenceTests.cs": "15C3AD0B2756999B7D9BFFEC6A03F3D4D91AD76F01510E72CA2BF656E3FD4AC0",
+    "tests/ViewportForge.RenderingTests/ReviewRegressionTests.cs": "9217EFB0B6942E4275057C1590207F00A28B43532BBBB265F17EF6F2F7FB5477",
+    "tests/ViewportForge.RenderingTests/SkiaTests.cs": "C4CFE4116408D5E405E1E665C93413DE589ADF4159FE549A233286B441107E0B",
+    "tests/ViewportForge.RenderingTests/SurfacePresentationTests.cs": "286428507D18558F0B3E88AA6D8A99BB71D930E0E511FB18BA5B32677D191427",
+    "tests/ViewportForge.RenderingTests/ValidationTests.cs": "EA303632D679ACD1A30C972E304412064C8AD8E910C0B6DE188552D3DC683BC6",
+    "tests/ViewportForge.RenderingTests/ViewportForge.RenderingTests.csproj": "0E3C41647436AA7456E746F42E50BE98C7B7CC5B3367DEC3F2F8C3C2D11A4A76",
+    "tests/ViewportForge.RenderingTests/WebGpuTests.cs": "0BD10CED805E8E73704C3ACE4391978DDB1FC5563D6F346EE690825D95681EB4",
+    "tests/ViewportForge.TextTests/GlyphAdapterTests.cs": "56FDD917DE04CE01C02F026A669EE3E97044B41F48C30770284D9EFA3DFD9D07",
+    "tests/ViewportForge.TextTests/MultiLabelTests.cs": "30DEF42324B81175D2FB8D6A7308737A0298A273E4A66B3F0A133E1E3F24D06C",
+    "tests/ViewportForge.TextTests/TextProbeTests.cs": "ADA86ED8811656447540689D2DDEE8C36F56857ACB0E9A0D929FB086B5A505F7",
+    "tests/ViewportForge.TextTests/ViewportForge.TextTests.csproj": "0790E0F62E8B5D3F8FBFBA8FF16CDCC4CB603F0F1373A802A9462AFED33707C2",
+    "tools/GalleryAutomationProbe/GalleryAutomationProbe.csproj": "B00396CFFCB838D64A52ADC5E3EB76226E80B8D5B8F4B680863426A07CB2EE04",
+    "tools/GalleryAutomationProbe/Program.cs": "CF2FCC868AFE1F0BD6A05FF65DF41219D6DE7DB173CFAA917AD6D9091A6B7421",
+    "tools/QualificationRunner/Program.cs": "345C427C2C009F193AC16F286424D672A7F8AE81C615DD295B27F96E4A19155B",
+    "tools/QualificationRunner/QualificationRunner.csproj": "BFF93BB14A4E60D5D78C1178ECE698F6804188CAB14D8521C3BD24835D4E21EB"
+  },
+  "ArtifactSha256": {
+    "qualification-root/ViewportForge/win-x64/qualification-20261205T181853642/evidence.json": "A9DE52EA31E2AF249313768B7B857FA97F6DE22A40E99CB8DC74D5BA5E87BBE9",
+    "qualification-root/ViewportForge/win-x64/qualification-20261205T181853642/m3-full-coverage.log": "D3F12D97304610C7932EC8C6190C03AFB2E204A0EB183349F15D65B614D9A91F",
+    "qualification-root/ViewportForge/win-x64/qualification-20261205T181853642/m3-gpu-text-timing.log": "4F8AD3361CE7E5F0D1D1F148965B32E34F07A26D8DFCE3DEC25E576E2CF0398D",
+    "qualification-root/ViewportForge/win-x64/qualification-20261205T181853642/m3-cpu-interaction.log": "3A2E2AF0FF8BA41BA0FE500ADA4D02B1E6CCBC2045488CB0370DB1288014705D",
+    "linux-final-tests.log": "8AC1E8D96BC3D994B73C09718D930DD4A76FEB7F78DD8272BBDD9F7924736355",
+    "linux-aot-final.log": "B6AB3115F613DF70599F638110925B9984D7DA41B735B9B01E16F764F21C3595",
+    "linux-aot-final-smoke.log": "59EE645ABC4D668C1B6F654981A7F3BF98634CCC5AF64867A89E8B8C22F62943",
+    "linux-aot-final-mcp.log": "50CDB0A0D5984E01F5A03234155FAB72D8F79459981FF9DA08BC03F01A74BDB2",
+    "aot-publish-final-hardware.log": "F558AFFD2E60383E3B249425EDEC610C5B1EAD468F9E7D29F3F56613A832F0DF",
+    "final-hardware-gpu-visible-smoke.log": "2CCB6C9015DBD01D478A959E570E24E264287DF2467E70696C3D42CC93AF36D8",
+    "final-hardware-mcp-skia-trace.log": "67D47F19789F95794006AC4A98B423280F7A160E0E4093F816C4B4614BEE5A75",
+    "final-hardware-mcp-gpu.log": "A4419DCAD542A205094474F4B7D6BBC9DA28C1A2C789280E1C841F803F79C86A",
+    "final-hardware-gpu-client.png": "4914FCFAC6B0701B4B45890D241528D0692E7C7E679349D07D120E59DF318298",
+    "interaction-evidence/full-mutation.json": "0F0638F1E464326CB525B2C797A1A27B4412E7BAA2EB54518B0337EA959909EA",
+    "interaction-evidence/targeted-mutation.json": "A574B8537300D3B86635A1543AE781777D5680D557C71BAF9D1FF7C8B9CF4F49",
+    "automation-mutation-final/reports/mutation-report.json": "26737D0D7747C515A082BB69F6AEBF9997BA8435D35D97E07447A4E12444A954",
+    "gpu/mutation-snapshot-final/reports/mutation-report.json": "C3935D55F47B7A775223AA0A43D69FF8980ABE079E2509E91FC94FA54EDEAF75",
+    "gpu/mutation-quad-final/reports/mutation-report.json": "67417C6937FA6591F1E805A5F712625A3629EFF700372652921B2662E346B594",
+    "gpu/bdn/results/GpuTextBenchmarks-report-github.md": "8E075FBEE4C4D7623403A3EDF31AE6DFAE77DF80060EC68E50BA2D9B058D88AA",
+    "strictdoc-accepted.log": "0E48F55D65E2A4F687E48F9D56656524AA7EABF74176E9707A91BAF97D00FC3C",
+    "sphinx-accepted.log": "C43DF80379DF63B25CDA45D77F874EB87D54F5D71EE6ADFD4A1E0232E3E745B1",
+    "final-normal-locked-restore.log": "8924B192B88DDF1646763312CB8B6A703C05CE38B7D8D63A6CE1219EA859A347",
+    "linux-software-runner-start-failure.txt": "8A6ABCF7878CB44A005F9A6EE8F03592E3EC7CDDD6034E833197BDCD0735AEA9",
+    "post-format-final-build.log": "717E84ADD14F3A5451EA98AC2838B158E06DA76A918A1334AD87B0243C337FEE"
+  },
+  "CoverageNote": "Separate per-project/platform scopes; overlapping reports are not averaged. Live gallery process verification is not instrumented host coverage.",
+  "ImplementationCommits": [
+    "5495b0841f76b1cdd6d1c5392ea044da72cc6744",
+    "0a2a02495457e1daaa2ee75e2022925da17dadd4",
+    "4a5d4f39bc29aac50a1f07dfc0c86f850148cae0"
+  ],
+  "VerifiedRequirementIds": [
+    "VF-M3-COMMAND-001",
+    "VF-M3-GEOMETRY-001",
+    "VF-M3-PUBLICATION-001",
+    "VF-M3-HOST-001",
+    "VF-M3-GPU-TEXT-001",
+    "VF-M3-LABELS-001",
+    "VF-M3-AUTOMATION-001",
+    "VF-M3-PRESENT-001",
+    "VF-M3-GLYPH-CACHE-001",
+    "VF-M3-GLYPH-FRAME-001",
+    "VF-M3-FONT-PROVENANCE-001"
+  ],
+  "PostFormatBuild": "Normal locked Release solution build passed with zero warnings/errors after EOF-only cleanup",
+  "FormatOnlyCleanupPaths": [
+    "src/ViewportForge.Automation/BoundedStreamTransport.cs",
+    "src/ViewportForge.Automation/ViewportForge.Automation.csproj",
+    "src/ViewportForge.Automation/ViewportMcpHost.cs",
+    "src/ViewportForge.Avalonia/WebGpuViewportHost.cs",
+    "src/ViewportForge.WebGPU/WebGpuBackend.Surface.cs",
+    "tests/ViewportForge.AutomationTests/FramingPropertyTests.cs",
+    "tests/ViewportForge.AutomationTests/HostTests.cs",
+    "tests/ViewportForge.AutomationTests/ViewportForge.AutomationTests.csproj"
+  ]
+}

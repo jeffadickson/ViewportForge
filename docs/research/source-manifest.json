@@ -1,0 +1,244 @@
+[
+  {
+    "repository": "zed-industries/zed",
+    "source": "https://raw.githubusercontent.com/zed-industries/zed/main/README.md",
+    "sha256": "0A1B8417D31D53DFD6B4F1C5CC1A1A6F7AE6D3AC044BDB1938BD49CBD09D8198",
+    "checkedUtc": "2026-12-03T09:15:42.7557748Z",
+    "status": "read"
+  },
+  {
+    "repository": "ghostty-org/ghostty",
+    "source": "https://raw.githubusercontent.com/ghostty-org/ghostty/main/README.md",
+    "sha256": "4AC8B5D1381FAC8A604E853BEC7C52F5F28B1EF86CD5064087AEDDEA6F24F770",
+    "checkedUtc": "2026-12-03T09:15:43.1167993Z",
+    "status": "read"
+  },
+  {
+    "repository": "alacritty/alacritty",
+    "source": "https://raw.githubusercontent.com/alacritty/alacritty/master/README.md",
+    "sha256": "0DD7C6EA42DC74F2D1949EC0217E15ECF348D6194757BF3D97AF22834AEEA1AE",
+    "checkedUtc": "2026-12-03T09:15:43.3747283Z",
+    "status": "read"
+  },
+  {
+    "repository": "wezterm/wezterm",
+    "source": "https://raw.githubusercontent.com/wezterm/wezterm/main/README.md",
+    "sha256": "90E3F8BC5E19BBF74EC2BB65BCC45292DF430817DFD370EDF95C45EBF839B7B5",
+    "checkedUtc": "2026-12-03T09:15:43.6664495Z",
+    "status": "read"
+  },
+  {
+    "repository": "microsoft/terminal",
+    "source": "https://raw.githubusercontent.com/microsoft/terminal/main/README.md",
+    "sha256": "2502797B5B8FC4BB985BBEEF3C32431E0555610C85A8A9BAD4A113B8F5D65437",
+    "checkedUtc": "2026-12-03T09:15:43.9350720Z",
+    "status": "read"
+  },
+  {
+    "repository": "kovidgoyal/kitty",
+    "source": "https://raw.githubusercontent.com/kovidgoyal/kitty/master/README.md",
+    "status": "Response status code does not indicate success: 404 (Not Found)."
+  },
+  {
+    "repository": "raphamorim/rio",
+    "source": "https://raw.githubusercontent.com/raphamorim/rio/main/README.md",
+    "sha256": "07ABA9DFA42BB237BA85334A951B12EB3E452CF1BFFAEB9E89E562694A002DF5",
+    "checkedUtc": "2026-12-03T09:15:45.6752676Z",
+    "status": "read"
+  },
+  {
+    "repository": "epezent/implot",
+    "source": "https://raw.githubusercontent.com/epezent/implot/master/README.md",
+    "sha256": "CA3501AE82E2828B301FF3AC7F29B38862BE95478EDFFE6C913F99833D8D609F",
+    "checkedUtc": "2026-12-03T09:15:45.9364904Z",
+    "status": "read"
+  },
+  {
+    "repository": "ocornut/imgui",
+    "source": "https://raw.githubusercontent.com/ocornut/imgui/master/README.md",
+    "status": "Response status code does not indicate success: 404 (Not Found)."
+  },
+  {
+    "repository": "gtkwave/gtkwave",
+    "source": "https://raw.githubusercontent.com/gtkwave/gtkwave/master/README.md",
+    "sha256": "D10398987692C6F8C072F895D5EDA205DC36C73F9274A154BBEC7C2803DF37FB",
+    "checkedUtc": "2026-12-03T09:15:46.4410582Z",
+    "status": "read"
+  },
+  {
+    "repository": "KiCad/kicad-source-mirror",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-source-mirror/master/README.md",
+    "sha256": "1A13E310CB2BD7D6095750D1F0A4D25FAC24C6F771987CA749CE7FF63B41AE7B",
+    "checkedUtc": "2026-12-03T09:15:46.7427133Z",
+    "status": "read"
+  },
+  {
+    "repository": "LibrePCB/LibrePCB",
+    "source": "https://raw.githubusercontent.com/LibrePCB/LibrePCB/master/README.md",
+    "sha256": "58CF4AC72D824F575DEB1157B3939F7A15211E35BA4526A1FCCC71E3E8E95767",
+    "checkedUtc": "2026-12-03T09:15:47.1088122Z",
+    "status": "read"
+  },
+  {
+    "repository": "facontidavide/PlotJuggler",
+    "source": "https://raw.githubusercontent.com/facontidavide/PlotJuggler/main/README.md",
+    "sha256": "7E81094FA5143F57114030EB948A4266D26E260A6567BA8E2CBB7F1458F2E776",
+    "checkedUtc": "2026-12-03T09:15:47.3909524Z",
+    "status": "read"
+  },
+  {
+    "repository": "gfx-rs/wgpu",
+    "source": "https://raw.githubusercontent.com/gfx-rs/wgpu/trunk/README.md",
+    "sha256": "4BECC4E1285492AE7B40BE3BC22D2BA754BCF0E969E7CE1515A78274B38209AF",
+    "checkedUtc": "2026-12-03T09:15:47.9440054Z",
+    "status": "read"
+  },
+  {
+    "repository": "gfx-rs/wgpu-native",
+    "source": "https://raw.githubusercontent.com/gfx-rs/wgpu-native/trunk/README.md",
+    "sha256": "B88935F3CE1A21DACD65D6A3F918AFB4D231C4EF2CD1FD6743F3A329BDD02747",
+    "checkedUtc": "2026-12-03T09:15:48.2190465Z",
+    "status": "read"
+  },
+  {
+    "repository": "google/dawn",
+    "source": "https://raw.githubusercontent.com/google/dawn/main/README.md",
+    "sha256": "E6EEB6A1D058BDF4A1AD6D06553D7E5FD5559E3552252A48453C544845026E26",
+    "checkedUtc": "2026-12-03T09:15:48.5222432Z",
+    "status": "read"
+  },
+  {
+    "repository": "dotnet/Silk.NET",
+    "source": "https://raw.githubusercontent.com/dotnet/Silk.NET/main/README.md",
+    "sha256": "730BEB326CF57F5FB5FC1622B15E3733313FEF280EEFDBA9E8D3FF87630BD067",
+    "checkedUtc": "2026-12-03T09:15:48.8560709Z",
+    "status": "read"
+  },
+  {
+    "repository": "veldrid/veldrid",
+    "source": "https://raw.githubusercontent.com/veldrid/veldrid/master/README.md",
+    "sha256": "6B67B85546A4AEF1763848E064FC6F2827696E13626439B8928DC715AFBD837C",
+    "checkedUtc": "2026-12-03T09:15:49.2238813Z",
+    "status": "read"
+  },
+  {
+    "repository": "google/skia",
+    "source": "https://raw.githubusercontent.com/google/skia/main/README.md",
+    "status": "Response status code does not indicate success: 404 (Not Found)."
+  },
+  {
+    "repository": "mono/SkiaSharp",
+    "source": "https://raw.githubusercontent.com/mono/SkiaSharp/main/README.md",
+    "sha256": "467DBFFF650262FC49904B23F88180058A603886CC26F60B6E6951ED43FDE7AC",
+    "checkedUtc": "2026-12-03T09:15:49.6744116Z",
+    "status": "read"
+  },
+  {
+    "repository": "AvaloniaUI/Avalonia",
+    "source": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/main/README.md",
+    "status": "Response status code does not indicate success: 404 (Not Found)."
+  },
+  {
+    "repository": "linebender/vello",
+    "source": "https://raw.githubusercontent.com/linebender/vello/main/README.md",
+    "sha256": "643CA22A76FC97CFC7C44A55BD0AB20FA3541FCDE17C5E44A379EA3506A970AC",
+    "checkedUtc": "2026-12-03T09:15:50.0899284Z",
+    "status": "read"
+  },
+  {
+    "repository": "libsdl-org/SDL",
+    "source": "https://raw.githubusercontent.com/libsdl-org/SDL/main/README.md",
+    "sha256": "41BA193BE928159069B52949AB1A13C2C916FB3F7D05134A0D1E9CC70D4C7EB8",
+    "checkedUtc": "2026-12-03T09:15:50.3374330Z",
+    "status": "read"
+  },
+  {
+    "repository": "bkaradzic/bgfx",
+    "source": "https://raw.githubusercontent.com/bkaradzic/bgfx/master/README.md",
+    "sha256": "5E7B237674EC79169CE74A3C6732FE7B9E0F4E43E451C7B0AB5AE81BA25572FB",
+    "checkedUtc": "2026-12-03T09:15:50.6236502Z",
+    "status": "read"
+  },
+  {
+    "repository": "Sergio0694/ComputeSharp",
+    "source": "https://raw.githubusercontent.com/Sergio0694/ComputeSharp/main/README.md",
+    "sha256": "0F7F9FC93FE9ED6CDE5B60E8EB7D1AFB62A99DC82E9B3EAE34CD9A72E1287665",
+    "checkedUtc": "2026-12-03T09:15:51.0438267Z",
+    "status": "read"
+  },
+  {
+    "repository": "m4rs-mt/ILGPU",
+    "source": "https://raw.githubusercontent.com/m4rs-mt/ILGPU/master/README.md",
+    "sha256": "F8F87131319A2A9CD8C10EC0EA2AD3569E3ABE92F7E0F67E2DC09E6FFF97C8B7",
+    "checkedUtc": "2026-12-03T09:15:51.3591976Z",
+    "status": "read"
+  },
+  {
+    "repository": "harfbuzz/harfbuzz",
+    "source": "https://raw.githubusercontent.com/harfbuzz/harfbuzz/main/README.md",
+    "sha256": "50A1C91167F287D86FE52D48E273A803EB1B9B9A09E5F48DD5D1529C1E3B4368",
+    "checkedUtc": "2026-12-03T09:15:51.6144690Z",
+    "status": "read"
+  },
+  {
+    "repository": "freetype/freetype",
+    "source": "https://raw.githubusercontent.com/freetype/freetype/master/README.md",
+    "status": "Response status code does not indicate success: 404 (Not Found)."
+  },
+  {
+    "repository": "grovesNL/glyphon",
+    "source": "https://raw.githubusercontent.com/grovesNL/glyphon/main/README.md",
+    "sha256": "D9496C3B41C99825184E8FC0873F50659444DC621F1E268A49BE474426442579",
+    "checkedUtc": "2026-12-03T09:15:52.1204173Z",
+    "status": "read"
+  },
+  {
+    "repository": "pop-os/cosmic-text",
+    "source": "https://raw.githubusercontent.com/pop-os/cosmic-text/main/README.md",
+    "sha256": "78F353B4B55DE2001AD7ACA064338EE39B4D261EFA1CBC11793FFCB158CCB7D8",
+    "checkedUtc": "2026-12-03T09:15:52.4538860Z",
+    "status": "read"
+  },
+  {
+    "repository": "ScottPlot/ScottPlot",
+    "source": "https://raw.githubusercontent.com/ScottPlot/ScottPlot/main/README.md",
+    "sha256": "11EB6CB3E73A66372FC40B0DEDC49640B23642664B212A0281F4BF0206EDABD2",
+    "checkedUtc": "2026-12-03T09:15:52.7367535Z",
+    "status": "read"
+  },
+  {
+    "repository": "oxyplot/oxyplot",
+    "source": "https://raw.githubusercontent.com/oxyplot/oxyplot/develop/README.md",
+    "sha256": "6FBB1D3B8CFFE438F2D7AD87AEDE75761249435E9864E54BAC5D93920808A940",
+    "checkedUtc": "2026-12-03T09:15:53.1523113Z",
+    "status": "read"
+  },
+  {
+    "repository": "beto-rodriguez/LiveCharts2",
+    "source": "https://raw.githubusercontent.com/beto-rodriguez/LiveCharts2/master/README.md",
+    "sha256": "213EEC8282433E396E89EFF44D8806949EAC4113E62C51F4FD39C2226145BEE6",
+    "checkedUtc": "2026-12-03T09:15:53.4670575Z",
+    "status": "read"
+  },
+  {
+    "repository": "microsoft/InteractiveDataDisplay.WPF",
+    "source": "https://raw.githubusercontent.com/microsoft/InteractiveDataDisplay.WPF/master/README.md",
+    "sha256": "421E894E5B49CE4089C7758EAAC93B25D54238B65F26473B1D0FF147DF3DD45D",
+    "checkedUtc": "2026-12-03T09:15:53.8375129Z",
+    "status": "read"
+  },
+  {
+    "repository": "EmilSV/WebGPUSharp",
+    "source": "https://raw.githubusercontent.com/EmilSV/WebGPUSharp/main/README.md",
+    "sha256": "CEE3CE948C10660F7404B30C414732BFD61091F2E5FA695A908D464F7A20CB40",
+    "checkedUtc": "2026-12-03T09:15:54.0953143Z",
+    "status": "read"
+  },
+  {
+    "repository": "trivaxy/wgpu.NET",
+    "source": "https://raw.githubusercontent.com/trivaxy/wgpu.NET/master/README.md",
+    "sha256": "D24B43B26F330645EA8BBA509DD13793CF7B4616ED26F5E3DA7E9D8D1389D7CD",
+    "checkedUtc": "2026-12-03T09:15:54.4049333Z",
+    "status": "read"
+  }
+]

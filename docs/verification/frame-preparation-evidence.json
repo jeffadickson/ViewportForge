@@ -1,0 +1,209 @@
+{
+  "Run": "frame-preparation-20261204-020727",
+  "ImplementationCommit": "4b16b2929be8ebc39752f170da05c8e225bc5ab7",
+  "ArtifactRoot": "CODEX_ARTIFACT_ROOT or E:/Artifacts, ViewportForge/windows-x64/<Run>",
+  "Toolchain": {
+    "BenchmarkDotNet": "0.15.8",
+    "Stryker": "5.2.0",
+    "Sphinx": "9.2.0",
+    "Runtime": "10.0.15",
+    "Sdk": "10.0.404",
+    "StrictDoc": "0.33.0"
+  },
+  "BaselineSources": [
+    {
+      "Path": "experiments/SurfaceProbe/WaveformDemo.cs",
+      "SHA256": "B9BC2A4A83AF5DA094C02463BBBB42E715D4ED6629E5F54285A71F201C785B8B"
+    },
+    {
+      "Path": "experiments/EngineeringModel/EngineeringModel.cs",
+      "SHA256": "6931D6DAF111540546CB712645F852EE71C03CFB7F3121A1AC91589BA40228A9"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/WaveformInteractionBenchmarks.cs",
+      "SHA256": "67482220B6DAAD08B27D76106CC353F3C0322538951BC61D733B9FEA3F82E1C0"
+    }
+  ],
+  "SourceHashes": {
+    "benchmarks/ViewportForge.Benchmarks/EngineeringBenchmarks.cs": "B4F29D53195E5EF57370B6DAB1092226BE1972288C0F5491B71E176B2BB2DE49",
+    "benchmarks/ViewportForge.Benchmarks/packages.lock.json": "4E58AE68DFFF6DA78B8162065881D5C2C0558D1EF5CB50DE0AA26EBCC6B74DE2",
+    "benchmarks/ViewportForge.Benchmarks/Program.cs": "B22644F62097DD0CB2162FE78C7E02F263549B8F65E34E46020F9C7A4BA6D5F7",
+    "benchmarks/ViewportForge.Benchmarks/RawGpuBenchmarks.cs": "E426BB7D99318A512F3048D13B0E9AC01653C3C7A4973E7346C3AC277C6EBD36",
+    "benchmarks/ViewportForge.Benchmarks/ViewportForge.Benchmarks.csproj": "EEA3B7FBF936383DBC687A151CCC2300C9C1E7A7951F660D98001DD073BD918E",
+    "benchmarks/ViewportForge.Benchmarks/WaveformInteractionBenchmarks.cs": "C44EB11EAD58D3A1ADCD3789998B7FD3BA0E53EC669D9DC7B7069C22188C4406",
+    "Directory.Build.props": "83EF4EE1D7DDD580198DB96C1036CBDAA7658F27EBEDBA8F35A6120A2B0BD7EC",
+    "docs/requirements/viewportforge.sdoc": "C86505BFC8953890C09BA6F568BF02353CF8D724030670731DD0C92E9B65E43F",
+    "experiments/CompositionProbe/CompositionProbe.csproj": "30297C80243C786A820B30ECBB3AC5964ECFA3BD178D439695E9F79FE2B6D917",
+    "experiments/CompositionProbe/locks/packages.win-x64.aot.lock.json": "D0CF1626BE01A57DE53F512CFC7E627EDE552DE2C84BD2A867B404F99E13F742",
+    "experiments/CompositionProbe/packages.lock.json": "6AAE727A38A428F8B7579322B64CEA900A5E4CBAD6A33F2CFC274BB15A4796F3",
+    "experiments/CompositionProbe/Program.cs": "E3E0C26096B784F4AB0001858258E10EAEF9BF022AA18F73F6338C05FFF2D806",
+    "experiments/EngineeringModel/EngineeringModel.cs": "6931D6DAF111540546CB712645F852EE71C03CFB7F3121A1AC91589BA40228A9",
+    "experiments/EngineeringModel/EngineeringModel.csproj": "AD72F04B1356EFFB5B86F801B46D9AA25FBB16F787CB749B10DAED455B2297AE",
+    "experiments/EngineeringModel/locks/packages.linux-x64.aot.lock.json": "1B81E4047769276616448FD3A751AAB95D06D8C1AFA76971105E94CB76A3DC36",
+    "experiments/EngineeringModel/locks/packages.win-x64.aot.lock.json": "E9235A1A54BAFD3CCEF9AEF8585CF524A7FB35D7D2BB6DE5EF773C10FC27069C",
+    "experiments/EngineeringModel/packages.lock.json": "A4364D81A6DE2707D66FBCED18FBBC926C882AB96E1D1AEBBB17E871285B9D75",
+    "experiments/SurfaceProbe/AssemblyInfo.cs": "1A3A4F376F6786E806795B66B1400B83A90275B0DB55BC26A62DF45941E89923",
+    "experiments/SurfaceProbe/CompositionCapabilities.cs": "596C9D5446487B1D8BCE2BE8EE700FFC828A31F477716B343DBD4327A53F777F",
+    "experiments/SurfaceProbe/DawnSharedApi.cs": "5B2338A7340F70BE1EBA74F92C46D28AD6D99CB35BD0407A2834D240D8847617",
+    "experiments/SurfaceProbe/FrameMeasurements.cs": "391816F96F2CBBE2340360FCE57CE892E66AAFB82E5868531E1D702F163CAD6C",
+    "experiments/SurfaceProbe/GpuProbe.cs": "30F65B69E9B9D6D3878746BC0A342A4829261417EDDDF224980229786B96A30D",
+    "experiments/SurfaceProbe/IrregularWorkload.cs": "DF3E7BE13B6252D68EAC575B5CDECB872E9683BB654B09AC08E8BC9DABD492A4",
+    "experiments/SurfaceProbe/locks/packages.linux-x64.aot.lock.json": "D106D91C51615A82645F20ED9D96EE0F62EB832D7692EB5CDD5857061DB03E7E",
+    "experiments/SurfaceProbe/locks/packages.win-x64.aot.lock.json": "D930FD56FFACECF54CD9E6655460390D9DFC9C0F23E2873596FDA82B979189FF",
+    "experiments/SurfaceProbe/NativeCompletion.cs": "2D70021093C72F59EBD497F755E240A638709ECEA0BE12E08FDD7D61DCA8BAAF",
+    "experiments/SurfaceProbe/NativeWindow.cs": "F3FA49617B17609BAC3B7C1DF3EEB5EEBF136C4A019956A59D49BCA8DEF6BF55",
+    "experiments/SurfaceProbe/packages.lock.json": "241007036DC8ED11B066DB4BB1D5796F0D9FDD596385A7657168D42B0A67CBAE",
+    "experiments/SurfaceProbe/ProbeApp.cs": "196F5CE41A91397723D4245B3CB53CEEF440C4AE632322FF48615FC9EBFC03B9",
+    "experiments/SurfaceProbe/ProbeInteraction.cs": "7B2A1EE67DE46ED9756038AB3A5BE896CCA43E952884DDEC2E83A4DADA367CF2",
+    "experiments/SurfaceProbe/Program.cs": "C7A95222783FFE008018DA0282E77F6C69CAA1A08603AA6911874B91A4CA2C26",
+    "experiments/SurfaceProbe/RawGpuProbe.cs": "8F879EB06CA677D4A71B7EEB5AD1367D4A9C5F20593D0CC71008A3A7B2B06071",
+    "experiments/SurfaceProbe/RawGpuValidationException.cs": "5537D826081C1C23F20DD4C6D2CB24F843F16614A682B427A79530285075F282",
+    "experiments/SurfaceProbe/SkiaWorkload.cs": "5A4C2CC5641585063476B866C67A4800E58A6ADEAEAF35EBBF0D1A0DA175CB50",
+    "experiments/SurfaceProbe/SurfaceProbe.csproj": "ECC1555545BD1733A80E05BE25196DBB78C1912228DEA04B474EB6971F3F92A0",
+    "experiments/SurfaceProbe/WaveformDemo.cs": "BBAC7796469140DB717DB84B6A1D3CF34A62E1589BAD7C18685368516E4E26EE",
+    "experiments/SurfaceProbe/WaveformGeometryPool.cs": "32185604E503523E709A10C2D3CE74BC0657E317F312CE83D1CC211213F4C91C",
+    "experiments/SurfaceProbe/WaveformScene.cs": "9920B9365660F586D7733238BA1806B20B3905BF99E0C144AA281EB896AA1AFD",
+    "experiments/SurfaceProbe/Workload.cs": "9EAA92084B7FB4E0525C765EF9A6F6DE06CB6F63B065FA476F86D3641816B37C",
+    "experiments/SurfaceProbe/X11Window.cs": "4097CA4EFE3F302DA85F0C452E3D6DBC7C05DDC655C34727185D1957E37FC869",
+    "global.json": "2934469682534729B55021C7AAE29CE1CBA4563E62B37D99E544393928384018",
+    "tests/ViewportForge.EngineeringTests/ModelTests.cs": "2DC78512C6DEAD3C8449E29BAB69831883894806EE0997BAC4460218EC862D03",
+    "tests/ViewportForge.EngineeringTests/packages.lock.json": "4A9503C8139BF4DDBD10A792CF588FC27D3E714FBC69F24A8C2365505CF3A8D1",
+    "tests/ViewportForge.EngineeringTests/ViewportForge.EngineeringTests.csproj": "06A4B366260AB8E183AD1BF64401E16E7EF455841B4575838DEEC716DCEB815D",
+    "tests/ViewportForge.ExperimentTests/CompositionCapabilitiesTests.cs": "8EAD83BC90C840916EDB921027C8D5AC1606C5F3CC00E7A1BFCAA31833F36015",
+    "tests/ViewportForge.ExperimentTests/DawnAbiTests.cs": "62C639F5F0857C88260B07F477D69E1E75DC1F4F1D782730A64F585041C6BAB6",
+    "tests/ViewportForge.ExperimentTests/FrameMeasurementsTests.cs": "008D6277663CFF346F86848F7A5E9C8A34459E38604A8F3B178B33F74C7E218B",
+    "tests/ViewportForge.ExperimentTests/IrregularWorkloadTests.cs": "B148593AB1EAEE065612C586341D8A2F5B0147DC678D42A430C209710F3EE188",
+    "tests/ViewportForge.ExperimentTests/NativeCompletionTests.cs": "66BC410577E8E5D065DE16275D4B0343C39E0E3C52231FD02100B63DD72EBAE4",
+    "tests/ViewportForge.ExperimentTests/NativeGpuTests.cs": "3A7D8C30C6B0B5D33547DADAD9C7089A2C68A5480E4CC044F43CC6EF971245B5",
+    "tests/ViewportForge.ExperimentTests/NativeWindowTests.cs": "D6A73205A9B079E78AF8556A63F39D061597FE274D10572C277AB0B9F88FC3C0",
+    "tests/ViewportForge.ExperimentTests/packages.lock.json": "36E3F7B96573E2F5BC21615985E113EE19F09DEADBEF7288B73B755A667A0264",
+    "tests/ViewportForge.ExperimentTests/ProbeInteractionTests.cs": "9138A763F960D547D4ACD679EEC34F691AC895390418314672CB5301457E97A6",
+    "tests/ViewportForge.ExperimentTests/RasterTests.cs": "9EC97F85028FC216F5F98CA90F9CE6EE1BA1B70611570148E75750172E2708E6",
+    "tests/ViewportForge.ExperimentTests/ViewportForge.ExperimentTests.csproj": "B8F554C6B8B664CE07E2425E86122FB94D75DD23A9C0BACB1A2FF1625BABB608",
+    "tests/ViewportForge.ExperimentTests/WaveformPreparationTests.cs": "3368CDB69310BDEE6477ED800AEFF386FA6AC58A341FB26188643FB215A2F396",
+    "tests/ViewportForge.ExperimentTests/WaveformSceneTests.cs": "3F2D6A9D810C054067A20831CF929BA6AC698F70CD78B598C5D3E3A6B53F08F4",
+    "tests/ViewportForge.ExperimentTests/WorkloadTests.cs": "504D14CB4E407048CEBBEFE0AFF0A6B69AA47A7837B7626690E153391E2DBFD7",
+    "tools/QualificationRunner/packages.lock.json": "A4364D81A6DE2707D66FBCED18FBBC926C882AB96E1D1AEBBB17E871285B9D75",
+    "tools/QualificationRunner/Program.cs": "EBCBF822FAB7818EAA3F54CCEB01D37855153502FC9428EEDB5DBFFB5B2C0D6A",
+    "tools/QualificationRunner/QualificationRunner.csproj": "BFF93BB14A4E60D5D78C1178ECE698F6804188CAB14D8521C3BD24835D4E21EB",
+    "waveform-stryker-config.json": "FFED589D2B3026D92158A7C0BA58D63C613D9B7C92A2F72A53FF4FEBC6EAF343"
+  },
+  "LinuxFinalSourceAgreement": {
+    "experiments/SurfaceProbe/WaveformScene.cs": true,
+    "experiments/SurfaceProbe/WaveformDemo.cs": true,
+    "experiments/SurfaceProbe/WaveformGeometryPool.cs": true,
+    "experiments/SurfaceProbe/RawGpuProbe.cs": true,
+    "tests/ViewportForge.ExperimentTests/WaveformPreparationTests.cs": true,
+    "tests/ViewportForge.ExperimentTests/NativeGpuTests.cs": true
+  },
+  "Tests": {
+    "Model": {
+      "Failed": 0,
+      "Passed": 13,
+      "Skipped": 0
+    },
+    "WindowsCpu": {
+      "Failed": 0,
+      "Passed": 76,
+      "Skipped": 8
+    },
+    "WindowsPhysical": {
+      "Failed": 0,
+      "Passed": 84,
+      "Skipped": 0
+    },
+    "LinuxSoftware": {
+      "Failed": 0,
+      "Passed": 83,
+      "Skipped": 1
+    }
+  },
+  "Coverage": {
+    "LinesCovered": 636,
+    "BranchesValid": 1172,
+    "LinesValid": 1365,
+    "BranchesCovered": 399,
+    "Scope": "Rendering test process: SurfaceProbe + EngineeringModel, Windows physical opt-in"
+  },
+  "Benchmarks": {
+    "Baseline": [
+      {
+        "Samples": "1000000",
+        "Mean": "476.0 μs",
+        "Error": "300.6 μs",
+        "StdDev": "16.47 μs",
+        "Allocated": "911 B"
+      },
+      {
+        "Samples": "10000000",
+        "Mean": "906.8 μs",
+        "Error": "745.8 μs",
+        "StdDev": "40.88 μs",
+        "Allocated": "916 B"
+      }
+    ],
+    "Final": [
+      {
+        "Samples": "1000000",
+        "Mean": "1.499 μs",
+        "Error": "1.6047 μs",
+        "StdDev": "0.0880 μs",
+        "Allocated": "911 B"
+      },
+      {
+        "Samples": "10000000",
+        "Mean": "1.441 μs",
+        "Error": "0.7831 μs",
+        "StdDev": "0.0429 μs",
+        "Allocated": "915 B"
+      }
+    ]
+  },
+  "Mutation": {
+    "Statuses": {
+      "CompileError": 128,
+      "Ignored": 2030,
+      "Killed": 191,
+      "NoCoverage": 13,
+      "Survived": 51,
+      "Timeout": 5
+    },
+    "Score": 75.38,
+    "Scope": "WaveformScene and WaveformGeometryPool CPU-only"
+  },
+  "BinaryHashes": {
+    "LinuxAot": "27A1C3887957AEA21958609B01A8E91192C9FB7C03362A99A47699265D762EA5",
+    "WindowsAot": "40F23C7117280DCA975EE5F4789F8E36888E878306666C066C9CEE37AFD534C9"
+  },
+  "Screenshot": {
+    "SHA256": "08764A622B817C9AB43413023BB5152A3786F371240F88710612AF0EBDBEDC5A",
+    "SourceScope": "Native AOT qualified capture after clipping fix, before final RawGpuProbe disposed-check ordering regression fix",
+    "Path": "docs/verification/images/frame-preparation-skia-linux-150.png"
+  },
+  "LogsSHA256": {
+    "final-build.log": "0E0C3CE4B6021D3768897F4EBFAD7F000F69C62871B512591387140D4966CABD",
+    "final-tests.log": "885775FF489D71C1FF73B39463D57A7018E792E693EF9105327080C1A51FB14E",
+    "final-cpu-tests.log": "011EA02A881240B625DCCD776CD9365EB7D0AC240E07C4B16F8C195337C9F4A8",
+    "final-model-tests.log": "A6DB70BAC76A0DF8A21780D9CE282404EFBBC5C3851AD0FFA6C9987A8C337504",
+    "linux-final-tests.log": "8E79898F32E45C180A39F77890554837F74C008C6E7B47604BB303F66748372D",
+    "linux-model-tests.log": "63434CF40CED9E0C57ADDE874A3F1E0728F26F150B9B6807D3078BF81C8EB56E",
+    "windows-final-aot-build.log": "DCEC671183EE367B5C554ED32C7633F663519E0D43A8DF2CF46FD85363FDE0B1",
+    "linux-final-aot-build.log": "9AF7B5BB820DFA8A8C1E6EFD49358B876720D4EDBF9A37E488A59DBB54E96F53",
+    "windows-final-lock-recheck.log": "B1DDAAAF4EFEC6B27F23EC0F5DF3EDF16CE2B370939084CEC4F15ECE0CC8F8CC",
+    "linux-final-lock-recheck.log": "BA26055A03D3F682E6C279345BAC7F14C34B0D59C53A1A4E856D7FE8DAB1C82E",
+    "windows-final-waveform-skia.log": "1CEEB4D75E0176646829CB083A5C16FD33BFB46CCC7A413314ABFE430A52BF39",
+    "windows-final-waveform-gpu.log": "163E7FD07C07F4F761FD266481A3E30EAFAB82AD77D716D402BD8C7DD2F97553",
+    "linux-final-waveform-skia.log": "30840CCC1B4DEC1B0FB19910E57D499C06B9358CABB588A7FB4CF038E0780E00",
+    "linux-final-waveform-gpu.log": "DAF368DE3D5E0C7E2C5A527C8A67F77F89D7A921A6B18E03204CC15B85E221FA",
+    "final-bdn.log": "826A2A22C426CB8ABAC67E9AF55778A13CD7BBE5362394C6B745418C89685C1D",
+    "mutation-strengthened.log": "6C6001D2867CB525AAC87E3741918F869D73C87CF65405B3F8BF4ADBAA2AB435",
+    "strictdoc.log": "D4BEB35D39BFDED943400E8F5749A171EB2C0FE5785A9277175BD980158B2A42",
+    "sphinx.log": "85E234F5CAD72CC2115C4C8A8A993E3BCE69852867F8B6AAB0CA9C8BC9F4BA01",
+    "clip-red.log": "B7F34F441739B0461CE05EDE1F733E4E77C5C5F8EC45E431D30C095DDBE1B4B3",
+    "clip-green.log": "93678FBAE84D503BA9EA828E934C314B842BDABC4286B6BD0138EEF67078C1FC",
+    "disposed-update-red.log": "161BEA9AA6F28842A915DD8EE18DC446D0210665D3CAA2A4C0B386D5E669A6E6",
+    "disposed-update-green.log": "3238C602AD4DDF54510D96C64CDC70F5EA6BD797A02B2B11647BB87C01BDF444",
+    "strictdoc-final.log": "89A64E32B78F8DBDCBE11DC43AB442521457035D7D846CF1E0BD3BF691EEE202",
+    "sphinx-final.log": "F227F1C1A607174CE48ED4BCDE59CCE891724D02E0F98181F508D820CAFB8CE6"
+  }
+}

@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><AllowUnsafeBlocks>true</AllowUnsafeBlocks><GenerateDocumentationFile>true</GenerateDocumentationFile></PropertyGroup>
+<ItemGroup><PackageReference Include="WebGPUSharp" Version="0.5.8" /></ItemGroup>
+<ItemGroup><ProjectReference Include="../ViewportForge.Core/ViewportForge.Core.csproj" /><ProjectReference Include="../ViewportForge.Rendering/ViewportForge.Rendering.csproj" /></ItemGroup>
+<ItemGroup><ProjectReference Include="../ViewportForge.Text/ViewportForge.Text.csproj" /></ItemGroup>
+</Project>

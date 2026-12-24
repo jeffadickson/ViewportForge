@@ -1,0 +1,23 @@
+{
+  "stryker-config": {
+    "project": "experiments/SurfaceProbe/SurfaceProbe.csproj",
+    "mutate": [
+      "**/Workload.cs",
+      "**/NativeCompletion.cs",
+      "**/IrregularWorkload.cs",
+      "**/ProbeInteraction.cs",
+      "**/FrameMeasurements.cs"
+    ],
+    "concurrency": 2,
+    "reporters": [
+      "json",
+      "html",
+      "progress"
+    ],
+    "thresholds": {
+      "high": 90,
+      "low": 70,
+      "break": 0
+    }
+  }
+}

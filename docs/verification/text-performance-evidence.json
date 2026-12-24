@@ -1,0 +1,1569 @@
+{
+  "BaseRevision": "9c7806c",
+  "Branch": "codex/text-performance",
+  "LocalDate": "2026-12-07",
+  "SDK": "10.0.404",
+  "Runtime": "10.0.15",
+  "Hardware": {
+    "Name": "Intel(R) UHD Graphics 630",
+    "DriverVersion": "31.0.101.2141",
+    "DriverDate": "2026-03-29T17:00:00-07:00",
+    "AdapterRAM": 1073741824
+  },
+  "CPU": {
+    "Name": "Intel(R) Core(TM) i5-10505 CPU @ 3.20GHz",
+    "NumberOfCores": 6,
+    "NumberOfLogicalProcessors": 12
+  },
+  "SkiaRenderer": [
+    "ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00009BC8) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.2141)",
+    "Google Inc. (Intel)",
+    "OpenGL ES 3.0.0 (ANGLE 2.1.25606 git hash: cb8b4e1307a9)"
+  ],
+  "TimedSourceCapture": [
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\WaveformInteractionBenchmarks.cs",
+      "Sha256": "C44EB11EAD58D3A1ADCD3789998B7FD3BA0E53EC669D9DC7B7069C22188C4406"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\ViewportInteractionBenchmarks.cs",
+      "Sha256": "C99F60C729944371988F48DA2FFAFA7215BE191724D77020BD1A0792D80FE4B9"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\ViewportForge.Benchmarks.csproj",
+      "Sha256": "E4A43961A95705BF5A3CAC8BDDD4D00D6E9F6B8DDE36422C8159E13A28D7A632"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\RealTextBenchmarks.cs",
+      "Sha256": "C5FE6634B2DE00E7608BCA3670AABD8110903E048076AB90BD26C25D94CD1D17"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\RawGpuBenchmarks.cs",
+      "Sha256": "E426BB7D99318A512F3048D13B0E9AC01653C3C7A4973E7346C3AC277C6EBD36"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\Program.cs",
+      "Sha256": "B9B5774FA18B9D918CB587DD90B7C18D97AAC6881B61AFCEFCCE04CD21530BF3"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\packages.lock.json",
+      "Sha256": "09FC56B37A0F526226299218770335B6668DFB4BED7FA017D3392C7D162CB488"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\GpuTextTimingProbe.cs",
+      "Sha256": "5E13A6435642315394521A79F9E3199EEDD7BC3E3AACF7B0F6C5C240066C5728"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\GlyphCacheBenchmarks.cs",
+      "Sha256": "6FFDCF38C65254FD90116964EAB3A5D35C176D83A0A56FE9299E1AA2AD8D6369"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\FoundationBenchmarks.cs",
+      "Sha256": "A64C35BE9A8DA6158FCD23F82D620F448F74A655D76B55DCE4DDDDEC6291B407"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\EngineeringBenchmarks.cs",
+      "Sha256": "B4F29D53195E5EF57370B6DAB1092226BE1972288C0F5491B71E176B2BB2DE49"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\DigitalDataBenchmarks.cs",
+      "Sha256": "C9BCF2D299BE761D7448FA0A2B5F3FAF1FCD926CDD82D5C7098D25A6D5963B41"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\AnalogViewportProbe.cs",
+      "Sha256": "660C9CBE99E34419EF96F62D5A1CBFC81B069A853B20BDDC8BFE0C004DF48A46"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks\\AnalogDataBenchmarks.cs",
+      "Sha256": "E81F3585432D8B5D4C91FB63CF27FA2B8D258870250B2D29E4B1991B60F57228"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe\\TextPerformanceProbe.csproj",
+      "Sha256": "E894C75A979820A0430CCE0847ED32E7AFB645ADA8D76B3070F54E545BF569B9"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe\\Runner.cs",
+      "Sha256": "88FF0C71F3379A596036973B294A584DD736112B994302B71326856B79DD0665"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe\\Program.cs",
+      "Sha256": "FEAE48E378E2DC59A7A45D358587E124CFAB77F587AF8FC7E8DB8573C22D1A24"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe\\packages.lock.json",
+      "Sha256": "D79CCF989A012E5395B7C58D3AC04D14AC85C8F0B01912D6327AF0B4F94DFDB2"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe\\NativeTextFrame.cs",
+      "Sha256": "FE48F8A74AFCEF4D3B6C0CEE9AF55647C0531F22CB23B000BE36291356403E70"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe\\locks\\packages.win-x64.aot.lock.json",
+      "Sha256": "68717F4AC3F2BF920FBA16219BFC6137B8582E6C5605D9CA87D762E9BE3DFFAB"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe\\Contracts.cs",
+      "Sha256": "C8EBE3306C26DB1DF241D2DE29FC7EFF6AA7A71DCA1715714D4FC72E72359071"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe\\app.manifest",
+      "Sha256": "97BD75CF7A0FAB35C80E2C9F29B28F385C8FED62F43457F47F406BAA6501618D"
+    },
+    {
+      "Path": "tests/ViewportForge.TextPerformanceTests\\ViewportForge.TextPerformanceTests.csproj",
+      "Sha256": "FCB0EC638D29915D3F9AFBFD0EF6F65283CE992844B36E4560E0A9D42A7ED3FB"
+    },
+    {
+      "Path": "tests/ViewportForge.TextPerformanceTests\\packages.lock.json",
+      "Sha256": "B051D631DFED84953902AFE529D3BE180767C996BBE36A74B41956DB59FA6D06"
+    },
+    {
+      "Path": "tests/ViewportForge.TextPerformanceTests\\Contracts.cs",
+      "Sha256": "5B510DC30CBF72C0525EDFBC8C311D1D962174390FCC8FA9B5B021DB4B92CB5F"
+    }
+  ],
+  "TimedCaptureValidation": "All captured hashes matched before/after accepted profile; preview-only Program.cs changed afterward",
+  "LatestWrapperChanges": [
+    "tools/TextPerformanceProbe\\Program.cs"
+  ],
+  "TimedManagedBinarySHA256": "ED788C956D4348A8FCBA48A169B2BF5C7FB3FEEF086EBADFE71A44D812EA9504",
+  "LatestManagedBinarySHA256": "3F9B6D5D7E9CDD7553159CADDBF5FDDAA790D0D3872A49969C343CC82D2EFEF3",
+  "AotAcceptance": {
+    "NativeQuickRounds": 180,
+    "NativeQuickFrames": 1440.0,
+    "NativeExeSha": "EA95F58141C23473657F46E099A0FF35A3651D0B811177C2DFBE51AF72E4D32F",
+    "NativeNoticeSha": "CEE9892F9F0CC8FE882C9E9537EE6A89621D86EE7CEAF70B02E2B2B1C25C061A",
+    "CanonicalLocksUnchanged": true
+  },
+  "Measurement": {
+    "RoundSeries": 540,
+    "PooledSeries": 180,
+    "Frames": 109757,
+    "Warmups": "10..60/250ms",
+    "Samples": "12..240/1000ms measured work",
+    "CurrentThreadBytes": 0,
+    "PositiveControlMinBytes": 1048,
+    "PixelComparisons": 144,
+    "PixelsBeyondTolerance": 0,
+    "MaxChannelError": 1,
+    "Tolerance": 2,
+    "RenderingP99WithinBudgetMainWebGpuCases": 21,
+    "StrictWorstBudgetMisses": [
+      {
+        "Case": "3840x2160-32px-4096",
+        "Scenario": "changing",
+        "P99Ms": 4.5016,
+        "WorstMs": 13.9147
+      }
+    ]
+  },
+  "Tests": {
+    "Passed": 470,
+    "Failed": 0,
+    "Skipped": 0,
+    "RandomSeeds": [
+      "564612072101",
+      "564612072102"
+    ],
+    "PropertyCasesPerSeed": 500,
+    "WholeUnionLine": "2637/5107 (51.6%)",
+    "WholeUnionBranch": "3051/4874 (62.5%)",
+    "Existing16AssembliesLine": "2627/3575 (73.4%)",
+    "Existing16AssembliesBranch": "2981/4460 (66.8%)",
+    "PureContractLine": "7/7",
+    "PureContractBranch": "70/70",
+    "Unmeasured": "Native app process/helper/benchmark glue coverage; opaque driver/native allocations"
+  },
+  "Mutation": {
+    "GlyphAtlas": {
+      "Killed": 90,
+      "Survived": 5,
+      "NoCoverage": 2,
+      "CompileError": 7,
+      "Ignored": 83,
+      "Timeout": 0
+    },
+    "Contracts": {
+      "Killed": 102,
+      "Survived": 4,
+      "NoCoverage": 0,
+      "CompileError": 27,
+      "Ignored": 427,
+      "Timeout": 0
+    }
+  },
+  "BDN": {
+    "CpuImageMeanMs": 5.432,
+    "WebGpuCompletedMeanMs": 1.348,
+    "CpuProcessAllocatedBytesPerOp": 26,
+    "WebGpuProcessAllocatedBytesPerOp": 7,
+    "Iterations": 3,
+    "Scope": "Separate ShortRun; process-total allocations, not primary current-thread scope"
+  },
+  "SourceHashes": [
+    {
+      "Path": ".config/dotnet-tools.json",
+      "SHA256": "2B0D48A89581C3F890BE6EAA0F4612BD2E7683761BC4525FF1DFD118D4891539"
+    },
+    {
+      "Path": ".github/workflows/cpu-verification.yml",
+      "SHA256": "5E6E530B95A7C90F7EA7EAA2E90AE9AE9E156A682FB3BC9429CE4BED4AD1E46A"
+    },
+    {
+      "Path": ".github/workflows/gpu-qualification.yml",
+      "SHA256": "8B2C75E4811B02B8611D384DE6C44B552CF8487CD74E663AA686B951E315ACB9"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/AnalogDataBenchmarks.cs",
+      "SHA256": "E81F3585432D8B5D4C91FB63CF27FA2B8D258870250B2D29E4B1991B60F57228"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/AnalogViewportProbe.cs",
+      "SHA256": "660C9CBE99E34419EF96F62D5A1CBFC81B069A853B20BDDC8BFE0C004DF48A46"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/DigitalDataBenchmarks.cs",
+      "SHA256": "C9BCF2D299BE761D7448FA0A2B5F3FAF1FCD926CDD82D5C7098D25A6D5963B41"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/EngineeringBenchmarks.cs",
+      "SHA256": "B4F29D53195E5EF57370B6DAB1092226BE1972288C0F5491B71E176B2BB2DE49"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/FoundationBenchmarks.cs",
+      "SHA256": "A64C35BE9A8DA6158FCD23F82D620F448F74A655D76B55DCE4DDDDEC6291B407"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/GlyphCacheBenchmarks.cs",
+      "SHA256": "6FFDCF38C65254FD90116964EAB3A5D35C176D83A0A56FE9299E1AA2AD8D6369"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/GpuTextTimingProbe.cs",
+      "SHA256": "5E13A6435642315394521A79F9E3199EEDD7BC3E3AACF7B0F6C5C240066C5728"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/packages.lock.json",
+      "SHA256": "09FC56B37A0F526226299218770335B6668DFB4BED7FA017D3392C7D162CB488"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/Program.cs",
+      "SHA256": "B9B5774FA18B9D918CB587DD90B7C18D97AAC6881B61AFCEFCCE04CD21530BF3"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/RawGpuBenchmarks.cs",
+      "SHA256": "E426BB7D99318A512F3048D13B0E9AC01653C3C7A4973E7346C3AC277C6EBD36"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/RealTextBenchmarks.cs",
+      "SHA256": "C5FE6634B2DE00E7608BCA3670AABD8110903E048076AB90BD26C25D94CD1D17"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/ViewportForge.Benchmarks.csproj",
+      "SHA256": "E4A43961A95705BF5A3CAC8BDDD4D00D6E9F6B8DDE36422C8159E13A28D7A632"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/ViewportInteractionBenchmarks.cs",
+      "SHA256": "C99F60C729944371988F48DA2FFAFA7215BE191724D77020BD1A0792D80FE4B9"
+    },
+    {
+      "Path": "benchmarks/ViewportForge.Benchmarks/WaveformInteractionBenchmarks.cs",
+      "SHA256": "C44EB11EAD58D3A1ADCD3789998B7FD3BA0E53EC669D9DC7B7069C22188C4406"
+    },
+    {
+      "Path": "Directory.Build.props",
+      "SHA256": "83EF4EE1D7DDD580198DB96C1036CBDAA7658F27EBEDBA8F35A6120A2B0BD7EC"
+    },
+    {
+      "Path": "engineering-stryker-config.json",
+      "SHA256": "859A2E018F2C40D94B1E23AA2C2013D1F9F5E37CC206FE689F231738755F81CF"
+    },
+    {
+      "Path": "experiments/CompositionProbe/CompositionProbe.csproj",
+      "SHA256": "30297C80243C786A820B30ECBB3AC5964ECFA3BD178D439695E9F79FE2B6D917"
+    },
+    {
+      "Path": "experiments/CompositionProbe/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "D0CF1626BE01A57DE53F512CFC7E627EDE552DE2C84BD2A867B404F99E13F742"
+    },
+    {
+      "Path": "experiments/CompositionProbe/packages.lock.json",
+      "SHA256": "6AAE727A38A428F8B7579322B64CEA900A5E4CBAD6A33F2CFC274BB15A4796F3"
+    },
+    {
+      "Path": "experiments/CompositionProbe/Program.cs",
+      "SHA256": "E3E0C26096B784F4AB0001858258E10EAEF9BF022AA18F73F6338C05FFF2D806"
+    },
+    {
+      "Path": "experiments/EngineeringModel/EngineeringModel.cs",
+      "SHA256": "6931D6DAF111540546CB712645F852EE71C03CFB7F3121A1AC91589BA40228A9"
+    },
+    {
+      "Path": "experiments/EngineeringModel/EngineeringModel.csproj",
+      "SHA256": "AD72F04B1356EFFB5B86F801B46D9AA25FBB16F787CB749B10DAED455B2297AE"
+    },
+    {
+      "Path": "experiments/EngineeringModel/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "1B81E4047769276616448FD3A751AAB95D06D8C1AFA76971105E94CB76A3DC36"
+    },
+    {
+      "Path": "experiments/EngineeringModel/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "E9235A1A54BAFD3CCEF9AEF8585CF524A7FB35D7D2BB6DE5EF773C10FC27069C"
+    },
+    {
+      "Path": "experiments/EngineeringModel/packages.lock.json",
+      "SHA256": "A4364D81A6DE2707D66FBCED18FBBC926C882AB96E1D1AEBBB17E871285B9D75"
+    },
+    {
+      "Path": "experiments/ReductionProbe/benchmark-results.json",
+      "SHA256": "B15441B6268A9A0E501C6ABCC35CD7CBC697837D39C5CC55BE52C45475207364"
+    },
+    {
+      "Path": "experiments/ReductionProbe/ComputeReducer.cs",
+      "SHA256": "562449BB0C7B8BCBFCA0F803C11FFB32929020A97D91F068A8517754ABEAF578"
+    },
+    {
+      "Path": "experiments/ReductionProbe/coverage-results.json",
+      "SHA256": "31C7B167B3AA4C6594BE584EF8B989BB738F638D4017647F561B55812A843B54"
+    },
+    {
+      "Path": "experiments/ReductionProbe/CpuReduction.cs",
+      "SHA256": "3B49CAB80CFD74AD9B8EBCB669E7B7ECB2BD8A8B3E95010BE52FB4E6458BF8DE"
+    },
+    {
+      "Path": "experiments/ReductionProbe/packages.lock.json",
+      "SHA256": "A00522C65D85E40BFFB215ADDC4DBC71811390F2E395C19F900018C49975EE05"
+    },
+    {
+      "Path": "experiments/ReductionProbe/Program.cs",
+      "SHA256": "6E358AE803C53CC758A6F120E2F2AFDC7751E5CA933710B6ECB1F320D2E80DB3"
+    },
+    {
+      "Path": "experiments/ReductionProbe/reduce.wgsl",
+      "SHA256": "116AEA629F4E8E347C13EDB62C633717ADCE4FD5404DF2E2FF375C83F753E77D"
+    },
+    {
+      "Path": "experiments/ReductionProbe/ReductionProbe.csproj",
+      "SHA256": "90F123CCE71DB19DA76149B0FB8A289778DEADD45ABB3DEBC867A29D045BDE72"
+    },
+    {
+      "Path": "experiments/ReductionProbe/stryker-config.json",
+      "SHA256": "562AF233955E7AD4D962EA945E43BD15FCF7396DB68322D63186ADF58DCC437D"
+    },
+    {
+      "Path": "experiments/ReductionProbe/verification-source-hashes.json",
+      "SHA256": "0813D549E1ABA1047E5498664DC98A98AF9A97B6A96B5A4D0CD07C09B0DBC5E5"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/app.manifest",
+      "SHA256": "C1D45FB043CF68035832E00CC4A38AD76145170A338EDA844F67F4DB7CD89252"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/AssemblyInfo.cs",
+      "SHA256": "1A3A4F376F6786E806795B66B1400B83A90275B0DB55BC26A62DF45941E89923"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/CompositionCapabilities.cs",
+      "SHA256": "596C9D5446487B1D8BCE2BE8EE700FFC828A31F477716B343DBD4327A53F777F"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/DawnSharedApi.cs",
+      "SHA256": "5B2338A7340F70BE1EBA74F92C46D28AD6D99CB35BD0407A2834D240D8847617"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/FrameMeasurements.cs",
+      "SHA256": "391816F96F2CBBE2340360FCE57CE892E66AAFB82E5868531E1D702F163CAD6C"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/GpuProbe.cs",
+      "SHA256": "30F65B69E9B9D6D3878746BC0A342A4829261417EDDDF224980229786B96A30D"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/IrregularWorkload.cs",
+      "SHA256": "DF3E7BE13B6252D68EAC575B5CDECB872E9683BB654B09AC08E8BC9DABD492A4"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "D106D91C51615A82645F20ED9D96EE0F62EB832D7692EB5CDD5857061DB03E7E"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "D930FD56FFACECF54CD9E6655460390D9DFC9C0F23E2873596FDA82B979189FF"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/NativeCompletion.cs",
+      "SHA256": "2D70021093C72F59EBD497F755E240A638709ECEA0BE12E08FDD7D61DCA8BAAF"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/NativeWindow.cs",
+      "SHA256": "F3FA49617B17609BAC3B7C1DF3EEB5EEBF136C4A019956A59D49BCA8DEF6BF55"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/packages.lock.json",
+      "SHA256": "241007036DC8ED11B066DB4BB1D5796F0D9FDD596385A7657168D42B0A67CBAE"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/ProbeApp.cs",
+      "SHA256": "196F5CE41A91397723D4245B3CB53CEEF440C4AE632322FF48615FC9EBFC03B9"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/ProbeInteraction.cs",
+      "SHA256": "7B2A1EE67DE46ED9756038AB3A5BE896CCA43E952884DDEC2E83A4DADA367CF2"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/Program.cs",
+      "SHA256": "C7A95222783FFE008018DA0282E77F6C69CAA1A08603AA6911874B91A4CA2C26"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/RawGpuProbe.cs",
+      "SHA256": "8F879EB06CA677D4A71B7EEB5AD1367D4A9C5F20593D0CC71008A3A7B2B06071"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/RawGpuValidationException.cs",
+      "SHA256": "5537D826081C1C23F20DD4C6D2CB24F843F16614A682B427A79530285075F282"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/SkiaWorkload.cs",
+      "SHA256": "5A4C2CC5641585063476B866C67A4800E58A6ADEAEAF35EBBF0D1A0DA175CB50"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/SurfaceProbe.csproj",
+      "SHA256": "ECC1555545BD1733A80E05BE25196DBB78C1912228DEA04B474EB6971F3F92A0"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/WaveformDemo.cs",
+      "SHA256": "BBAC7796469140DB717DB84B6A1D3CF34A62E1589BAD7C18685368516E4E26EE"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/WaveformGeometryPool.cs",
+      "SHA256": "32185604E503523E709A10C2D3CE74BC0657E317F312CE83D1CC211213F4C91C"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/WaveformScene.cs",
+      "SHA256": "9920B9365660F586D7733238BA1806B20B3905BF99E0C144AA281EB896AA1AFD"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/Workload.cs",
+      "SHA256": "9EAA92084B7FB4E0525C765EF9A6F6DE06CB6F63B065FA476F86D3641816B37C"
+    },
+    {
+      "Path": "experiments/SurfaceProbe/X11Window.cs",
+      "SHA256": "4097CA4EFE3F302DA85F0C452E3D6DBC7C05DDC655C34727185D1957E37FC869"
+    },
+    {
+      "Path": "experiments/TextProbe/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "58A62B150DF6BBF83E971523D36ABB11F37D4BF058F3324CBBD83DD49EC14DFE"
+    },
+    {
+      "Path": "experiments/TextProbe/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "3FB3A77C61E7874E5E51D77E6E4708A361034337988926CA3D259AAF9C2E0B05"
+    },
+    {
+      "Path": "experiments/TextProbe/packages.lock.json",
+      "SHA256": "26A4269206EEA1B5B6DED3F00C0D0DB0B90FA731B0871CC4EDA0B2E8CFB4C80A"
+    },
+    {
+      "Path": "experiments/TextProbe/Program.cs",
+      "SHA256": "5B49D569A3978FA76BBFF7D8A1B19186B64855F930DCA0DB88BF79914E56481C"
+    },
+    {
+      "Path": "experiments/TextProbe/RasterProof.cs",
+      "SHA256": "D82C32801B2711B2C4E8664A8E25E22536C7DBA13A3DD83E648EF1A1A7D5E609"
+    },
+    {
+      "Path": "experiments/TextProbe/TextInput.cs",
+      "SHA256": "4AFD03BEA6B2D89A9276652EF86D661D60DE6C1186815728A68939340A2A3826"
+    },
+    {
+      "Path": "experiments/TextProbe/TextProbe.csproj",
+      "SHA256": "07994F4FC047A6474C548DFA3FA79275EFBCC463D529BD2EE3893C79E41EFA47"
+    },
+    {
+      "Path": "global.json",
+      "SHA256": "2934469682534729B55021C7AAE29CE1CBA4563E62B37D99E544393928384018"
+    },
+    {
+      "Path": "m2-core-stryker-config.json",
+      "SHA256": "9A14F7CF2682BB305676804D7D51F8BF99B9B37C8623C02B70CE3BCB58805F76"
+    },
+    {
+      "Path": "m2-reference-stryker-config.json",
+      "SHA256": "BD859ACCD24DFE1B060CD3218BEF255C680E0F8287CFBEA1569FD92AA8B41207"
+    },
+    {
+      "Path": "m2-rendering-stryker-config.json",
+      "SHA256": "E169C155EE610F023D9A96CB89CF79A618B196620D51FA53A9C0CCE9EE269FC7"
+    },
+    {
+      "Path": "m3-automation-stryker-config.json",
+      "SHA256": "6BAD2DF459FF11DD94945BEA94B25D734419D5764C6210F5359682C595315C49"
+    },
+    {
+      "Path": "m3-glyph-quad-stryker-config.json",
+      "SHA256": "A8B1E57D7236AC7621F0A533D5B8C1E452C2311C8847F77F1D0FA2B046C316E7"
+    },
+    {
+      "Path": "m3-glyph-stryker-config.json",
+      "SHA256": "5CD6B1366A0F1721FD91B5B0C7892CDFEB04113713BDB917A82DB5A9543D2B3C"
+    },
+    {
+      "Path": "m3-interaction-stryker-config.json",
+      "SHA256": "625DD7F516AB12E743A43F77D579DA67B35A0BA2B527D2C439F6C402DE499099"
+    },
+    {
+      "Path": "m3-publication-stryker-config.json",
+      "SHA256": "3110B235B270FFE0E69A54FF4762CCEFEB304815D26F373CAF04627A4CE696FD"
+    },
+    {
+      "Path": "m3-snapshot-stryker-config.json",
+      "SHA256": "17B50AE17DE0529DD4622A02F03324C2A6B85EB2858BCF21E20288788A4E05F4"
+    },
+    {
+      "Path": "m3-text-stryker-config.json",
+      "SHA256": "CC2974EB7E9FBEEF095F18F4A3666EB2B79091650F8DA5A2583E3A5F606A8683"
+    },
+    {
+      "Path": "m4-automation-depth-stryker-config.json",
+      "SHA256": "7705B97FF10152E98D687D444848BDC0BD6A27FBC2CF4805BE485607F4CB7E65"
+    },
+    {
+      "Path": "m4-automation-stryker-config.json",
+      "SHA256": "C462648E7B2319071F6FFA3CE26B021CCBCCC1FCDA483D2FF4256E54AF9529C4"
+    },
+    {
+      "Path": "m4-data-boundary-stryker-config.json",
+      "SHA256": "BE78D8BB7BD9646233CD930B2E0B6174A373B2FB7AB0FF237CC7323BA88A62C5"
+    },
+    {
+      "Path": "m4-data-copy-stryker-config.json",
+      "SHA256": "9A3710FA79D31268D44365F0BE61D21F0B447DA73B0F54B637C85ABFF1A1083D"
+    },
+    {
+      "Path": "m4-data-hardening-stryker-config.json",
+      "SHA256": "00B294AA1094989172B8B9019763F02F3F4A59C74A48032AB05E7C3E887F189C"
+    },
+    {
+      "Path": "m4-data-stryker-config.json",
+      "SHA256": "14EC4068E3DF3BD4B13E269292F88A105A7F28F8E673AB58011C4D6B205CF904"
+    },
+    {
+      "Path": "m4-waveforms-nearest-stryker-config.json",
+      "SHA256": "8B3E4167193BB73292F2D072E9F5FE583FE6E31A5F7F8035A0556CEF59A94BDF"
+    },
+    {
+      "Path": "m4-waveforms-stryker-config.json",
+      "SHA256": "6BB9D7ED502DAE0F020D48DF07DEF0B96676A71C0E5E09BFC8915005E071C796"
+    },
+    {
+      "Path": "m5-controller-stryker-config.json",
+      "SHA256": "7914B6521237F10FADD8AA147C70CE3E4C930C38604FE7E27A9F59152124DF8C"
+    },
+    {
+      "Path": "m5-data-stryker-config.json",
+      "SHA256": "489DB330A93E79F9482EA92C23AFD2E5E9F209617A797A1ADD9C786CEBEC2BA0"
+    },
+    {
+      "Path": "samples/DigitalTimingViewer/app.manifest",
+      "SHA256": "F5506BEC2D0489BC52BF0A7BCE036D96053A299D6D2361DF9BBEEBD7DCFD8D54"
+    },
+    {
+      "Path": "samples/DigitalTimingViewer/DigitalTimingViewer.csproj",
+      "SHA256": "E834F599D1139F818FADF5A035F6D9DD859FFC6EBB0A706E6F3C8D8EF94C35C0"
+    },
+    {
+      "Path": "samples/DigitalTimingViewer/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "8D522D391A2D50CCB38EBC6403F9757B1FCCA70FA6B7E2BB60A0B5BE06E3984F"
+    },
+    {
+      "Path": "samples/DigitalTimingViewer/packages.lock.json",
+      "SHA256": "2918E5E2F59F9A8D2116C5895A4EBE6634CA3537409CB10132F694BC86B37096"
+    },
+    {
+      "Path": "samples/DigitalTimingViewer/Program.cs",
+      "SHA256": "0FE33757D150FD626D71ACE4460C85C8143353E9FF79E344321F941630609195"
+    },
+    {
+      "Path": "samples/InteractiveGallery/app.manifest",
+      "SHA256": "97BD75CF7A0FAB35C80E2C9F29B28F385C8FED62F43457F47F406BAA6501618D"
+    },
+    {
+      "Path": "samples/InteractiveGallery/InteractiveGallery.csproj",
+      "SHA256": "0CCC34008D8F846A6F07A27F7BEC2C91F94FF5C846CB056B45E81955CCE88318"
+    },
+    {
+      "Path": "samples/InteractiveGallery/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "45CB60405E94D07BD1C0CBD7717D466E4AE155B776BEBD131B62D9249757FAEA"
+    },
+    {
+      "Path": "samples/InteractiveGallery/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "6DFDF9777F31BBF274D5FFA8EB984F2C78CB639162766883DB62C64338EF80F4"
+    },
+    {
+      "Path": "samples/InteractiveGallery/packages.lock.json",
+      "SHA256": "A5FF2739C933F2EB29515E9590D6C3090D912269DD175E62B811AD7807F6C70C"
+    },
+    {
+      "Path": "samples/InteractiveGallery/Program.cs",
+      "SHA256": "9F552F33B672989213C4A65E9115ABCC140FA8E8461276CEC70CA98FA51185B9"
+    },
+    {
+      "Path": "samples/PrimitiveGallery/GalleryRunner.cs",
+      "SHA256": "B53D67A8543AA948D972C8585AB63D84B2FDAFDC35629C2F4B3BF8EDF212257E"
+    },
+    {
+      "Path": "samples/PrimitiveGallery/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "BB10C8C98C2E66E89A2848EB1A8CC820B7D3A90A7F1C26EA963BE3F7456BF60A"
+    },
+    {
+      "Path": "samples/PrimitiveGallery/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "197860CDE55F6A902C50D49607B27FEEEDD573B180D2B4557E31F667DCDF969E"
+    },
+    {
+      "Path": "samples/PrimitiveGallery/packages.lock.json",
+      "SHA256": "0731AE5339140967C27150204101290946330F466E8246BF1AB380C02A4E468E"
+    },
+    {
+      "Path": "samples/PrimitiveGallery/PrimitiveGallery.csproj",
+      "SHA256": "5890DB034755DC51C8046537559CB0A798DCA4DBD4022025EB2787D1FF83DF86"
+    },
+    {
+      "Path": "samples/PrimitiveGallery/Program.cs",
+      "SHA256": "7ED1274CD7282545B3C528EC4D7CA746709293276113910F183D7EE396129C65"
+    },
+    {
+      "Path": "samples/WaveformViewer/app.manifest",
+      "SHA256": "D2238F7D603C8EEDD079EC99B2DDC247E85D5F4501282F87768DB2E95DBC4FC1"
+    },
+    {
+      "Path": "samples/WaveformViewer/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "B7A63B9FBF2C2BA14C0CB7A321E6578642706CCB3EDDB891A7CA228822233947"
+    },
+    {
+      "Path": "samples/WaveformViewer/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "3216854ACEEE418A7BCA1ABED738D33F8704B840906CB3C0BE0B1F7500A46A74"
+    },
+    {
+      "Path": "samples/WaveformViewer/packages.lock.json",
+      "SHA256": "2C484912DEC2B5089AFCA1022358C1DC78DB152BAA49273704183A77B5AE9A26"
+    },
+    {
+      "Path": "samples/WaveformViewer/Program.cs",
+      "SHA256": "D676EF2FE41064C99E9DF5AFBC15F74DD513B3094D7C6B145D4E7AE6954DBA79"
+    },
+    {
+      "Path": "samples/WaveformViewer/WaveformViewer.csproj",
+      "SHA256": "E834F599D1139F818FADF5A035F6D9DD859FFC6EBB0A706E6F3C8D8EF94C35C0"
+    },
+    {
+      "Path": "src/ViewportForge.Automation/BoundedStreamTransport.cs",
+      "SHA256": "E49651AB9EA856F953EC51DF7426A873676A194AA995F0564ABD1BD516582EF6"
+    },
+    {
+      "Path": "src/ViewportForge.Automation/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "F53479D6AE7ED2EED21323393212417D475DD8EFF9014F9552FEB6CAA4022F91"
+    },
+    {
+      "Path": "src/ViewportForge.Automation/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "BE752EEBB2BB1999BEFF2272A18B60BC1BCDD72D05E6A81EAAF149F66D812365"
+    },
+    {
+      "Path": "src/ViewportForge.Automation/packages.lock.json",
+      "SHA256": "D31F6AAE5E0881667FD947DC66032516A886E9CA59E91840F2A7522198821905"
+    },
+    {
+      "Path": "src/ViewportForge.Automation/ViewportForge.Automation.csproj",
+      "SHA256": "1CC74F7E024993BE19436B592329F0BC54629129F28A2D4B1BE91F588EAACE2E"
+    },
+    {
+      "Path": "src/ViewportForge.Automation/ViewportMcpHost.cs",
+      "SHA256": "C39FDDDE44E45911FA4C2BBF2A1EF5E1BB287FF63715CC04BA78669784D4A92D"
+    },
+    {
+      "Path": "src/ViewportForge.Avalonia/Assets/Fonts/provenance.json",
+      "SHA256": "86096A04B0C732281FD4618D1E9E2EA91293ADF81463B0CDB01F7DB0E7F82D3D"
+    },
+    {
+      "Path": "src/ViewportForge.Avalonia/AvaloniaGlyphCache.cs",
+      "SHA256": "6973FDA9A77C3DE4C4EC15CA73E1C4BF9F660BEBCF54FC370F35C513B909CB64"
+    },
+    {
+      "Path": "src/ViewportForge.Avalonia/EngineeringViewport.cs",
+      "SHA256": "45BEAF5616C9929E9FCBEC83233C27126CECC309427E3869A34E072E0DA9A13A"
+    },
+    {
+      "Path": "src/ViewportForge.Avalonia/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "200FDEB3786322E9926A368EDEF03B9B921F3911765E51E69E612B63B6650C0D"
+    },
+    {
+      "Path": "src/ViewportForge.Avalonia/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "9E8AF84D6F2C1600F69062F7697188B470E2AC0AF533BFAFF3B7A3511E74E76E"
+    },
+    {
+      "Path": "src/ViewportForge.Avalonia/packages.lock.json",
+      "SHA256": "0347C7ACEDD233DD433956A9E18CA8BCAA19ED015B7C01066EDB3097441A0502"
+    },
+    {
+      "Path": "src/ViewportForge.Avalonia/SkiaTextFrame.cs",
+      "SHA256": "A636FA99D37DFEA6BCF4DCEC649FA0A33D91973AEAE473D0B0340461FE37DEF4"
+    },
+    {
+      "Path": "src/ViewportForge.Avalonia/ViewportForge.Avalonia.csproj",
+      "SHA256": "CD46B92315DD5C1D157B34FBA6ED0C0231CDDE789B28D4B7EAEF66E4D8BBE18C"
+    },
+    {
+      "Path": "src/ViewportForge.Avalonia/ViewportFramePool.cs",
+      "SHA256": "B735C3EC6CB863FD7633BD4706BAD6D9D1217F52F4BCD150B54293868F6B2DBD"
+    },
+    {
+      "Path": "src/ViewportForge.Avalonia/WebGpuViewportHost.cs",
+      "SHA256": "495190057A0DA317F965333A2DA190BB1D56179301C72F256E15E8F4AB0F38C9"
+    },
+    {
+      "Path": "src/ViewportForge.Core/Camera2D.cs",
+      "SHA256": "0EE37C29689B9FCEEB94117B4F726DF63478161EEA3EAF2969D2B35E2B5715EF"
+    },
+    {
+      "Path": "src/ViewportForge.Core/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "F1193E64BC6A8D6E8B63C58BEDB2F825EEE5C18D6AFD4EEED868D4B584F42706"
+    },
+    {
+      "Path": "src/ViewportForge.Core/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "13A85740EB63FC60E9011E2C6768DA3C858154B724004B44B37514D069072D1B"
+    },
+    {
+      "Path": "src/ViewportForge.Core/packages.lock.json",
+      "SHA256": "98540F8C8005E000CC83CFFB4598281F61900A13426B470F1D1114C62B54A63D"
+    },
+    {
+      "Path": "src/ViewportForge.Core/Primitive.cs",
+      "SHA256": "8C64B9CFCE0FDD6BA6558835616BDDF9261502B51695C6AD030B28D78AC2E1BD"
+    },
+    {
+      "Path": "src/ViewportForge.Core/ViewportForge.Core.csproj",
+      "SHA256": "95C4FC690A8BEC0AA607531A16E793D05957550013DBE8CE0F95842FC0AA45CD"
+    },
+    {
+      "Path": "src/ViewportForge.Data/AnalogEnvelopeIndex.cs",
+      "SHA256": "DAC5FDD0187C7680808FADAB48B952C3A2906BF240EF42560719E4E93207E945"
+    },
+    {
+      "Path": "src/ViewportForge.Data/AnalogReduction.cs",
+      "SHA256": "FC75F07ED23AF9496F9A083797F98D6CB1261A59EF422A0D4B02E0FB82DEB695"
+    },
+    {
+      "Path": "src/ViewportForge.Data/AnalogStream.cs",
+      "SHA256": "B092A4617C2CF5836488D4D000F73B0A9D7400A2B06D5A4BF8005B369AD302FC"
+    },
+    {
+      "Path": "src/ViewportForge.Data/AssemblyInfo.cs",
+      "SHA256": "BF9754A062624B03635C0C5474A5C503BB7378D67111F0E569E36F31C821F7A0"
+    },
+    {
+      "Path": "src/ViewportForge.Data/Contracts.cs",
+      "SHA256": "AEDBCA65D556501914A342AA7EB4FED5300FDD9D07EF137E4A64B8836F2F03FA"
+    },
+    {
+      "Path": "src/ViewportForge.Data/DigitalEnvelopeIndex.cs",
+      "SHA256": "AA0F996F968B3CA7C40E4D15DB47795BC46AD6081AC62D6AD871CA09152389B7"
+    },
+    {
+      "Path": "src/ViewportForge.Data/DigitalMappedSource.cs",
+      "SHA256": "ADAE84F48EE6B8247207871EF07A95FE43A646560E560D3EBAB18DA4A0B8A5E5"
+    },
+    {
+      "Path": "src/ViewportForge.Data/DigitalSources.cs",
+      "SHA256": "4F0DFB45614D5F3DD8CA5B2849ED9E6BA96AA58A5044E00935D26176E5AC432A"
+    },
+    {
+      "Path": "src/ViewportForge.Data/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "F1193E64BC6A8D6E8B63C58BEDB2F825EEE5C18D6AFD4EEED868D4B584F42706"
+    },
+    {
+      "Path": "src/ViewportForge.Data/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "13A85740EB63FC60E9011E2C6768DA3C858154B724004B44B37514D069072D1B"
+    },
+    {
+      "Path": "src/ViewportForge.Data/packages.lock.json",
+      "SHA256": "98540F8C8005E000CC83CFFB4598281F61900A13426B470F1D1114C62B54A63D"
+    },
+    {
+      "Path": "src/ViewportForge.Data/Sources.cs",
+      "SHA256": "613AE308C7755BC19222E54097BBD33F051D33F927D1C96EDD2819A9D8D723B0"
+    },
+    {
+      "Path": "src/ViewportForge.Data/StreamingSnapshot.cs",
+      "SHA256": "5846DB3B3D35AB9889E4DCB984238BF0597C5CD8CA54B361A2BC8464E6D39DA9"
+    },
+    {
+      "Path": "src/ViewportForge.Data/ViewportForge.Data.csproj",
+      "SHA256": "C373C715170BBA9A71E99D984C717F9E6ECC42E94FDB7D041968F796915D708C"
+    },
+    {
+      "Path": "src/ViewportForge.Interaction/IViewportFrameSource.cs",
+      "SHA256": "96A941611B13B14080257B2DC6767C1DCDAF0F404D690ED8E0CFB92A2664FD85"
+    },
+    {
+      "Path": "src/ViewportForge.Interaction/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "292E86F731EE067ECFDC9844F5F640E2E1C7F9EB52B39B6C6F99B3A8DDCA60AB"
+    },
+    {
+      "Path": "src/ViewportForge.Interaction/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "DDB55D8E27874570A39E66975F872A5AA19813D4C65E948C7C05F6DF502515F0"
+    },
+    {
+      "Path": "src/ViewportForge.Interaction/packages.lock.json",
+      "SHA256": "3CA70A2EE4F48A7A98C461A5CDFE0BF9F995DD614F19735518DD9421D9713101"
+    },
+    {
+      "Path": "src/ViewportForge.Interaction/ViewportCommandJson.cs",
+      "SHA256": "48C95CEF93220C9D794A58C5E8FDC6FEDB76C07325B41400BAE6463F77901BD6"
+    },
+    {
+      "Path": "src/ViewportForge.Interaction/ViewportController.cs",
+      "SHA256": "C8CC3D15A98289529E0896FF17F54A92F6538FBB027774179D98DEEFB21863D6"
+    },
+    {
+      "Path": "src/ViewportForge.Interaction/ViewportForge.Interaction.csproj",
+      "SHA256": "040C95E1B7C52950B6B272A6D6B627FBDBB42FFA6078B367E7CB0FCDD2315BCD"
+    },
+    {
+      "Path": "src/ViewportForge.Reference/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "0B3D882FD983574C482C8704297AF3F860AFA8F71352D4A79EAF545DF23A4918"
+    },
+    {
+      "Path": "src/ViewportForge.Reference/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "AECB987D787A5200CED5D671AAA8EB5A7FEA57A4738EB4F699C89F67792650D8"
+    },
+    {
+      "Path": "src/ViewportForge.Reference/packages.lock.json",
+      "SHA256": "334389A7DB4487F9F446803D7FBEEC27600A5371ECA1C20983B618B8224C8E2F"
+    },
+    {
+      "Path": "src/ViewportForge.Reference/ReferenceBackend.cs",
+      "SHA256": "0CBAE4AEBC5D2637731E0293101A0D18353904774C4567373E75014E05EA93DA"
+    },
+    {
+      "Path": "src/ViewportForge.Reference/ViewportForge.Reference.csproj",
+      "SHA256": "EFDAE69FC77FA6B965C011636D1BA8EDB2FEE475068C07202AF66FFB723A3C0F"
+    },
+    {
+      "Path": "src/ViewportForge.Rendering/Contracts.cs",
+      "SHA256": "E93F4ABD1CA76DAF213E985029E7E0DDA065B364692D9B218CBDAFC2C8FCDA1F"
+    },
+    {
+      "Path": "src/ViewportForge.Rendering/DrawRange.cs",
+      "SHA256": "699D2AC8EFE9069FA76EE9A867A723E9E4AC6225E8C1E846A041957AE0B52D08"
+    },
+    {
+      "Path": "src/ViewportForge.Rendering/FrameScheduler.cs",
+      "SHA256": "696ABD68B9B50F699391B06988F5628EFB99512CB94AC8156A6DC520BA75623E"
+    },
+    {
+      "Path": "src/ViewportForge.Rendering/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "60A57CA3B099DB6855609B363E89A560A1ADCB1D6C430FB38C0DF6456E37634B"
+    },
+    {
+      "Path": "src/ViewportForge.Rendering/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "6112B1B025A0CA70BC4FEE4922B04F67D8C9205491D26722CEC2E3675CF7B4A5"
+    },
+    {
+      "Path": "src/ViewportForge.Rendering/packages.lock.json",
+      "SHA256": "8742F460E36D767F50F21DCEE12C688D620F134919D09EA8788334C0286CCCDC"
+    },
+    {
+      "Path": "src/ViewportForge.Rendering/ViewportForge.Rendering.csproj",
+      "SHA256": "69648C5342B519D5ED56E46E55C345186F83304A1210B84585AE2DDD3ABE48B8"
+    },
+    {
+      "Path": "src/ViewportForge.Skia/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "3204167D9B2C6127706C55CD8013C8B657D982921460E890EBB026B57513BE82"
+    },
+    {
+      "Path": "src/ViewportForge.Skia/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "1DBEA0BFBAEFFEA986D606D1C4059D92AE6D10B98ABC67ED4FB58EE1270FAF89"
+    },
+    {
+      "Path": "src/ViewportForge.Skia/packages.lock.json",
+      "SHA256": "92E6771B9E771308F913AA5C31219B07D7B519CAEEDB4147568FB1883141954F"
+    },
+    {
+      "Path": "src/ViewportForge.Skia/SkiaBackend.cs",
+      "SHA256": "6CDE346D8955AD616289BDAE6702AC951B0BC0EE120BFD3AE9AB598F081E6A9F"
+    },
+    {
+      "Path": "src/ViewportForge.Skia/SkiaCanvasPainter.cs",
+      "SHA256": "1B27042A75DABFEF0DD261DB7E276D2513C27D6310F2E5AA374864263EC937A4"
+    },
+    {
+      "Path": "src/ViewportForge.Skia/ViewportForge.Skia.csproj",
+      "SHA256": "8A4C3A5B39F464906F4B10299703864E055F5465A8635F0D0F3DCE480430C056"
+    },
+    {
+      "Path": "src/ViewportForge.Text/GlyphAtlas.cs",
+      "SHA256": "D3CE417FDC8C3620E4DFF4487D4B767EF7D1BE27253A00B3D2ECA1F2B08D8B34"
+    },
+    {
+      "Path": "src/ViewportForge.Text/GlyphAtlasSnapshot.cs",
+      "SHA256": "9DB1E7567F1C8333EC4B16CA757323D975E5EEA8437E0C8FB7707E091F84DC08"
+    },
+    {
+      "Path": "src/ViewportForge.Text/GlyphQuad.cs",
+      "SHA256": "54602DADB87EA3B77B1CAAA8A77F4D0F3B7D44690C7782108017799C1978B7EE"
+    },
+    {
+      "Path": "src/ViewportForge.Text/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "7EE59FFF4AAAC85176E0B22D4BD250E3E3C5ED302C2BE8C3DD4552C2539918D5"
+    },
+    {
+      "Path": "src/ViewportForge.Text/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "8E32A68BE4D188A86F807C74038B4D17E31A8FF5A9942944AA272F70EB6AFF4D"
+    },
+    {
+      "Path": "src/ViewportForge.Text/packages.lock.json",
+      "SHA256": "FAB6C0A0ECE05697459B0A47025EF529DB16B3C087ECEB1973CE6D5186FE7ADB"
+    },
+    {
+      "Path": "src/ViewportForge.Text/ViewportForge.Text.csproj",
+      "SHA256": "542B2A914A17BB0E63579729E55E432523941E6A2B204AFAAFCB241A1369ADE4"
+    },
+    {
+      "Path": "src/ViewportForge.Waveforms/DigitalCommandJson.cs",
+      "SHA256": "EC44ABA257956DAFBB6644285536A4B87313B995E496575D3728F1FFB7FDCFCE"
+    },
+    {
+      "Path": "src/ViewportForge.Waveforms/DigitalWaveformController.cs",
+      "SHA256": "31C84815532A5CDC4889CD30E4238D1CBB7DC13AC9385344D300E5275E6D95DA"
+    },
+    {
+      "Path": "src/ViewportForge.Waveforms/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "A6A4C4B9001B2ABE93D3CE1FD5862FC5E79BB3BC55B778EB360DAA9D0BFDBAD7"
+    },
+    {
+      "Path": "src/ViewportForge.Waveforms/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "07926439A03A0875EA761DB6694E6CFA183BF3C1B1903CFD43CFF61C44D0B563"
+    },
+    {
+      "Path": "src/ViewportForge.Waveforms/packages.lock.json",
+      "SHA256": "D4769770483AD77F33B3F79CD32B6BD9D3C5666CD860774F87372EB0670C71BB"
+    },
+    {
+      "Path": "src/ViewportForge.Waveforms/ViewportForge.Waveforms.csproj",
+      "SHA256": "17A0339F73E61228346EE8435990E895C5CDADF205387ADC9B145D0159C2220D"
+    },
+    {
+      "Path": "src/ViewportForge.Waveforms/WaveformCommandJson.cs",
+      "SHA256": "5D1D6F4060DA7F1525D4DD0D7929D93C280F6517D32214DD1BBC899D28B8DD23"
+    },
+    {
+      "Path": "src/ViewportForge.Waveforms/WaveformController.cs",
+      "SHA256": "6151F95384384E02874C20A8E02EE614C9C88C2C9488C9603BE45252B360C12E"
+    },
+    {
+      "Path": "src/ViewportForge.WebGPU/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "A4C07F03646D14CEAC879DD0C3DD8A4BC7401841DEF82C9F2F67491A33442A6D"
+    },
+    {
+      "Path": "src/ViewportForge.WebGPU/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "B9CFB9AF3952219241B7540838CC714E8DDFEBDFCD1777CD5ED10503006B8201"
+    },
+    {
+      "Path": "src/ViewportForge.WebGPU/NativeCompletion.cs",
+      "SHA256": "8DBAB3B545929F4C48FD8A5B0DB9E2E3C6241C9BE47FA98BCE04407485FC7047"
+    },
+    {
+      "Path": "src/ViewportForge.WebGPU/packages.lock.json",
+      "SHA256": "D01ED1FB997EE6B02E14558DB2E959883A33D2EFA1D7AB30F4D55BD38664ED88"
+    },
+    {
+      "Path": "src/ViewportForge.WebGPU/ViewportForge.WebGPU.csproj",
+      "SHA256": "C476213DF08BFA1967B72584C669EE7CDCD5BE596FB83E2FC44E751B95866A91"
+    },
+    {
+      "Path": "src/ViewportForge.WebGPU/WebGpuBackend.cs",
+      "SHA256": "7EAF7B823B4FB1DAF6641AF3EE9C68206DBAD88FD503FD68FBB85B603BB069C3"
+    },
+    {
+      "Path": "src/ViewportForge.WebGPU/WebGpuBackend.Glyphs.cs",
+      "SHA256": "CA020A7A6E2C8D4E2B0E132E9EEA0D75427299CF713E55FDDDF2A9C25CCFA76C"
+    },
+    {
+      "Path": "src/ViewportForge.WebGPU/WebGpuBackend.Surface.cs",
+      "SHA256": "716416B6E21338F2F12A7546F64B037F42B479FA4C7CA7B3F3DC39E02A751E2C"
+    },
+    {
+      "Path": "stryker-config.json",
+      "SHA256": "98B4D7BBD4CCBA1483ADF687C67098D5F9C92CA9150DC2860CD1DF20A7F0D582"
+    },
+    {
+      "Path": "tests/ViewportForge.AutomationTests/CustomToolsTests.cs",
+      "SHA256": "1F1E687D43830AA761D19B7D3A35A85FDD0D0DB18EBB62079AACBDA824C823B0"
+    },
+    {
+      "Path": "tests/ViewportForge.AutomationTests/FramingPropertyTests.cs",
+      "SHA256": "38EFDA8A042C2FAF621CF8CE4813FE2A5F26457536B824C1A7831986A80A2E1F"
+    },
+    {
+      "Path": "tests/ViewportForge.AutomationTests/HostTests.cs",
+      "SHA256": "BF366D9C93C61552B3A698D63DA2500560276613A114A2F87B0F5AB912CB89D5"
+    },
+    {
+      "Path": "tests/ViewportForge.AutomationTests/LargeStateTests.cs",
+      "SHA256": "EC7C57D7465F6B2A47B3AFD3E439E0C29DE56596748F2597252336EEB2018F55"
+    },
+    {
+      "Path": "tests/ViewportForge.AutomationTests/packages.lock.json",
+      "SHA256": "DD1E5350CB9F165A88C8B382B2E30E9604EEA31B61738704385CC23B7426518B"
+    },
+    {
+      "Path": "tests/ViewportForge.AutomationTests/ViewportForge.AutomationTests.csproj",
+      "SHA256": "183B60DC63FE469BC73445587AF8D5B6525DB23AECB1EE9E79D7991C965E6E9E"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/BoundaryContractTests.cs",
+      "SHA256": "D88BB4FB1A372ABA29AD5A259A5794D5647E90CADFC1694950396DABBCA5726C"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/DigitalIndependentTests.cs",
+      "SHA256": "A1FB797EB672DEF9F6FDF749DBF7E7222F1C3314B990FD23D1A7AB80B6349B19"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/DigitalMappedBoundaryTests.cs",
+      "SHA256": "E8F368EC83C250819FED6E2A9756326C415A82FFB981F746ECB1D527F4FD9606"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/DigitalMappedTests.cs",
+      "SHA256": "9FF2F5CC24E1CBB3D7F6FA37FA973FAFD192663A9DD173CD6C816E0E9BB94CDE"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/DigitalMutationTests.cs",
+      "SHA256": "7827AD0F1DE614D2A12D0C591C014354D32CAFDBCB522F38714922807FC8B186"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/DigitalPropertyTests.cs",
+      "SHA256": "0047071813B2906BA6C8D7F6826BCEFA905FA2ABE88962E3362A4748014771EC"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/DigitalTests.cs",
+      "SHA256": "0F0592BC652009D1544018FEF077BD90F18387F97288A6C6075EBED981E3019D"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/FinalContractTests.cs",
+      "SHA256": "BD12D4340D9386537ACD6B651EEFB3F2986D56D3C996365BA4B29EFEAC641B56"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/packages.lock.json",
+      "SHA256": "F8ACEC43874BA9B078E6633761A02BD57F83BC545465E7838600591A93E3671E"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/ReductionTests.cs",
+      "SHA256": "25B16D5FE01E74CDD211BCBF5D386C8D2BBE3D02B31AE8931BCC3DB9837601A8"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/RetainedBlockBudgetTests.cs",
+      "SHA256": "0CAC0F3958AFBCEA7882B0CDF2D3C6277F099DEF998F84F85F6E72B033B8FADF"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/RobustnessTests.cs",
+      "SHA256": "AAB64E2F3AAA4A7327E1D45975F5B3A346CA1B272AE94DB339B4297B3EA876CB"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/SnapshotBoundaryTests.cs",
+      "SHA256": "94CC221D27B698F8BE623C0FC11133D09745CFA623BC8598DDB650E9F37BBD00"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/SourceTests.cs",
+      "SHA256": "794F3C9827A272D3243B71264A725401E0DBBF5F1A7FFB328DDB58F6999AF5DB"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/StreamingTests.cs",
+      "SHA256": "F48D3018BD6D3EB10710E8CA3606034299319ECDF2D89B648144D527EF9566A9"
+    },
+    {
+      "Path": "tests/ViewportForge.DataTests/ViewportForge.DataTests.csproj",
+      "SHA256": "34EA8DA1C9F82EAE0DDF3F95F19CFF34E8B02FB038E4C251FE120C0018FBB2E6"
+    },
+    {
+      "Path": "tests/ViewportForge.EngineeringTests/ModelTests.cs",
+      "SHA256": "2DC78512C6DEAD3C8449E29BAB69831883894806EE0997BAC4460218EC862D03"
+    },
+    {
+      "Path": "tests/ViewportForge.EngineeringTests/packages.lock.json",
+      "SHA256": "4A9503C8139BF4DDBD10A792CF588FC27D3E714FBC69F24A8C2365505CF3A8D1"
+    },
+    {
+      "Path": "tests/ViewportForge.EngineeringTests/ViewportForge.EngineeringTests.csproj",
+      "SHA256": "06A4B366260AB8E183AD1BF64401E16E7EF455841B4575838DEEC716DCEB815D"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/CompositionCapabilitiesTests.cs",
+      "SHA256": "8EAD83BC90C840916EDB921027C8D5AC1606C5F3CC00E7A1BFCAA31833F36015"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/DawnAbiTests.cs",
+      "SHA256": "62C639F5F0857C88260B07F477D69E1E75DC1F4F1D782730A64F585041C6BAB6"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/FrameMeasurementsTests.cs",
+      "SHA256": "008D6277663CFF346F86848F7A5E9C8A34459E38604A8F3B178B33F74C7E218B"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/IrregularWorkloadTests.cs",
+      "SHA256": "B148593AB1EAEE065612C586341D8A2F5B0147DC678D42A430C209710F3EE188"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/NativeCompletionTests.cs",
+      "SHA256": "66BC410577E8E5D065DE16275D4B0343C39E0E3C52231FD02100B63DD72EBAE4"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/NativeGpuTests.cs",
+      "SHA256": "3A7D8C30C6B0B5D33547DADAD9C7089A2C68A5480E4CC044F43CC6EF971245B5"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/NativeWindowTests.cs",
+      "SHA256": "D6A73205A9B079E78AF8556A63F39D061597FE274D10572C277AB0B9F88FC3C0"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/packages.lock.json",
+      "SHA256": "36E3F7B96573E2F5BC21615985E113EE19F09DEADBEF7288B73B755A667A0264"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/ProbeInteractionTests.cs",
+      "SHA256": "9138A763F960D547D4ACD679EEC34F691AC895390418314672CB5301457E97A6"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/RasterTests.cs",
+      "SHA256": "9EC97F85028FC216F5F98CA90F9CE6EE1BA1B70611570148E75750172E2708E6"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/ViewportForge.ExperimentTests.csproj",
+      "SHA256": "B8F554C6B8B664CE07E2425E86122FB94D75DD23A9C0BACB1A2FF1625BABB608"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/WaveformPreparationTests.cs",
+      "SHA256": "3368CDB69310BDEE6477ED800AEFF386FA6AC58A341FB26188643FB215A2F396"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/WaveformSceneTests.cs",
+      "SHA256": "3F2D6A9D810C054067A20831CF929BA6AC698F70CD78B598C5D3E3A6B53F08F4"
+    },
+    {
+      "Path": "tests/ViewportForge.ExperimentTests/WorkloadTests.cs",
+      "SHA256": "504D14CB4E407048CEBBEFE0AFF0A6B69AA47A7837B7626690E153391E2DBFD7"
+    },
+    {
+      "Path": "tests/ViewportForge.GlyphTests/GlyphAtlasTests.cs",
+      "SHA256": "CDD1BFE8F71B8BBEA2AF20A0AC129373C8DC5020CF86EA3C2884815DC8AFF3B2"
+    },
+    {
+      "Path": "tests/ViewportForge.GlyphTests/packages.lock.json",
+      "SHA256": "144D1B41873AFDA7B6D2B98B32C7E660787E8F7F7C35C376D8B43A8766FC698D"
+    },
+    {
+      "Path": "tests/ViewportForge.GlyphTests/SnapshotTests.cs",
+      "SHA256": "4C9BC47FA762CFB30B6551621349817554E5B0AE7FF5E247D8D0F4EC4D8ECB87"
+    },
+    {
+      "Path": "tests/ViewportForge.GlyphTests/ViewportForge.GlyphTests.csproj",
+      "SHA256": "E75C8F50705C2C29E619DDEB0175211E7706DCEA6FD0F0A083D1D0A697D482B5"
+    },
+    {
+      "Path": "tests/ViewportForge.InteractionTests/CommandAdapterTests.cs",
+      "SHA256": "5571C74011BDED85EBED9D7990FAAA8DADC6D840FD25FF41E92D2AA95E78F65E"
+    },
+    {
+      "Path": "tests/ViewportForge.InteractionTests/CompletionInteractionTests.cs",
+      "SHA256": "426D1F4E871939A0E3DEF5D692501EBE3D81E02A6C902D921DF58D1055101861"
+    },
+    {
+      "Path": "tests/ViewportForge.InteractionTests/ControllerTests.cs",
+      "SHA256": "37A71CD56820D0B9342F1C053553132E80EE0D34113C057DC971A16F72CFD7F0"
+    },
+    {
+      "Path": "tests/ViewportForge.InteractionTests/FrameSourceTests.cs",
+      "SHA256": "E52B36A3990926D2BF00074B96A6B662EA2233A2441F92E994CC688A62EE1689"
+    },
+    {
+      "Path": "tests/ViewportForge.InteractionTests/FrameTests.cs",
+      "SHA256": "A327BEDBA1566A859B132DBA66E74A11412E64D25A3ABC2F9D53C5F128C201A3"
+    },
+    {
+      "Path": "tests/ViewportForge.InteractionTests/FullSelectionFrameTests.cs",
+      "SHA256": "F6D62AD370040B2979544365469C9CE8220D36C3E622A4A2041A198C335D00E5"
+    },
+    {
+      "Path": "tests/ViewportForge.InteractionTests/GeometryOracleTests.cs",
+      "SHA256": "E605021836B2BD47FD7E14B42E437FDE55400E4CE1AC8EA289973B49E13AB8F9"
+    },
+    {
+      "Path": "tests/ViewportForge.InteractionTests/packages.lock.json",
+      "SHA256": "238A8BDED7E2247EE6CD133EAD25261E7DA79E72AF8BF6F982B9F56BE7C1D71B"
+    },
+    {
+      "Path": "tests/ViewportForge.InteractionTests/PropertyTests.cs",
+      "SHA256": "94362BD28CA889B97D59ADC2D3BFD2A90F907ED64229C7F9B69DC8D7D15CCE1E"
+    },
+    {
+      "Path": "tests/ViewportForge.InteractionTests/ViewportForge.InteractionTests.csproj",
+      "SHA256": "B26C99E4D9E333B221A1848E98D6FD890E6D2C01818580888F4A5D1D696B01BD"
+    },
+    {
+      "Path": "tests/ViewportForge.ReductionTests/packages.lock.json",
+      "SHA256": "D0785DA8F96CB0455120EF94FADBCF063F31287543FEECE27E416366CE815144"
+    },
+    {
+      "Path": "tests/ViewportForge.ReductionTests/ReductionTests.cs",
+      "SHA256": "6C4E6CA09D4D6B23C5D14ABC99AEDD9B4473E95E685E5472A9DC5263F7BF6988"
+    },
+    {
+      "Path": "tests/ViewportForge.ReductionTests/ViewportForge.ReductionTests.csproj",
+      "SHA256": "EE147494237414DBD3CDABCD6341AA12608175E46CF48A159FC2E8DE1D7AA8F8"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/AnalyticalCoverageTests.cs",
+      "SHA256": "B18AC26832A80D6CC121E9B1C3A7AC4D244C4BB5FE855FDBA83DB2B5FFB29D4B"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/ArchitectureTests.cs",
+      "SHA256": "FE3AD227F19AA74E5D8E8F85F1025D0DB3E28FE58B866C379D33FDB057BFD441"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/CameraContractTests.cs",
+      "SHA256": "DB686DBAFE6B0688832454F90725C8DDB57FCC9A90156A2D8BBBB1CDEC469436"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/CoreTests.cs",
+      "SHA256": "1747B373C44070A996172457FF288E39A5238346AA23037B29917C53A4A63BF4"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/FrameSchedulerTests.cs",
+      "SHA256": "BFECE2C8D2B7EA7B890C214F362909DA26D1EE7685A0EFE8953EFAC8064E74F5"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/GalleryTests.cs",
+      "SHA256": "D435EAA7517AAFE4A90A80B913BC53012F76D0EE4053B52477C45E9D764EA0B7"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/GlyphGpuTests.cs",
+      "SHA256": "ED72BF92DD40B7386BD6C4243019DC0125E255E7CF936B347EB9A1DB5B6863D7"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/packages.lock.json",
+      "SHA256": "1AF9277F405728DFEB9106C86883A23BAE2373B679A1DC5F251BB2E9785FB61A"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/ReferenceTests.cs",
+      "SHA256": "15C3AD0B2756999B7D9BFFEC6A03F3D4D91AD76F01510E72CA2BF656E3FD4AC0"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/ReviewRegressionTests.cs",
+      "SHA256": "9217EFB0B6942E4275057C1590207F00A28B43532BBBB265F17EF6F2F7FB5477"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/SkiaTests.cs",
+      "SHA256": "C4CFE4116408D5E405E1E665C93413DE589ADF4159FE549A233286B441107E0B"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/SurfacePresentationTests.cs",
+      "SHA256": "33A503B26C316B2F409E4247020F63890B946807171611EEFAD8F8E4BCDEEF5C"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/ValidationTests.cs",
+      "SHA256": "EA303632D679ACD1A30C972E304412064C8AD8E910C0B6DE188552D3DC683BC6"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/ViewportForge.RenderingTests.csproj",
+      "SHA256": "0E3C41647436AA7456E746F42E50BE98C7B7CC5B3367DEC3F2F8C3C2D11A4A76"
+    },
+    {
+      "Path": "tests/ViewportForge.RenderingTests/WebGpuTests.cs",
+      "SHA256": "0BD10CED805E8E73704C3ACE4391978DDB1FC5563D6F346EE690825D95681EB4"
+    },
+    {
+      "Path": "tests/ViewportForge.TextPerformanceTests/Contracts.cs",
+      "SHA256": "5B510DC30CBF72C0525EDFBC8C311D1D962174390FCC8FA9B5B021DB4B92CB5F"
+    },
+    {
+      "Path": "tests/ViewportForge.TextPerformanceTests/packages.lock.json",
+      "SHA256": "B051D631DFED84953902AFE529D3BE180767C996BBE36A74B41956DB59FA6D06"
+    },
+    {
+      "Path": "tests/ViewportForge.TextPerformanceTests/ViewportForge.TextPerformanceTests.csproj",
+      "SHA256": "FCB0EC638D29915D3F9AFBFD0EF6F65283CE992844B36E4560E0A9D42A7ED3FB"
+    },
+    {
+      "Path": "tests/ViewportForge.TextTests/GlyphAdapterTests.cs",
+      "SHA256": "48A4E7A29F18637CB1C95E3DB26EA813346806F62460CF5A56C42EB0D704531E"
+    },
+    {
+      "Path": "tests/ViewportForge.TextTests/MultiLabelTests.cs",
+      "SHA256": "ACD6F91B9A97F2AEF4629550C903517A4F7DFD55EB03BCDA9FFE605370660E42"
+    },
+    {
+      "Path": "tests/ViewportForge.TextTests/packages.lock.json",
+      "SHA256": "6ED157EA74E787409080519FFBC5BDE626C6BDC31BF2443F1F9B6895886F843C"
+    },
+    {
+      "Path": "tests/ViewportForge.TextTests/TextProbeTests.cs",
+      "SHA256": "9682040F6E345E6C48B50B7C0A51DCE04F2C8D4994A2B6A4AAE853924FE0B038"
+    },
+    {
+      "Path": "tests/ViewportForge.TextTests/ViewportForge.TextTests.csproj",
+      "SHA256": "82960D2D97D1FA625C48D89FE7CCE6B9C810AA1EEEC2A34E8A927011C9C643F0"
+    },
+    {
+      "Path": "tests/ViewportForge.WaveformTests/ControllerTests.cs",
+      "SHA256": "92DB49B4E3B6FCC153F42E510FDC1D61D12AD550253FF22942901A74424E99F0"
+    },
+    {
+      "Path": "tests/ViewportForge.WaveformTests/DigitalBoundaryTests.cs",
+      "SHA256": "DAC2606AC5E7ECA64ED45AB7B64BACC14A3A97C6E03B763C5DE10E6F60064124"
+    },
+    {
+      "Path": "tests/ViewportForge.WaveformTests/DigitalControllerTests.cs",
+      "SHA256": "F7FC4E84A85CE9EC064B4B8C00AB3AD370DC8F43DFCD0DD9A09D47DA34F4C454"
+    },
+    {
+      "Path": "tests/ViewportForge.WaveformTests/DigitalIndependentTests.cs",
+      "SHA256": "52BF4FCD092BA203194DD9175E7BBBCD853BC19B310EC2A13F7EF70CFDD42857"
+    },
+    {
+      "Path": "tests/ViewportForge.WaveformTests/packages.lock.json",
+      "SHA256": "97DABBF83D74BEB5B0E77848E6AEFAFE68A4B9A7A1F28DAF67F26B5932AAFB1C"
+    },
+    {
+      "Path": "tests/ViewportForge.WaveformTests/PropertyTests.cs",
+      "SHA256": "96DD06AD1145D4651AFB7E1010EC89A00126A4F310B3F8B45D97B2CBBCD1A882"
+    },
+    {
+      "Path": "tests/ViewportForge.WaveformTests/ViewportForge.WaveformTests.csproj",
+      "SHA256": "C8BBF4DAEDE21DDBB0EA9E82AEB3C7D4BF192BAD3F459E01F9DB9CB58E117EFE"
+    },
+    {
+      "Path": "tests/ViewportForge.WaveformTests/WaveformCommandJsonTests.cs",
+      "SHA256": "6D8A6D669049BA3C77DD893241ACA0BA8D36010E962B27D90A9F2631152D7E3A"
+    },
+    {
+      "Path": "text-performance-stryker-config.json",
+      "SHA256": "315776C7C3BF738F0C062F090584FBE98BBD5778B89CF923320D76B65C616CAC"
+    },
+    {
+      "Path": "tools/AnalogDataProbe/AnalogDataProbe.csproj",
+      "SHA256": "530FA32606EDAD61B0B0D2381D90F3CEB4005FBC049AF7A38645103492BC6A20"
+    },
+    {
+      "Path": "tools/AnalogDataProbe/locks/packages.linux-x64.aot.lock.json",
+      "SHA256": "C73E7D87C6B1AA244A40CA6934BACB100D2762CA7A1E15897041195B1A6FABD7"
+    },
+    {
+      "Path": "tools/AnalogDataProbe/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "F2CE03473D77C0747DD304E3522032B831F583FFC6C3BF1663DD5C316CCFB17F"
+    },
+    {
+      "Path": "tools/AnalogDataProbe/packages.lock.json",
+      "SHA256": "4E807ECBFE0E63D19CA100821E165D05297D44EB6969CC2488A0B357900570F5"
+    },
+    {
+      "Path": "tools/AnalogDataProbe/Program.cs",
+      "SHA256": "72C7790639E4C617B8FC3204662A48CE2D9D5A49A972D04AF17F02EBE3F48E47"
+    },
+    {
+      "Path": "tools/DigitalDataProbe/DigitalDataProbe.csproj",
+      "SHA256": "530FA32606EDAD61B0B0D2381D90F3CEB4005FBC049AF7A38645103492BC6A20"
+    },
+    {
+      "Path": "tools/DigitalDataProbe/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "F2CE03473D77C0747DD304E3522032B831F583FFC6C3BF1663DD5C316CCFB17F"
+    },
+    {
+      "Path": "tools/DigitalDataProbe/packages.lock.json",
+      "SHA256": "4E807ECBFE0E63D19CA100821E165D05297D44EB6969CC2488A0B357900570F5"
+    },
+    {
+      "Path": "tools/DigitalDataProbe/Program.cs",
+      "SHA256": "8BC51508940F2EB76E30DE272A2BAC3B53F1A26DB11189DC3106BA827FBFC8CB"
+    },
+    {
+      "Path": "tools/GalleryAutomationProbe/DigitalProbe.cs",
+      "SHA256": "E316EE8F8A452ED1C7B138356B93F1516FB82CB287B76FC288DD2B6757CCCDCB"
+    },
+    {
+      "Path": "tools/GalleryAutomationProbe/DigitalShutdownProbe.cs",
+      "SHA256": "737B05A8497ED793255FF5A9C34AF75D524B04E8A0F9339967F9B6FFF7CE566D"
+    },
+    {
+      "Path": "tools/GalleryAutomationProbe/GalleryAutomationProbe.csproj",
+      "SHA256": "CEB93F6F8EC8E9960D319A78CA89CE6F9B61A16AE9C3F004E04B1D91E37D67BF"
+    },
+    {
+      "Path": "tools/GalleryAutomationProbe/packages.lock.json",
+      "SHA256": "88FDAAC0B35B3A62C0E8251B3452B1EC2C84AB62D4FD1D4128B4403022EEE198"
+    },
+    {
+      "Path": "tools/GalleryAutomationProbe/Program.cs",
+      "SHA256": "EB12A4C1EE555C05813233480E9FEF1AFC65617E44D6DCF41AB6B99A776841B2"
+    },
+    {
+      "Path": "tools/GalleryAutomationProbe/WaveformProbe.cs",
+      "SHA256": "F7880CF4C1007A1F4A7F0C10D538C8E3DD7E1DDEFA5D12F0C32EECDA2EC6DE16"
+    },
+    {
+      "Path": "tools/QualificationRunner/packages.lock.json",
+      "SHA256": "A4364D81A6DE2707D66FBCED18FBBC926C882AB96E1D1AEBBB17E871285B9D75"
+    },
+    {
+      "Path": "tools/QualificationRunner/Program.cs",
+      "SHA256": "08ABF7D7770EF6E10F2D7C9FF35F868DE9EB29833E1614BDD33D9D0D73555BA3"
+    },
+    {
+      "Path": "tools/QualificationRunner/QualificationRunner.csproj",
+      "SHA256": "BFF93BB14A4E60D5D78C1178ECE698F6804188CAB14D8521C3BD24835D4E21EB"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe/app.manifest",
+      "SHA256": "97BD75CF7A0FAB35C80E2C9F29B28F385C8FED62F43457F47F406BAA6501618D"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe/Contracts.cs",
+      "SHA256": "C8EBE3306C26DB1DF241D2DE29FC7EFF6AA7A71DCA1715714D4FC72E72359071"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe/locks/packages.win-x64.aot.lock.json",
+      "SHA256": "68717F4AC3F2BF920FBA16219BFC6137B8582E6C5605D9CA87D762E9BE3DFFAB"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe/NativeTextFrame.cs",
+      "SHA256": "FE48F8A74AFCEF4D3B6C0CEE9AF55647C0531F22CB23B000BE36291356403E70"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe/packages.lock.json",
+      "SHA256": "D79CCF989A012E5395B7C58D3AC04D14AC85C8F0B01912D6327AF0B4F94DFDB2"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe/Program.cs",
+      "SHA256": "93F6EFE21C06301BC07171CC4D85866735CB58D2C795AF47266161A8CA76BFF6"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe/Runner.cs",
+      "SHA256": "88FF0C71F3379A596036973B294A584DD736112B994302B71326856B79DD0665"
+    },
+    {
+      "Path": "tools/TextPerformanceProbe/TextPerformanceProbe.csproj",
+      "SHA256": "E894C75A979820A0430CCE0847ED32E7AFB645ADA8D76B3070F54E545BF569B9"
+    },
+    {
+      "Path": "tools/TextPerformanceSummary.cs",
+      "SHA256": "C6DBCDBE11923F62C5AB0FD3DE37BB7655A33C78F10D767CB1E3F1AC47C1113F"
+    },
+    {
+      "Path": "tools/TextPerformanceWindowSmoke.cs",
+      "SHA256": "58144E822AA2E2DDF87B9C251BC15BE0B5541B2E1C501FC0B11B4D33DB3F6A0D"
+    },
+    {
+      "Path": "ViewportForge.slnx",
+      "SHA256": "49A0C0213B45C88783EE1CAFEA20002D795D7EA282DFEF4AB22CEA51A4059C7A"
+    },
+    {
+      "Path": "waveform-stryker-config.json",
+      "SHA256": "FFED589D2B3026D92158A7C0BA58D63C613D9B7C92A2F72A53FF4FEBC6EAF343"
+    }
+  ],
+  "ArtifactHashes": [
+    {
+      "Path": "accepted-managed/samples.csv",
+      "SHA256": "67FEF9EB9E02978FDCBE1FEB5D880C42946AC67AAA24A75BEDD5DB27C17BD189",
+      "Bytes": 6027945
+    },
+    {
+      "Path": "accepted-managed/results.json",
+      "SHA256": "8F787462BB4F251C76FE71ADF54075717AF2111C701B06981AED472F736DB5D6",
+      "Bytes": 369335
+    },
+    {
+      "Path": "accepted-managed/environment.txt",
+      "SHA256": "349E9515318CF5B787BEC6DB3B8D4EA42FF1FE6BB2BBC9D42743A8EF4F1B4C8D",
+      "Bytes": 1244
+    },
+    {
+      "Path": "accepted-managed/skia-renderer.txt",
+      "SHA256": "9305C84D42D2242E3272FF19EF2EA402AFDD4440820F3269AF9B7A6AAC6CEB47",
+      "Bytes": 177
+    },
+    {
+      "Path": "bdn-results/results/RealTextBenchmarks-report-github.md",
+      "SHA256": "D18BFED5B4ACD75E4AC18B9F9B34EF9C34AA8765FC3F52A58BCAD3FC78D72856",
+      "Bytes": 757
+    },
+    {
+      "Path": "aot-early-close.log",
+      "SHA256": "6FA9B503D92BF83AF7DA0446ECC4CBB96451F6BCFEBD4401A03F325A3400FBE4",
+      "Bytes": 159
+    },
+    {
+      "Path": "aot-acceptance.json",
+      "SHA256": "CD35E7E30CC89B0FF7C2D6C74FAD61B9C53F508D12F58E15E77423D311174BEE",
+      "Bytes": 279
+    },
+    {
+      "Path": "summary-self-test.log",
+      "SHA256": "7B99DF967EB5876119DB6F39388DC014E2E19CD26905811D32DC5C2E19592C1E",
+      "Bytes": 79
+    },
+    {
+      "Path": "summary-run.log",
+      "SHA256": "89D6AB8B3F80CE754A679CEE0E999736A3B0D50E3FA0EF9D4B745762B47B14A7",
+      "Bytes": 64
+    },
+    {
+      "Path": "summary-tamper-time.log",
+      "SHA256": "99CACAB32B5FF4697CA2BDB5D4CECE409823E6BECE156171B104964F28D469E0",
+      "Bytes": 24
+    },
+    {
+      "Path": "summary-tamper-count.log",
+      "SHA256": "02B7687D77E14BFBBBF8ACCFE82836986FB0BE82A9514F1960775935EE7BD90E",
+      "Bytes": 72
+    }
+  ],
+  "Limitations": [
+    "No display/input latency or all-platform120Hz qualification",
+    "Text preparation allocates; changing render uses32preprepared variants",
+    "Not all32variants visited in every low-count series",
+    "NativeAOT quick functional profile only; full timing managed pre-preview-fix wrapper",
+    "Shared Skia cache/process memory are not total native GPU allocations",
+    "Minor local Runner preview retention until process exit on exceptional failure"
+  ],
+  "ReportHashes": [
+    {
+      "Path": "docs/performance/text-qualification.md",
+      "SHA256": "B2061DB5D4C747ECB4464280658CAD08E051E9DE48B638EE56B34A1807EDCC0E"
+    },
+    {
+      "Path": "docs/performance/text-qualification-summary.json",
+      "SHA256": "6208372E578A347D74A77687E99BA322D42F08E375EDE9EB7EC19B36B7E6031D"
+    },
+    {
+      "Path": "docs/performance/text-qualification-details.md",
+      "SHA256": "1A3349B9867FCC19C4BE80F77443EE466E1A8D2E12639817D1C59D6B68324DB6"
+    },
+    {
+      "Path": "docs/performance/text-qualification-bdn.md",
+      "SHA256": "894B8A484979D11CDC3AF577850DAA5A0CE52B86585A1B652020614A8BB37A64"
+    },
+    {
+      "Path": "docs/verification/text-performance-results.md",
+      "SHA256": "F3B9A8F9F38735D41D4A589E2B11E94D83ED0C14B6DDD962952E2C1DD313F13C"
+    },
+    {
+      "Path": "docs/requirements/text-performance.sdoc",
+      "SHA256": "C8E0FADDCBDD672E3E117B3E0E52FE53F08FB2945647AAF28312A6D394A1418A"
+    },
+    {
+      "Path": "docs/research/text-performance-reuse.md",
+      "SHA256": "5381E5CB94C504F1DF055CF6D428540DA45B529989DD3712C116D5C16DA94584"
+    }
+  ],
+  "ImplementationCommits": [
+    "f899730",
+    "d104cc3"
+  ],
+  "BdnDocFormatting": "Trailing Markdown spaces removed; verbatim original remains in ArtifactHashes"
+}
